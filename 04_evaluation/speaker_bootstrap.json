@@ -1,0 +1,68 @@
+{
+ "TESS": {
+  "acc": 0.94,
+  "n_test": 1200,
+  "n_spk": 1,
+  "test_speakers": [
+   "TESS_YAF"
+  ],
+  "per_speaker": {
+   "TESS_YAF": 0.94
+  },
+  "spk_min": 0.94,
+  "spk_max": 0.94,
+  "spk_sd": 0.0,
+  "note": "fewer than 5 test speakers; report per-speaker values, LOSO pending"
+ },
+ "CREMA-D": {
+  "acc": 0.8171,
+  "n_test": 738,
+  "n_spk": 9,
+  "test_speakers": [
+   "CREMA_1003",
+   "CREMA_1018",
+   "CREMA_1024",
+   "CREMA_1028",
+   "CREMA_1030",
+   "CREMA_1037",
+   "CREMA_1046",
+   "CREMA_1047",
+   "CREMA_1075"
+  ],
+  "per_speaker": {
+   "CREMA_1003": 0.7561,
+   "CREMA_1018": 0.9146,
+   "CREMA_1024": 0.8415,
+   "CREMA_1028": 0.7805,
+   "CREMA_1030": 0.8293,
+   "CREMA_1037": 0.8659,
+   "CREMA_1046": 0.7195,
+   "CREMA_1047": 0.9268,
+   "CREMA_1075": 0.7195
+  },
+  "spk_min": 0.7195,
+  "spk_max": 0.9268,
+  "spk_sd": 0.0781,
+  "ci95_speaker_bootstrap": [
+   0.7696,
+   0.8659
+  ]
+ },
+ "RAVDESS": {
+  "acc": 0.8523,
+  "n_test": 88,
+  "n_spk": 2,
+  "test_speakers": [
+   "RAVDESS_Actor_16",
+   "RAVDESS_Actor_22"
+  ],
+  "per_speaker": {
+   "RAVDESS_Actor_16": 0.8864,
+   "RAVDESS_Actor_22": 0.8182
+  },
+  "spk_min": 0.8182,
+  "spk_max": 0.8864,
+  "spk_sd": 0.0482,
+  "note": "fewer than 5 test speakers; report per-speaker values, LOSO pending"
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "n": 2231,
+ "accuracy": {
+  "audio": 0.5719,
+  "fuse70": 0.5679,
+  "fuse60": 0.5571,
+  "fuse50": 0.5401,
+  "text": 0.1703,
+  "switch": 0.0
+ },
+ "speaker_grouped": {
+  "audio vs fuse70": {
+   "n_utt": 2231,
+   "n_spk": 14,
+   "mean_diff": -0.0004,
+   "ci95": [
+    -0.0124,
+    0.0152
+   ]
+  },
+  "audio vs fuse60": {
+   "n_utt": 2231,
+   "n_spk": 14,
+   "mean_diff": -0.0038,
+   "ci95": [
+    -0.02,
+    0.0193
+   ]
+  },
+  "audio vs fuse50": {
+   "n_utt": 2231,
+   "n_spk": 14,
+   "mean_diff": -0.0154,
+   "ci95": [
+    -0.0301,
+    0.0032
+   ]
+  },
+  "audio vs text": {
+   "n_utt": 2231,
+   "n_spk": 14,
+   "mean_diff": -0.3153,
+   "ci95": [
+    -0.3835,
+    -0.2346
+   ]
+  },
+  "audio vs switch": {
+   "n_utt": 2231,
+   "n_spk": 14,
+   "mean_diff": -0.4945,
+   "ci95": [
+    -0.5554,
+    -0.4244
+   ]
+  }
+ },
+ "per_dataset": {
+  "CREMA-D": {
+   "n": 738,
+   "n_spk": 9,
+   "accuracy": {
+    "audio": 0.5325,
+    "fuse70": 0.523,
+    "fuse60": 0.5149,
+    "fuse50": 0.5041,
+    "text": 0.1707,
+    "switch": 0.0
+   },
+   "speaker_grouped": {
+    "audio vs fuse70": {
+     "n_spk": 9,
+     "mean_diff": -0.0095,
+     "ci95": [
+      -0.0203,
+      0.0014
+     ]
+    },
+    "audio vs switch": {
+     "n_spk": 9,
+     "mean_diff": -0.5325,
+     "ci95": [
+      -0.5854,
+      -0.4729
+     ]
+    }
+   }
+  },
+  "E-SERAVD": {
+   "n": 181,
+   "n_spk": 1,
+   "accuracy": {
+    "audio": 0.3923,
+    "fuse70": 0.3923,
+    "fuse60": 0.3923,
+    "fuse50": 0.3923,
+    "text": 0.1934,
+    "switch": 0.0
+   }
+  },
+  "IndoWaveSentiment": {
+   "n": 24,
+   "n_spk": 1,
+   "accuracy": {
+    "audio": 0.1667,
+    "fuse70": 0.25,
+    "fuse60": 0.2917,
+    "fuse50": 0.25,
+    "text": 0.25,
+    "switch": 0.0
+   }
+  },
+  "RAVDESS": {
+   "n": 88,
+   "n_spk": 2,
+   "accuracy": {
+    "audio": 0.4659,
+    "fuse70": 0.4659,
+    "fuse60": 0.4659,
+    "fuse50": 0.4659,
+    "text": 0.1818,
+    "switch": 0.0
+   },
+   "speaker_grouped": {
+    "audio vs fuse70": {
+     "n_spk": 2,
+     "mean_diff": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "audio vs switch": {
+     "n_spk": 2,
+     "mean_diff": -0.4659,
+     "ci95": [
+      -0.5,
+      -0.4318
+     ]
+    }
+   }
+  },
+  "TESS": {
+   "n": 1200,
+   "n_spk": 1,
+   "accuracy": {
+    "audio": 0.6392,
+    "fuse70": 0.6358,
+    "fuse60": 0.62,
+    "fuse50": 0.5958,
+    "text": 0.1642,
+    "switch": 0.0
+   }
+  }
+ }
+}

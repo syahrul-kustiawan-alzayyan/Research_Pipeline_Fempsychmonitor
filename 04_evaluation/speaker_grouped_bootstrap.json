@@ -1,0 +1,347 @@
+{
+ "TESS": {
+  "n_rows": 1200,
+  "n_speakers": 1,
+  "columns": [
+   "pred_audio-only",
+   "pred_text-only",
+   "pred_fuse-50:50",
+   "pred_fuse-60:40",
+   "pred_fuse-70:30",
+   "pred_learned-w=0.70"
+  ],
+  "comparisons": {
+   "audio-only vs pred_text-only": {
+    "n_utterances": 1200,
+    "n_speakers": 1,
+    "mean_diff": -0.5317,
+    "ci95": [
+     -0.5317,
+     -0.5317
+    ],
+    "per_speaker_min": -0.5317,
+    "per_speaker_max": -0.5317
+   },
+   "audio-only vs pred_fuse-50:50": {
+    "n_utterances": 1200,
+    "n_speakers": 1,
+    "mean_diff": -0.0617,
+    "ci95": [
+     -0.0617,
+     -0.0617
+    ],
+    "per_speaker_min": -0.0617,
+    "per_speaker_max": -0.0617
+   },
+   "audio-only vs pred_fuse-60:40": {
+    "n_utterances": 1200,
+    "n_speakers": 1,
+    "mean_diff": -0.0225,
+    "ci95": [
+     -0.0225,
+     -0.0225
+    ],
+    "per_speaker_min": -0.0225,
+    "per_speaker_max": -0.0225
+   },
+   "audio-only vs pred_fuse-70:30": {
+    "n_utterances": 1200,
+    "n_speakers": 1,
+    "mean_diff": -0.0033,
+    "ci95": [
+     -0.0033,
+     -0.0033
+    ],
+    "per_speaker_min": -0.0033,
+    "per_speaker_max": -0.0033
+   },
+   "audio-only vs pred_learned-w=0.70": {
+    "n_utterances": 1200,
+    "n_speakers": 1,
+    "mean_diff": -0.0033,
+    "ci95": [
+     -0.0033,
+     -0.0033
+    ],
+    "per_speaker_min": -0.0033,
+    "per_speaker_max": -0.0033
+   }
+  }
+ },
+ "CREMA-D": {
+  "n_rows": 738,
+  "n_speakers": 9,
+  "columns": [
+   "pred_audio-only",
+   "pred_text-only",
+   "pred_fuse-50:50",
+   "pred_fuse-60:40",
+   "pred_fuse-70:30",
+   "pred_learned-w=0.75"
+  ],
+  "comparisons": {
+   "audio-only vs pred_text-only": {
+    "n_utterances": 738,
+    "n_speakers": 9,
+    "mean_diff": -0.4539,
+    "ci95": [
+     -0.4905,
+     -0.4146
+    ],
+    "per_speaker_min": -0.5366,
+    "per_speaker_max": -0.3415
+   },
+   "audio-only vs pred_fuse-50:50": {
+    "n_utterances": 738,
+    "n_speakers": 9,
+    "mean_diff": -0.0407,
+    "ci95": [
+     -0.0461,
+     -0.0339
+    ],
+    "per_speaker_min": -0.0488,
+    "per_speaker_max": -0.0244
+   },
+   "audio-only vs pred_fuse-60:40": {
+    "n_utterances": 738,
+    "n_speakers": 9,
+    "mean_diff": -0.0176,
+    "ci95": [
+     -0.0257,
+     -0.0081
+    ],
+    "per_speaker_min": -0.0366,
+    "per_speaker_max": 0.0122
+   },
+   "audio-only vs pred_fuse-70:30": {
+    "n_utterances": 738,
+    "n_speakers": 9,
+    "mean_diff": 0.0,
+    "ci95": [
+     -0.0054,
+     0.0054
+    ],
+    "per_speaker_min": -0.0122,
+    "per_speaker_max": 0.0122
+   },
+   "audio-only vs pred_learned-w=0.75": {
+    "n_utterances": 738,
+    "n_speakers": 9,
+    "mean_diff": -0.0027,
+    "ci95": [
+     -0.0081,
+     0.0027
+    ],
+    "per_speaker_min": -0.0122,
+    "per_speaker_max": 0.0122
+   }
+  }
+ },
+ "RAVDESS": {
+  "n_rows": 88,
+  "n_speakers": 2,
+  "columns": [
+   "pred_audio-only",
+   "pred_text-only",
+   "pred_fuse-50:50",
+   "pred_fuse-60:40",
+   "pred_fuse-70:30",
+   "pred_learned-w=0.05"
+  ],
+  "comparisons": {
+   "audio-only vs pred_text-only": {
+    "n_utterances": 88,
+    "n_speakers": 2,
+    "mean_diff": -0.25,
+    "ci95": [
+     -0.25,
+     -0.25
+    ],
+    "per_speaker_min": -0.25,
+    "per_speaker_max": -0.25
+   },
+   "audio-only vs pred_fuse-50:50": {
+    "n_utterances": 88,
+    "n_speakers": 2,
+    "mean_diff": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "per_speaker_min": 0.0,
+    "per_speaker_max": 0.0
+   },
+   "audio-only vs pred_fuse-60:40": {
+    "n_utterances": 88,
+    "n_speakers": 2,
+    "mean_diff": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "per_speaker_min": 0.0,
+    "per_speaker_max": 0.0
+   },
+   "audio-only vs pred_fuse-70:30": {
+    "n_utterances": 88,
+    "n_speakers": 2,
+    "mean_diff": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "per_speaker_min": 0.0,
+    "per_speaker_max": 0.0
+   },
+   "audio-only vs pred_learned-w=0.05": {
+    "n_utterances": 88,
+    "n_speakers": 2,
+    "mean_diff": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "per_speaker_min": 0.0,
+    "per_speaker_max": 0.0
+   }
+  }
+ },
+ "E-SERAVD": {
+  "n_rows": 206,
+  "n_speakers": 1,
+  "columns": [
+   "pred_audio-only",
+   "pred_text-only",
+   "pred_fuse-50:50",
+   "pred_fuse-60:40",
+   "pred_fuse-70:30",
+   "pred_learned-w=0.65"
+  ],
+  "comparisons": {
+   "audio-only vs pred_text-only": {
+    "n_utterances": 206,
+    "n_speakers": 1,
+    "mean_diff": -0.0291,
+    "ci95": [
+     -0.0291,
+     -0.0291
+    ],
+    "per_speaker_min": -0.0291,
+    "per_speaker_max": -0.0291
+   },
+   "audio-only vs pred_fuse-50:50": {
+    "n_utterances": 206,
+    "n_speakers": 1,
+    "mean_diff": -0.0243,
+    "ci95": [
+     -0.0243,
+     -0.0243
+    ],
+    "per_speaker_min": -0.0243,
+    "per_speaker_max": -0.0243
+   },
+   "audio-only vs pred_fuse-60:40": {
+    "n_utterances": 206,
+    "n_speakers": 1,
+    "mean_diff": -0.0243,
+    "ci95": [
+     -0.0243,
+     -0.0243
+    ],
+    "per_speaker_min": -0.0243,
+    "per_speaker_max": -0.0243
+   },
+   "audio-only vs pred_fuse-70:30": {
+    "n_utterances": 206,
+    "n_speakers": 1,
+    "mean_diff": -0.0243,
+    "ci95": [
+     -0.0243,
+     -0.0243
+    ],
+    "per_speaker_min": -0.0243,
+    "per_speaker_max": -0.0243
+   },
+   "audio-only vs pred_learned-w=0.65": {
+    "n_utterances": 206,
+    "n_speakers": 1,
+    "mean_diff": -0.0243,
+    "ci95": [
+     -0.0243,
+     -0.0243
+    ],
+    "per_speaker_min": -0.0243,
+    "per_speaker_max": -0.0243
+   }
+  }
+ },
+ "POOLED": {
+  "n_rows": 2231,
+  "n_speakers": 15,
+  "columns": [
+   "pred_audio-only",
+   "pred_text-only",
+   "pred_fuse-50:50",
+   "pred_fuse-60:40",
+   "pred_fuse-70:30",
+   "pred_learned-w=1.00"
+  ],
+  "comparisons": {
+   "audio-only vs pred_text-only": {
+    "n_utterances": 2231,
+    "n_speakers": 15,
+    "mean_diff": -0.3613,
+    "ci95": [
+     -0.4822,
+     -0.2569
+    ],
+    "per_speaker_min": -1.0,
+    "per_speaker_max": 0.0833
+   },
+   "audio-only vs pred_fuse-50:50": {
+    "n_utterances": 2231,
+    "n_speakers": 15,
+    "mean_diff": -0.0151,
+    "ci95": [
+     -0.0285,
+     0.0024
+    ],
+    "per_speaker_min": -0.0488,
+    "per_speaker_max": 0.0833
+   },
+   "audio-only vs pred_fuse-60:40": {
+    "n_utterances": 2231,
+    "n_speakers": 15,
+    "mean_diff": -0.0035,
+    "ci95": [
+     -0.0192,
+     0.0184
+    ],
+    "per_speaker_min": -0.0488,
+    "per_speaker_max": 0.125
+   },
+   "audio-only vs pred_fuse-70:30": {
+    "n_utterances": 2231,
+    "n_speakers": 15,
+    "mean_diff": 0.0,
+    "ci95": [
+     -0.0115,
+     0.015
+    ],
+    "per_speaker_min": -0.0366,
+    "per_speaker_max": 0.0833
+   },
+   "audio-only vs pred_learned-w=1.00": {
+    "n_utterances": 2231,
+    "n_speakers": 15,
+    "mean_diff": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "per_speaker_min": 0.0,
+    "per_speaker_max": 0.0
+   }
+  }
+ }
+}

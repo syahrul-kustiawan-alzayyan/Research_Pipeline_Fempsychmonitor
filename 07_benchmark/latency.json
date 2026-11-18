@@ -1,0 +1,25 @@
+{
+ "batch": 1,
+ "cpu_threads": 10,
+ "n_files": 20,
+ "mean_dur_s": 2.05,
+ "components": {
+  "mfcc_full": {
+   "ms_per_utt": 0.28
+  },
+  "mfcc_notrans": {
+   "ms_per_utt": 0.25
+  },
+  "ssl_enc_head": {
+   "ms_mean": 216.1,
+   "ms_p95": 256.0,
+   "ms_per_sec_audio": 105.47
+  },
+  "text_model": {
+   "ms_per_utt": 20.9
+  },
+  "cascade_policy": {
+   "ms_per_utt": 0.0001
+  }
+ }
+}
