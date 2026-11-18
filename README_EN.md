@@ -6,6 +6,10 @@ Research code for the paper:
 This folder contains all scripts used in the research, organised in pipeline order.
 Scripts for building or revising the journal document are **not** included here.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24332471.svg)](https://doi.org/10.5281/zenodo.24332471)
+
+Released as version **v1.0.0** — Zenodo DOI [10.5281/zenodo.24332471](https://doi.org/10.5281/zenodo.24332471), concept DOI [10.5281/zenodo.24332470](https://doi.org/10.5281/zenodo.24332470).
+
 ---
 
 ## Structure
@@ -63,6 +67,12 @@ Datasets (CREMA-D, RAVDESS, TESS, E-SERAVD, IndoWaveSentiment)
 | Frozen WavLM-base-plus + SSLHead | Pooled (n=2231) | 75.17% |
 | HuBERT-base + SSLHead | CREMA-D | 77.8% |
 | LR baseline (MFCC functionals) | TESS/CREMA-D/RAVDESS | 54.7/48.4/37.5% |
+
+---
+
+## Data and Code Availability
+
+The research code and the reproducibility artifacts for this study are released as version 1.0.0 on Zenodo ([10.5281/zenodo.24332471](https://doi.org/10.5281/zenodo.24332471); concept DOI 10.5281/zenodo.24332470), archived from the GitHub repository [syahrul-kustiawan-alzayyan/Research_Pipeline_Fempsychmonitor](https://github.com/syahrul-kustiawan-alzayyan/Research_Pipeline_Fempsychmonitor) at tag `v1.0.0`. The archive ships the split manifests and leakage-audit report, the affective lexicon with its provenance and validation results, the fusion calibration and threshold-selection records, and the per-utterance held-out predictions. It contains no audio recordings and no participant-identifiable material; the source datasets remain with their original owners and require separate access. The code is distributed under the MIT licence, except for the affective lexicon, which derives from the National Research Council Canada (NRC) Emotion and Sentiment lexicons and carries their own terms (see `LICENSE` and `05_fusion/lexicon/LEXICON_README.md`).
 
 ---
 

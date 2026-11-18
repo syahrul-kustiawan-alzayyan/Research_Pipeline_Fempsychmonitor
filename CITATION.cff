@@ -7,6 +7,7 @@ date-released: "2026-11-18"
 license: MIT
 repository-code: "https://github.com/syahrul-kustiawan-alzayyan/Research_Pipeline_Fempsychmonitor"
 url: "https://github.com/syahrul-kustiawan-alzayyan/Research_Pipeline_Fempsychmonitor"
+doi: "10.5281/zenodo.24332471"
 keywords:
   - speech emotion recognition
   - speaker-disjoint evaluation

@@ -6,6 +6,10 @@ Kode penelitian untuk paper:
 Folder ini berisi semua skrip yang digunakan dalam penelitian, diorganisasi sesuai urutan pipeline.
 Kode untuk membangun/merevisi dokumen jurnal **tidak** disertakan di sini.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24332471.svg)](https://doi.org/10.5281/zenodo.24332471)
+
+Dirilis sebagai versi **v1.0.0** — Zenodo DOI [10.5281/zenodo.24332471](https://doi.org/10.5281/zenodo.24332471), concept DOI [10.5281/zenodo.24332470](https://doi.org/10.5281/zenodo.24332470).
+
 ---
 
 ## Struktur
@@ -63,6 +67,12 @@ Dataset (CREMA-D, RAVDESS, TESS, E-SERAVD, IndoWaveSentiment)
 | Frozen WavLM-base-plus + SSLHead | Pooled (n=2231) | 75.17% |
 | HuBERT-base + SSLHead | CREMA-D | 77.8% |
 | LR baseline (MFCC functionals) | TESS/CREMA-D/RAVDESS | 54.7/48.4/37.5% |
+
+---
+
+## Ketersediaan Data dan Kode
+
+Kode penelitian dan artefak reproduktibilitas studi ini dirilis sebagai versi 1.0.0 di Zenodo ([10.5281/zenodo.24332471](https://doi.org/10.5281/zenodo.24332471); concept DOI 10.5281/zenodo.24332470), diarsipkan dari repository GitHub [syahrul-kustiawan-alzayyan/Research_Pipeline_Fempsychmonitor](https://github.com/syahrul-kustiawan-alzayyan/Research_Pipeline_Fempsychmonitor) pada tag `v1.0.0`. Arsip memuat manifest split beserta laporan leakage audit, lexicon afektif beserta provenance dan validasinya, record kalibrasi fusion dan pemilihan threshold, serta prediksi held-out per utterance. Arsip tidak memuat rekaman audio maupun material yang dapat mengidentifikasi peserta; dataset sumber tetap dimiliki pemiliknya dan perlu diakses terpisah. Kode dibagikan di bawah lisensi MIT, kecuali lexicon afektif yang berasal dari lexicon Emotion dan Sentiment National Research Council Canada (NRC) dan memiliki ketentuan lisensi tersendiri (lihat `LICENSE` dan `05_fusion/lexicon/LEXICON_README.md`).
 
 ---
 
