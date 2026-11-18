@@ -1,0 +1,56 @@
+{
+  "creators": [
+    {
+      "name": "Kurniadi, Dede",
+      "orcid": "0000-0002-XXXX-XXXX",
+      "affiliation": "Faculty of Computer Science, Institut Teknologi Garut, West Java, Indonesia",
+      "type": "ProjectLeader"
+    },
+    {
+      "name": "Mulyani, Asri",
+      "affiliation": "Faculty of Computer Science, Institut Teknologi Garut, West Java, Indonesia",
+      "type": "ProjectMember"
+    },
+    {
+      "name": "Baswardono, Wiyoga",
+      "affiliation": "Faculty of Computer Science, Institut Teknologi Garut, West Java, Indonesia",
+      "type": "ProjectMember"
+    },
+    {
+      "name": "Al Zayyan, Syahrul",
+      "affiliation": "Faculty of Computer Science, Institut Teknologi Garut, West Java, Indonesia",
+      "type": "ProjectMember"
+    },
+    {
+      "name": "Sahid, Ahmad Nur",
+      "affiliation": "Faculty of Computer Science, Institut Teknologi Garut, West Java, Indonesia",
+      "type": "ProjectMember"
+    },
+    {
+      "name": "Agustiansyah, Yoga",
+      "affiliation": "Faculty of Computer Science, Institut Teknologi 环境 Garut, West Java, Indonesia",
+      "type": "ProjectMember"
+    },
+    {
+      "name": "Hafitri, Agisni Maulani",
+      "affiliation": "Faculty of Computer Science, Institut Teknologi Garut, West Java, Indonesia",
+      "type": "ProjectMember"
+    }
+  ],
+  "title": "Fem-PsychMonitor: speaker-disjoint frozen-SSL speech emotion recognition pipeline and evaluation artifacts",
+  "version": "1.0.0",
+  "description": "Implementation code and reproducibility artifacts for the IJIES submission 'Fem-PsychMonitor: An Android mHealth System for Female Emotional Wellness Monitoring via Speaker-Disjoint Frozen SSL and Multimodal Fusion' (Paper ID 20267350). Contains speaker- and film-disjoint split manifests, training and evaluation configurations with seeds 7/42/123, the leakage-audit script, lexicon v1, and per-utterance held-out predictions with coded speaker identifiers. No audio recordings are distributed.",
+  "access_right": "open",
+  "license": [{"id": "mit"}, {"id": "cc-by-4.0"}],
+  "upload_type": "software",
+  "language": "eng",
+  "keywords": [
+    "speech emotion recognition",
+    "speaker-disjoint evaluation",
+    "frozen self-supervised learning",
+    "WavLM",
+    "HuBERT",
+    "mHealth",
+    "reproducibility"
+  ]
+}
