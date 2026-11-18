@@ -1,7 +1,7 @@
 # Research Pipeline — Fem-PsychMonitor SER
 
 Research code for the paper:
-**"Fem-PsychMonitor: An Android mHealth Application for Female-Focused Emotional Wellness Monitoring Using Hybrid Speech-Text Deep Learning"**
+**"Fem-PsychMonitor: An Android mHealth System for Female Emotional Wellness Monitoring via Speaker-Disjoint Frozen SSL and Multimodal Fusion"**
 
 This folder contains all scripts used in the research, organised in pipeline order.
 Scripts for building or revising the journal document are **not** included here.

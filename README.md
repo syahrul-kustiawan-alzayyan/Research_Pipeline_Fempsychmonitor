@@ -1,7 +1,7 @@
 # Research Pipeline — Fem-PsychMonitor SER
 
 Kode penelitian untuk paper:
-**"Fem-PsychMonitor: An Android mHealth Application for Female-Focused Emotional Wellness Monitoring Using Hybrid Speech-Text Deep Learning"**
+**"Fem-PsychMonitor: An Android mHealth System for Female Emotional Wellness Monitoring via Speaker-Disjoint Frozen SSL and Multimodal Fusion"**
 
 Folder ini berisi semua skrip yang digunakan dalam penelitian, diorganisasi sesuai urutan pipeline.
 Kode untuk membangun/merevisi dokumen jurnal **tidak** disertakan di sini.
