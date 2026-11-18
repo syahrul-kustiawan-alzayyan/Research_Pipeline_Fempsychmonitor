@@ -1,0 +1,137 @@
+{
+  "seed": 7,
+  "generated_at": "2026-10-09T05:59:29.335118+00:00",
+  "config": {
+    "seed": 7,
+    "target_emotions": [
+      "happy",
+      "sad",
+      "angry",
+      "fearful",
+      "disgust",
+      "neutral"
+    ],
+    "test_frac": 0.2,
+    "val_frac": 0.15,
+    "min_files_note": "dataset speaker <3 (TESS) ditangani khusus, lihat cell split"
+  },
+  "per_dataset_speakers": {
+    "CREMA-D": {
+      "train": [
+        "CREMA_1029",
+        "CREMA_1056",
+        "CREMA_1054",
+        "CREMA_1003",
+        "CREMA_1089",
+        "CREMA_1020",
+        "CREMA_1074",
+        "CREMA_1052",
+        "CREMA_1075",
+        "CREMA_1082",
+        "CREMA_1053",
+        "CREMA_1010",
+        "CREMA_1079",
+        "CREMA_1009",
+        "CREMA_1061",
+        "CREMA_1013",
+        "CREMA_1084",
+        "CREMA_1047",
+        "CREMA_1037",
+        "CREMA_1060",
+        "CREMA_1021",
+        "CREMA_1049",
+        "CREMA_1063",
+        "CREMA_1002",
+        "CREMA_1007",
+        "CREMA_1078",
+        "CREMA_1055",
+        "CREMA_1076"
+      ],
+      "val": [
+        "CREMA_1025",
+        "CREMA_1018",
+        "CREMA_1006",
+        "CREMA_1004",
+        "CREMA_1046",
+        "CREMA_1008"
+      ],
+      "test": [
+        "CREMA_1073",
+        "CREMA_1091",
+        "CREMA_1072",
+        "CREMA_1043",
+        "CREMA_1012",
+        "CREMA_1028",
+        "CREMA_1024",
+        "CREMA_1058",
+        "CREMA_1030"
+      ]
+    },
+    "E-SERAVD": {
+      "train": [
+        "ESERAVD_02_HSL",
+        "ESERAVD_02_D1990",
+        "ESERAVD_02_HA3",
+        "ESERAVD_02_AADC"
+      ],
+      "val": [
+        "ESERAVD_02_DHB"
+      ],
+      "test": [
+        "ESERAVD_02_TAOL"
+      ]
+    },
+    "IndoWaveSentiment": {
+      "train": [
+        "IndoWave_Actor_02",
+        "IndoWave_Actor_06",
+        "IndoWave_Actor_04"
+      ],
+      "val": [
+        "IndoWave_Actor_08"
+      ],
+      "test": [
+        "IndoWave_Actor_10"
+      ]
+    },
+    "RAVDESS": {
+      "train": [
+        "RAVDESS_Actor_10",
+        "RAVDESS_Actor_06",
+        "RAVDESS_Actor_12",
+        "RAVDESS_Actor_16",
+        "RAVDESS_Actor_02",
+        "RAVDESS_Actor_04",
+        "RAVDESS_Actor_08",
+        "RAVDESS_Actor_24"
+      ],
+      "val": [
+        "RAVDESS_Actor_20",
+        "RAVDESS_Actor_14"
+      ],
+      "test": [
+        "RAVDESS_Actor_18",
+        "RAVDESS_Actor_22"
+      ]
+    },
+    "TESS": {
+      "train": [
+        "TESS_YAF"
+      ],
+      "val": [],
+      "test": [
+        "TESS_OAF"
+      ]
+    }
+  },
+  "n_rows": {
+    "train": 4680,
+    "val": 849,
+    "test": 2231
+  },
+  "limitations": [
+    "E-SERAVD group = film source (6 grup), bukan speaker asli \u2014 tidak ada speaker ID di klip film.",
+    "TESS_UNK dinormalisasi ke TESS_OAF (1 file typo).",
+    "calm (IndoWave, 30 file) dibuang karena di luar 6 kelas target."
+  ]
+}

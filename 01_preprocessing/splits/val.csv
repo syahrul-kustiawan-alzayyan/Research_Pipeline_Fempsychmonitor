@@ -1,0 +1,850 @@
+dataset,speaker_id,gender,emotion,emotion_raw,language_corpus,actor_raw,filepath,transcript,whisper_hint,detected_language,language_prob,duration_sec,num_words,whisper_model,transcribed_at,error,elapsed_sec
+CREMA-D,CREMA_1004,female,angry,ANG,en,1004,Crema/1004_DFA_ANG_XX.wav,Don't forget a jacket!,en,en,1.0,3.06975,4,base,2026-10-03T10:58:16.332255+00:00,,12.84
+CREMA-D,CREMA_1004,female,disgust,DIS,en,1004,Crema/1004_DFA_DIS_XX.wav,Don't forget a jacket.,en,en,1.0,2.902875,4,base,2026-10-03T10:58:17.439930+00:00,,12.76
+CREMA-D,CREMA_1004,female,fearful,FEA,en,1004,Crema/1004_DFA_FEA_XX.wav,Don't forget a jacket.,en,en,1.0,3.036375,4,base,2026-10-03T10:58:25.237643+00:00,,12.91
+CREMA-D,CREMA_1004,female,happy,HAP,en,1004,Crema/1004_DFA_HAP_XX.wav,Don't forget to jack it!,en,en,1.0,2.7360625,5,base,2026-10-03T10:58:26.492275+00:00,,13.05
+CREMA-D,CREMA_1004,female,neutral,NEU,en,1004,Crema/1004_DFA_NEU_XX.wav,Don't forget a jacket.,en,en,1.0,3.103125,4,base,2026-10-03T10:58:26.816493+00:00,,13.07
+CREMA-D,CREMA_1004,female,sad,SAD,en,1004,Crema/1004_DFA_SAD_XX.wav,Don't forget to check it,en,en,1.0,2.8361875,5,base,2026-10-03T10:58:27.149324+00:00,,13.01
+CREMA-D,CREMA_1004,female,angry,ANG,en,1004,Crema/1004_IEO_ANG_HI.wav,It's 11 o'clock!,en,en,1.0,4.004,3,base,2026-10-03T10:58:27.480393+00:00,,12.96
+CREMA-D,CREMA_1004,female,angry,ANG,en,1004,Crema/1004_IEO_ANG_LO.wav,It's 11 o'clock,en,en,1.0,2.6693125,3,base,2026-10-03T10:58:27.808267+00:00,,12.89
+CREMA-D,CREMA_1004,female,angry,ANG,en,1004,Crema/1004_IEO_ANG_MD.wav,It's 11 o'clock!,en,en,1.0,2.902875,3,base,2026-10-03T10:58:28.139307+00:00,,12.85
+CREMA-D,CREMA_1004,female,disgust,DIS,en,1004,Crema/1004_IEO_DIS_HI.wav,It's 11 o'clock.,en,en,1.0,4.8381875,3,base,2026-10-03T10:58:28.497974+00:00,,12.83
+CREMA-D,CREMA_1004,female,disgust,DIS,en,1004,Crema/1004_IEO_DIS_LO.wav,It's 11 o'clock,en,en,1.0,2.43575,3,base,2026-10-03T10:58:28.849504+00:00,,12.81
+CREMA-D,CREMA_1004,female,disgust,DIS,en,1004,Crema/1004_IEO_DIS_MD.wav,And it's 11 o'clock.,en,en,1.0,3.6369375,4,base,2026-10-03T10:58:29.223797+00:00,,12.89
+CREMA-D,CREMA_1004,female,fearful,FEA,en,1004,Crema/1004_IEO_FEA_HI.wav,It's 11 o'clock.,en,en,1.0,3.37,3,base,2026-10-03T10:58:30.447983+00:00,,13.01
+CREMA-D,CREMA_1004,female,fearful,FEA,en,1004,Crema/1004_IEO_FEA_LO.wav,It's 11 o'clock.,en,en,1.0,3.43675,3,base,2026-10-03T10:58:38.294954+00:00,,13.06
+CREMA-D,CREMA_1004,female,fearful,FEA,en,1004,Crema/1004_IEO_FEA_MD.wav,It's 11 o'clock,en,en,1.0,2.7694375,3,base,2026-10-03T10:58:39.454616+00:00,,12.96
+CREMA-D,CREMA_1004,female,happy,HAP,en,1004,Crema/1004_IEO_HAP_HI.wav,It's 11 o'clock!,en,en,1.0,2.93625,3,base,2026-10-03T10:58:39.817123+00:00,,13.0
+CREMA-D,CREMA_1004,female,happy,HAP,en,1004,Crema/1004_IEO_HAP_LO.wav,8 to 11 o'clock,en,en,1.0,2.402375,4,base,2026-10-03T10:58:40.169865+00:00,,13.02
+CREMA-D,CREMA_1004,female,happy,HAP,en,1004,Crema/1004_IEO_HAP_MD.wav,It's 11 o'clock.,en,en,1.0,3.036375,3,base,2026-10-03T10:58:40.510403+00:00,,13.03
+CREMA-D,CREMA_1004,female,neutral,NEU,en,1004,Crema/1004_IEO_NEU_XX.wav,It's 11 o'clock.,en,en,1.0,2.3356875,3,base,2026-10-03T10:58:40.849776+00:00,,13.04
+CREMA-D,CREMA_1004,female,sad,SAD,en,1004,Crema/1004_IEO_SAD_HI.wav,It's a moment of cock.,en,en,1.0,5.005,5,base,2026-10-03T10:58:41.231355+00:00,,13.09
+CREMA-D,CREMA_1004,female,sad,SAD,en,1004,Crema/1004_IEO_SAD_LO.wav,it's 11 o'clock,en,en,1.0,2.8361875,3,base,2026-10-03T10:58:41.575600+00:00,,13.07
+CREMA-D,CREMA_1004,female,sad,SAD,en,1004,Crema/1004_IEO_SAD_MD.wav,It's 11 o'clock.,en,en,1.0,4.037375,3,base,2026-10-03T10:58:41.913423+00:00,,13.06
+CREMA-D,CREMA_1004,female,angry,ANG,en,1004,Crema/1004_IOM_ANG_XX.wav,I'm on my way to the meeting.,en,en,1.0,2.602625,7,base,2026-10-03T10:58:42.287932+00:00,,13.06
+CREMA-D,CREMA_1004,female,disgust,DIS,en,1004,Crema/1004_IOM_DIS_XX.wav,I'm on my way to the meeting,en,en,1.0,2.7026875,7,base,2026-10-03T10:58:43.475667+00:00,,13.03
+CREMA-D,CREMA_1004,female,fearful,FEA,en,1004,Crema/1004_IOM_FEA_XX.wav,I'm on my way to the meeting.,en,en,1.0,2.43575,7,base,2026-10-03T10:58:53.047905+00:00,,14.75
+CREMA-D,CREMA_1004,female,happy,HAP,en,1004,Crema/1004_IOM_HAP_XX.wav,I'm on my way to the meet,en,en,1.0,2.2355625,7,base,2026-10-03T10:58:54.377139+00:00,,14.92
+CREMA-D,CREMA_1004,female,neutral,NEU,en,1004,Crema/1004_IOM_NEU_XX.wav,I'm on my way to the meeting,en,en,1.0,2.535875,7,base,2026-10-03T10:58:54.756527+00:00,,14.94
+CREMA-D,CREMA_1004,female,sad,SAD,en,1004,Crema/1004_IOM_SAD_XX.wav,I'm on my way to the meeting.,en,en,1.0,2.8695,7,base,2026-10-03T10:58:55.126260+00:00,,14.95
+CREMA-D,CREMA_1004,female,angry,ANG,en,1004,Crema/1004_ITH_ANG_XX.wav,I think I have a doctor's appointment.,en,en,1.0,3.2699375,7,base,2026-10-03T10:58:55.486418+00:00,,14.98
+CREMA-D,CREMA_1004,female,disgust,DIS,en,1004,Crema/1004_ITH_DIS_XX.wav,I think I have a doctor's appointment.,en,en,1.0,3.6369375,7,base,2026-10-03T10:58:55.850375+00:00,,15.0
+CREMA-D,CREMA_1004,female,fearful,FEA,en,1004,Crema/1004_ITH_FEA_XX.wav,I think I have a doctor's appointment.,en,en,1.0,3.7370625,7,base,2026-10-03T10:58:56.211939+00:00,,14.98
+CREMA-D,CREMA_1004,female,happy,HAP,en,1004,Crema/1004_ITH_HAP_XX.wav,I think I have a doctor's appointment.,en,en,1.0,3.003,7,base,2026-10-03T10:58:56.575500+00:00,,15.0
+CREMA-D,CREMA_1004,female,neutral,NEU,en,1004,Crema/1004_ITH_NEU_XX.wav,I think I have a doctor's appointment.,en,en,1.0,3.6369375,7,base,2026-10-03T10:58:56.936287+00:00,,15.02
+CREMA-D,CREMA_1004,female,sad,SAD,en,1004,Crema/1004_ITH_SAD_XX.wav,I think they have a doctor's appointment.,en,en,1.0,3.536875,7,base,2026-10-03T10:58:57.305344+00:00,,15.02
+CREMA-D,CREMA_1004,female,angry,ANG,en,1004,Crema/1004_ITS_ANG_XX.wav,I think I've seen this before.,en,en,1.0,3.37,6,base,2026-10-03T10:58:58.402019+00:00,,14.92
+CREMA-D,CREMA_1004,female,disgust,DIS,en,1004,Crema/1004_ITS_DIS_XX.wav,I think I've seen this before.,en,en,1.0,3.06975,6,base,2026-10-03T10:59:05.513690+00:00,,12.46
+CREMA-D,CREMA_1004,female,fearful,FEA,en,1004,Crema/1004_ITS_FEA_XX.wav,I think I've seen this before.,en,en,1.0,2.7360625,6,base,2026-10-03T10:59:06.688059+00:00,,12.31
+CREMA-D,CREMA_1004,female,happy,HAP,en,1004,Crema/1004_ITS_HAP_XX.wav,I think I've seen this before.,en,en,1.0,2.8695,6,base,2026-10-03T10:59:07.036090+00:00,,12.28
+CREMA-D,CREMA_1004,female,neutral,NEU,en,1004,Crema/1004_ITS_NEU_XX.wav,I think I've seen this before.,en,en,1.0,2.2355625,6,base,2026-10-03T10:59:07.386582+00:00,,12.26
+CREMA-D,CREMA_1004,female,sad,SAD,en,1004,Crema/1004_ITS_SAD_XX.wav,I think I've seen this before,en,en,1.0,3.003,6,base,2026-10-03T10:59:07.736848+00:00,,12.25
+CREMA-D,CREMA_1004,female,angry,ANG,en,1004,Crema/1004_IWL_ANG_XX.wav,I would like a new alarm clock.,en,en,1.0,3.1698125,7,base,2026-10-03T10:59:08.071199+00:00,,12.22
+CREMA-D,CREMA_1004,female,disgust,DIS,en,1004,Crema/1004_IWL_DIS_XX.wav,I would like to do a alarm clock.,en,en,1.0,2.2355625,8,base,2026-10-03T10:59:08.435130+00:00,,12.22
+CREMA-D,CREMA_1004,female,fearful,FEA,en,1004,Crema/1004_IWL_FEA_XX.wav,I would like a new alarm clock.,en,en,1.0,3.37,7,base,2026-10-03T10:59:08.785134+00:00,,12.21
+CREMA-D,CREMA_1004,female,happy,HAP,en,1004,Crema/1004_IWL_HAP_XX.wav,I would like a new alarm clock.,en,en,1.0,3.003,7,base,2026-10-03T10:59:09.130073+00:00,,12.19
+CREMA-D,CREMA_1004,female,neutral,NEU,en,1004,Crema/1004_IWL_NEU_XX.wav,I would like a new alarm clock.,en,en,1.0,3.903875,7,base,2026-10-03T10:59:09.494186+00:00,,12.19
+CREMA-D,CREMA_1004,female,sad,SAD,en,1004,Crema/1004_IWL_SAD_XX.wav,I would like a new alarm clock.,en,en,1.0,3.3033125,7,base,2026-10-03T10:59:10.598073+00:00,,12.2
+CREMA-D,CREMA_1004,female,angry,ANG,en,1004,Crema/1004_IWW_ANG_XX.wav,I wonder what this is about,en,en,1.0,2.369,6,base,2026-10-03T10:59:18.319038+00:00,,12.8
+CREMA-D,CREMA_1004,female,disgust,DIS,en,1004,Crema/1004_IWW_DIS_XX.wav,I wonder what this is about,en,en,1.0,2.93625,6,base,2026-10-03T10:59:19.496520+00:00,,12.81
+CREMA-D,CREMA_1004,female,fearful,FEA,en,1004,Crema/1004_IWW_FEA_XX.wav,I wonder what this is about?,en,en,1.0,2.6693125,6,base,2026-10-03T10:59:19.859508+00:00,,12.82
+CREMA-D,CREMA_1004,female,happy,HAP,en,1004,Crema/1004_IWW_HAP_XX.wav,I wonder what this is about.,en,en,1.0,3.2699375,6,base,2026-10-03T10:59:20.184503+00:00,,12.8
+CREMA-D,CREMA_1004,female,neutral,NEU,en,1004,Crema/1004_IWW_NEU_XX.wav,I wonder what this is about.,en,en,1.0,3.036375,6,base,2026-10-03T10:59:20.518449+00:00,,12.78
+CREMA-D,CREMA_1004,female,sad,SAD,en,1004,Crema/1004_IWW_SAD_XX.wav,I wonder what this is about?,en,en,1.0,2.8361875,6,base,2026-10-03T10:59:20.842707+00:00,,12.77
+CREMA-D,CREMA_1004,female,angry,ANG,en,1004,Crema/1004_MTI_ANG_XX.wav,Maybe tomorrow it will be cold.,en,en,1.0,3.3033125,6,base,2026-10-03T10:59:21.198083+00:00,,12.76
+CREMA-D,CREMA_1004,female,disgust,DIS,en,1004,Crema/1004_MTI_DIS_XX.wav,Maybe tomorrow it will be cold.,en,en,1.0,3.6369375,6,base,2026-10-03T10:59:21.544861+00:00,,12.76
+CREMA-D,CREMA_1004,female,fearful,FEA,en,1004,Crema/1004_MTI_FEA_XX.wav,Maybe tomorrow it will be cold.,en,en,1.0,3.2031875,6,base,2026-10-03T10:59:21.895695+00:00,,12.77
+CREMA-D,CREMA_1004,female,happy,HAP,en,1004,Crema/1004_MTI_HAP_XX.wav,Maybe tomorrow it will be cold,en,en,1.0,3.2031875,6,base,2026-10-03T10:59:22.254781+00:00,,12.76
+CREMA-D,CREMA_1004,female,neutral,NEU,en,1004,Crema/1004_MTI_NEU_XX.wav,Maybe tomorrow it will be cold.,en,en,1.0,3.7036875,6,base,2026-10-03T10:59:23.393742+00:00,,12.79
+CREMA-D,CREMA_1004,female,sad,SAD,en,1004,Crema/1004_MTI_SAD_XX.wav,maybe tomorrow it will be cold,en,en,1.0,3.3033125,6,base,2026-10-03T10:59:30.879421+00:00,,12.56
+CREMA-D,CREMA_1004,female,angry,ANG,en,1004,Crema/1004_TAI_ANG_XX.wav,The airplane is almost full.,en,en,1.0,3.37,5,base,2026-10-03T10:59:31.957507+00:00,,12.46
+CREMA-D,CREMA_1004,female,disgust,DIS,en,1004,Crema/1004_TAI_DIS_XX.wav,The airplane is almost full.,en,en,1.0,3.903875,5,base,2026-10-03T10:59:32.269500+00:00,,12.41
+CREMA-D,CREMA_1004,female,fearful,FEA,en,1004,Crema/1004_TAI_FEA_XX.wav,The airplane is almost full.,en,en,1.0,2.93625,5,base,2026-10-03T10:59:32.570210+00:00,,12.39
+CREMA-D,CREMA_1004,female,happy,HAP,en,1004,Crema/1004_TAI_HAP_XX.wav,Beer plane is almost full.,en,en,1.0,2.602625,5,base,2026-10-03T10:59:32.876817+00:00,,12.36
+CREMA-D,CREMA_1004,female,neutral,NEU,en,1004,Crema/1004_TAI_NEU_XX.wav,The airplane is almost full.,en,en,1.0,3.470125,5,base,2026-10-03T10:59:33.218326+00:00,,12.38
+CREMA-D,CREMA_1004,female,sad,SAD,en,1004,Crema/1004_TAI_SAD_XX.wav,The airplane is almost full.,en,en,1.0,3.43675,5,base,2026-10-03T10:59:33.520174+00:00,,12.32
+CREMA-D,CREMA_1004,female,angry,ANG,en,1004,Crema/1004_TIE_ANG_XX.wav,That is exactly what happened!,en,en,1.0,2.8361875,5,base,2026-10-03T10:59:33.928649+00:00,,12.38
+CREMA-D,CREMA_1004,female,disgust,DIS,en,1004,Crema/1004_TIE_DIS_XX.wav,That is exactly what happened.,en,en,1.0,4.3376875,5,base,2026-10-03T10:59:34.233655+00:00,,12.34
+CREMA-D,CREMA_1004,female,fearful,FEA,en,1004,Crema/1004_TIE_FEA_XX.wav,That is exactly what happened.,en,en,1.0,2.7694375,5,base,2026-10-03T10:59:34.544233+00:00,,12.29
+CREMA-D,CREMA_1004,female,happy,HAP,en,1004,Crema/1004_TIE_HAP_XX.wav,That is exactly what happened.,en,en,1.0,2.969625,5,base,2026-10-03T10:59:35.692883+00:00,,12.3
+CREMA-D,CREMA_1004,female,neutral,NEU,en,1004,Crema/1004_TIE_NEU_XX.wav,That is exactly what happened.,en,en,1.0,2.3356875,5,base,2026-10-03T10:59:42.917713+00:00,,12.04
+CREMA-D,CREMA_1004,female,sad,SAD,en,1004,Crema/1004_TIE_SAD_XX.wav,Everything's exactly what happened.,en,en,1.0,3.003,4,base,2026-10-03T10:59:44.166112+00:00,,12.21
+CREMA-D,CREMA_1004,female,angry,ANG,en,1004,Crema/1004_TSI_ANG_XX.wav,The surface is slick.,en,en,1.0,2.369,4,base,2026-10-03T10:59:44.593919+00:00,,12.32
+CREMA-D,CREMA_1004,female,disgust,DIS,en,1004,Crema/1004_TSI_DIS_XX.wav,The surface is slick.,en,en,1.0,3.036375,4,base,2026-10-03T10:59:45.025675+00:00,,12.45
+CREMA-D,CREMA_1004,female,fearful,FEA,en,1004,Crema/1004_TSI_FEA_XX.wav,The surface is slick.,en,en,1.0,2.902875,4,base,2026-10-03T10:59:45.372009+00:00,,12.49
+CREMA-D,CREMA_1004,female,happy,HAP,en,1004,Crema/1004_TSI_HAP_XX.wav,The surface is slick.,en,en,1.0,2.3356875,4,base,2026-10-03T10:59:45.645487+00:00,,12.43
+CREMA-D,CREMA_1004,female,neutral,NEU,en,1004,Crema/1004_TSI_NEU_XX.wav,The surface is slick.,en,en,1.0,2.2355625,4,base,2026-10-03T10:59:45.957558+00:00,,12.44
+CREMA-D,CREMA_1004,female,sad,SAD,en,1004,Crema/1004_TSI_SAD_XX.wav,The surface is slick.,en,en,1.0,2.43575,4,base,2026-10-03T10:59:46.252808+00:00,,12.32
+CREMA-D,CREMA_1004,female,angry,ANG,en,1004,Crema/1004_WSI_ANG_XX.wav,We'll stop in a couple of minutes.,en,en,1.0,3.003,7,base,2026-10-03T10:59:46.621063+00:00,,12.39
+CREMA-D,CREMA_1004,female,disgust,DIS,en,1004,Crema/1004_WSI_DIS_XX.wav,We'll stop in a couple of minutes,en,en,1.0,3.5035,7,base,2026-10-03T10:59:46.998973+00:00,,12.45
+CREMA-D,CREMA_1004,female,fearful,FEA,en,1004,Crema/1004_WSI_FEA_XX.wav,Oskar people have a couple of minutes.,en,en,1.0,2.602625,7,base,2026-10-03T11:00:23.080348+00:00,,47.39
+CREMA-D,CREMA_1004,female,happy,HAP,en,1004,Crema/1004_WSI_HAP_XX.wav,We'll stop in a couple of minutes!,en,en,1.0,2.56925,7,base,2026-10-03T10:59:55.831809+00:00,,12.91
+CREMA-D,CREMA_1004,female,neutral,NEU,en,1004,Crema/1004_WSI_NEU_XX.wav,We'll stop in a couple of minutes.,en,en,1.0,3.2365625,7,base,2026-10-03T10:59:56.938816+00:00,,12.77
+CREMA-D,CREMA_1004,female,sad,SAD,en,1004,Crema/1004_WSI_SAD_XX.wav,We'll swap in a couple of minutes.,en,en,1.0,3.7370625,7,base,2026-10-03T10:59:57.328085+00:00,,12.73
+CREMA-D,CREMA_1006,female,angry,ANG,en,1006,Crema/1006_DFA_ANG_XX.wav,Don't forget to jack it!,en,en,1.0,2.602625,5,base,2026-10-03T10:59:57.661727+00:00,,12.63
+CREMA-D,CREMA_1006,female,disgust,DIS,en,1006,Crema/1006_DFA_DIS_XX.wav,Don't forget to check it,en,en,1.0,2.7694375,5,base,2026-10-03T10:59:58.006824+00:00,,12.63
+CREMA-D,CREMA_1006,female,fearful,FEA,en,1006,Crema/1006_DFA_FEA_XX.wav,Don't forget a jacket,en,en,1.0,2.369,4,base,2026-10-03T10:59:58.472636+00:00,,12.82
+CREMA-D,CREMA_1006,female,happy,HAP,en,1006,Crema/1006_DFA_HAP_XX.wav,Don't forget a jacket!,en,en,1.0,2.3023125,4,base,2026-10-03T10:59:58.963651+00:00,,13.01
+CREMA-D,CREMA_1006,female,neutral,NEU,en,1006,Crema/1006_DFA_NEU_XX.wav,Don't forget the jacket.,en,en,1.0,2.56925,4,base,2026-10-03T10:59:59.335597+00:00,,13.08
+CREMA-D,CREMA_1006,female,sad,SAD,en,1006,Crema/1006_DFA_SAD_XX.wav,Don't forget a jacket,en,en,1.0,2.6693125,4,base,2026-10-03T10:59:59.722116+00:00,,13.1
+CREMA-D,CREMA_1006,female,angry,ANG,en,1006,Crema/1006_IEO_ANG_HI.wav,It's 11 o'clock,en,en,1.0,2.56925,3,base,2026-10-03T11:00:00.098587+00:00,,13.1
+CREMA-D,CREMA_1006,female,angry,ANG,en,1006,Crema/1006_IEO_ANG_LO.wav,It's 11 o'clock.,en,en,1.0,2.5025,3,base,2026-10-03T11:00:09.749058+00:00,,13.92
+CREMA-D,CREMA_1006,female,angry,ANG,en,1006,Crema/1006_IEO_ANG_MD.wav,It's 11 o'clock.,en,en,1.0,1.8018125,3,base,2026-10-03T11:00:10.733417+00:00,,13.79
+CREMA-D,CREMA_1006,female,disgust,DIS,en,1006,Crema/1006_IEO_DIS_HI.wav,It's 11 o'clock.,en,en,1.0,3.2365625,3,base,2026-10-03T11:00:11.055239+00:00,,13.73
+CREMA-D,CREMA_1006,female,disgust,DIS,en,1006,Crema/1006_IEO_DIS_LO.wav,It's a lot look like,en,en,1.0,2.06875,5,base,2026-10-03T11:00:11.405848+00:00,,13.74
+CREMA-D,CREMA_1006,female,disgust,DIS,en,1006,Crema/1006_IEO_DIS_MD.wav,It's 11 o'clock.,en,en,1.0,3.003,3,base,2026-10-03T11:00:11.923243+00:00,,13.92
+CREMA-D,CREMA_1006,female,fearful,FEA,en,1006,Crema/1006_IEO_FEA_HI.wav,It's 11 o'clock,en,en,1.0,2.6359375,3,base,2026-10-03T11:00:12.282974+00:00,,13.81
+CREMA-D,CREMA_1006,female,fearful,FEA,en,1006,Crema/1006_IEO_FEA_LO.wav,It's 11 o'clock.,en,en,1.0,2.1688125,3,base,2026-10-03T11:00:12.778702+00:00,,13.81
+CREMA-D,CREMA_1006,female,fearful,FEA,en,1006,Crema/1006_IEO_FEA_MD.wav,It's 11 o'clock.,en,en,1.0,2.3023125,3,base,2026-10-03T11:00:13.209164+00:00,,13.87
+CREMA-D,CREMA_1006,female,happy,HAP,en,1006,Crema/1006_IEO_HAP_HI.wav,It's 11 o'clock!,en,en,1.0,1.8351875,3,base,2026-10-03T11:00:13.560440+00:00,,13.84
+CREMA-D,CREMA_1006,female,happy,HAP,en,1006,Crema/1006_IEO_HAP_LO.wav,It's 11 o'clock,en,en,1.0,1.7016875,3,base,2026-10-03T11:00:13.882480+00:00,,13.78
+CREMA-D,CREMA_1006,female,happy,HAP,en,1006,Crema/1006_IEO_HAP_MD.wav,It's 11 o'clock.,en,en,1.0,2.2689375,3,base,2026-10-03T11:00:22.462425+00:00,,12.71
+CREMA-D,CREMA_1006,female,neutral,NEU,en,1006,Crema/1006_IEO_NEU_XX.wav,It's a lovely clock.,en,en,1.0,2.102125,4,base,2026-10-03T11:00:23.380749+00:00,,12.65
+CREMA-D,CREMA_1006,female,sad,SAD,en,1006,Crema/1006_IEO_SAD_HI.wav,It's when the clock...,en,en,1.0,2.2826875,4,base,2026-10-03T11:00:23.769508+00:00,,12.71
+CREMA-D,CREMA_1006,female,sad,SAD,en,1006,Crema/1006_IEO_SAD_LO.wav,It's a lot of work.,en,en,1.0,1.8351875,5,base,2026-10-03T11:00:24.082319+00:00,,12.67
+CREMA-D,CREMA_1006,female,sad,SAD,en,1006,Crema/1006_IEO_SAD_MD.wav,It's a lovely clock.,en,en,1.0,1.901875,4,base,2026-10-03T11:00:24.471931+00:00,,12.55
+CREMA-D,CREMA_1006,female,angry,ANG,en,1006,Crema/1006_IOM_ANG_XX.wav,I'm on my way to the meeting.,en,en,1.0,3.2699375,7,base,2026-10-03T11:00:24.826725+00:00,,12.54
+CREMA-D,CREMA_1006,female,disgust,DIS,en,1006,Crema/1006_IOM_DIS_XX.wav,I'm on my way to the meeting.,en,en,1.0,3.2365625,7,base,2026-10-03T11:00:25.185050+00:00,,12.4
+CREMA-D,CREMA_1006,female,fearful,FEA,en,1006,Crema/1006_IOM_FEA_XX.wav,I'm on my way to the meeting.,en,en,1.0,3.7704375,7,base,2026-10-03T11:00:25.544841+00:00,,12.34
+CREMA-D,CREMA_1006,female,happy,HAP,en,1006,Crema/1006_IOM_HAP_XX.wav,I'm on my way to the meeting.,en,en,1.0,2.6693125,7,base,2026-10-03T11:00:25.904594+00:00,,12.34
+CREMA-D,CREMA_1006,female,neutral,NEU,en,1006,Crema/1006_IOM_NEU_XX.wav,I'm on my way to the meeting.,en,en,1.0,3.2365625,7,base,2026-10-03T11:00:26.263057+00:00,,12.38
+CREMA-D,CREMA_1006,female,sad,SAD,en,1006,Crema/1006_IOM_SAD_XX.wav,I'm on my way to the meeting.,en,en,1.0,3.003,7,base,2026-10-03T11:00:34.798574+00:00,,12.34
+CREMA-D,CREMA_1006,female,angry,ANG,en,1006,Crema/1006_ITH_ANG_XX.wav,I think I have a doctor's appointment.,en,en,1.0,3.2031875,7,base,2026-10-03T11:00:35.158573+00:00,,12.08
+CREMA-D,CREMA_1006,female,disgust,DIS,en,1006,Crema/1006_ITH_DIS_XX.wav,I think I have a doctor's appointment.,en,en,1.0,4.2041875,7,base,2026-10-03T11:00:35.519308+00:00,,12.14
+CREMA-D,CREMA_1006,female,fearful,FEA,en,1006,Crema/1006_ITH_FEA_XX.wav,I think I have a doctor's appointment.,en,en,1.0,3.2365625,7,base,2026-10-03T11:00:35.942718+00:00,,12.17
+CREMA-D,CREMA_1006,female,happy,HAP,en,1006,Crema/1006_ITH_HAP_XX.wav,I think I have a doctor's appointment.,en,en,1.0,3.036375,7,base,2026-10-03T11:00:36.313037+00:00,,12.23
+CREMA-D,CREMA_1006,female,neutral,NEU,en,1006,Crema/1006_ITH_NEU_XX.wav,I think I have a doctor's appointment.,en,en,1.0,3.43675,7,base,2026-10-03T11:00:36.672602+00:00,,12.2
+CREMA-D,CREMA_1006,female,sad,SAD,en,1006,Crema/1006_ITH_SAD_XX.wav,I think I have a doctor's appointment.,en,en,1.0,3.7036875,7,base,2026-10-03T11:00:37.058457+00:00,,12.23
+CREMA-D,CREMA_1006,female,angry,ANG,en,1006,Crema/1006_ITS_ANG_XX.wav,I think I've seen this before.,en,en,1.0,3.2031875,6,base,2026-10-03T11:00:37.400198+00:00,,12.21
+CREMA-D,CREMA_1006,female,disgust,DIS,en,1006,Crema/1006_ITS_DIS_XX.wav,I think I've seen this before.,en,en,1.0,2.2355625,6,base,2026-10-03T11:00:37.760868+00:00,,12.22
+CREMA-D,CREMA_1006,female,fearful,FEA,en,1006,Crema/1006_ITS_FEA_XX.wav,I think I've seen this before.,en,en,1.0,2.969625,6,base,2026-10-03T11:00:38.104156+00:00,,12.2
+CREMA-D,CREMA_1006,female,happy,HAP,en,1006,Crema/1006_ITS_HAP_XX.wav,I think I've seen this before.,en,en,1.0,2.7694375,6,base,2026-10-03T11:00:38.441190+00:00,,12.18
+CREMA-D,CREMA_1006,female,neutral,NEU,en,1006,Crema/1006_ITS_NEU_XX.wav,I think I've seen this before.,en,en,1.0,3.003,6,base,2026-10-03T11:00:47.048297+00:00,,12.25
+CREMA-D,CREMA_1006,female,sad,SAD,en,1006,Crema/1006_ITS_SAD_XX.wav,I think I've seen this before.,en,en,1.0,3.103125,6,base,2026-10-03T11:00:47.389458+00:00,,12.23
+CREMA-D,CREMA_1006,female,angry,ANG,en,1006,Crema/1006_IWL_ANG_XX.wav,I would like a new alarm,en,en,1.0,2.2355625,6,base,2026-10-03T11:00:47.690978+00:00,,12.17
+CREMA-D,CREMA_1006,female,disgust,DIS,en,1006,Crema/1006_IWL_DIS_XX.wav,I would like a new alarm clock.,en,en,1.0,3.470125,7,base,2026-10-03T11:00:48.030832+00:00,,12.09
+CREMA-D,CREMA_1006,female,fearful,FEA,en,1006,Crema/1006_IWL_FEA_XX.wav,I would like a new alarm clock.,en,en,1.0,2.7026875,7,base,2026-10-03T11:00:48.465925+00:00,,12.15
+CREMA-D,CREMA_1006,female,happy,HAP,en,1006,Crema/1006_IWL_HAP_XX.wav,I would like a new alarm clock.,en,en,1.0,2.8361875,7,base,2026-10-03T11:00:48.811683+00:00,,12.14
+CREMA-D,CREMA_1006,female,neutral,NEU,en,1006,Crema/1006_IWL_NEU_XX.wav,I would like a new alarm clock.,en,en,1.0,3.036375,7,base,2026-10-03T11:00:49.168699+00:00,,12.11
+CREMA-D,CREMA_1006,female,sad,SAD,en,1006,Crema/1006_IWL_SAD_XX.wav,I would like to know alarm clock,en,en,1.0,3.1364375,7,base,2026-10-03T11:00:49.536829+00:00,,12.14
+CREMA-D,CREMA_1006,female,angry,ANG,en,1006,Crema/1006_IWW_ANG_XX.wav,I wonder what this is about?,en,en,1.0,2.7360625,6,base,2026-10-03T11:00:49.863590+00:00,,12.1
+CREMA-D,CREMA_1006,female,disgust,DIS,en,1006,Crema/1006_IWW_DIS_XX.wav,I wonder what this is about,en,en,1.0,3.6703125,6,base,2026-10-03T11:00:50.186520+00:00,,12.08
+CREMA-D,CREMA_1006,female,fearful,FEA,en,1006,Crema/1006_IWW_FEA_XX.wav,I wonder what this is about.,en,en,1.0,3.536875,6,base,2026-10-03T11:00:50.507315+00:00,,12.07
+CREMA-D,CREMA_1006,female,happy,HAP,en,1006,Crema/1006_IWW_HAP_XX.wav,I wonder what this is about?,en,en,1.0,2.8028125,6,base,2026-10-03T11:00:59.095386+00:00,,12.05
+CREMA-D,CREMA_1006,female,neutral,NEU,en,1006,Crema/1006_IWW_NEU_XX.wav,I wonder what this is about.,en,en,1.0,3.103125,6,base,2026-10-03T11:00:59.414013+00:00,,12.02
+CREMA-D,CREMA_1006,female,sad,SAD,en,1006,Crema/1006_IWW_SAD_XX.wav,I wonder what this is about?,en,en,1.0,3.8371875,6,base,2026-10-03T11:00:59.739482+00:00,,12.05
+CREMA-D,CREMA_1006,female,angry,ANG,en,1006,Crema/1006_MTI_ANG_XX.wav,Maybe tomorrow it will be cold!,en,en,1.0,3.7704375,6,base,2026-10-03T11:01:00.085974+00:00,,12.05
+CREMA-D,CREMA_1006,female,disgust,DIS,en,1006,Crema/1006_MTI_DIS_XX.wav,Maybe tomorrow it will be cold.,en,en,1.0,3.7370625,6,base,2026-10-03T11:01:00.473164+00:00,,12.01
+CREMA-D,CREMA_1006,female,fearful,FEA,en,1006,Crema/1006_MTI_FEA_XX.wav,Maybe tomorrow it will be cold.,en,en,1.0,4.537875,6,base,2026-10-03T11:01:00.860668+00:00,,12.05
+CREMA-D,CREMA_1006,female,happy,HAP,en,1006,Crema/1006_MTI_HAP_XX.wav,Maybe tomorrow it will be cold.,en,en,1.0,3.603625,6,base,2026-10-03T11:01:01.219430+00:00,,12.05
+CREMA-D,CREMA_1006,female,neutral,NEU,en,1006,Crema/1006_MTI_NEU_XX.wav,Maybe tomorrow it will be cold.,en,en,1.0,4.07075,6,base,2026-10-03T11:01:01.562370+00:00,,12.02
+CREMA-D,CREMA_1006,female,sad,SAD,en,1006,Crema/1006_MTI_SAD_XX.wav,"Maybe tomorrow, it will be cold.",en,en,1.0,4.2375625,6,base,2026-10-03T11:01:01.902846+00:00,,12.04
+CREMA-D,CREMA_1006,female,angry,ANG,en,1006,Crema/1006_TAI_ANG_XX.wav,The airplane is almost full.,en,en,1.0,3.2031875,5,base,2026-10-03T11:01:02.202564+00:00,,12.02
+CREMA-D,CREMA_1006,female,disgust,DIS,en,1006,Crema/1006_TAI_DIS_XX.wav,The airplane is almost full.,en,en,1.0,3.536875,5,base,2026-10-03T11:01:02.522750+00:00,,12.01
+CREMA-D,CREMA_1006,female,fearful,FEA,en,1006,Crema/1006_TAI_FEA_XX.wav,The airplane is almost full.,en,en,1.0,3.37,5,base,2026-10-03T11:01:11.491540+00:00,,12.4
+CREMA-D,CREMA_1006,female,happy,HAP,en,1006,Crema/1006_TAI_HAP_XX.wav,The airplane is almost full.,en,en,1.0,3.903875,5,base,2026-10-03T11:01:11.868766+00:00,,12.45
+CREMA-D,CREMA_1006,female,neutral,NEU,en,1006,Crema/1006_TAI_NEU_XX.wav,The airplane is almost full.,en,en,1.0,3.1698125,5,base,2026-10-03T11:01:12.184576+00:00,,12.44
+CREMA-D,CREMA_1006,female,sad,SAD,en,1006,Crema/1006_TAI_SAD_XX.wav,The airplane is almost full.,en,en,1.0,3.6369375,5,base,2026-10-03T11:01:12.506480+00:00,,12.42
+CREMA-D,CREMA_1006,female,angry,ANG,en,1006,Crema/1006_TIE_ANG_XX.wav,That is exactly what happened.,en,en,1.0,4.1708125,5,base,2026-10-03T11:01:12.833992+00:00,,12.36
+CREMA-D,CREMA_1006,female,disgust,DIS,en,1006,Crema/1006_TIE_DIS_XX.wav,That is exactly what happened.,en,en,1.0,3.37,5,base,2026-10-03T11:01:13.135109+00:00,,12.27
+CREMA-D,CREMA_1006,female,fearful,FEA,en,1006,Crema/1006_TIE_FEA_XX.wav,That is exactly what happened.,en,en,1.0,3.1698125,5,base,2026-10-03T11:01:13.435180+00:00,,12.21
+CREMA-D,CREMA_1006,female,happy,HAP,en,1006,Crema/1006_TIE_HAP_XX.wav,That is exactly what happened.,en,en,1.0,2.469125,5,base,2026-10-03T11:01:13.731029+00:00,,12.17
+CREMA-D,CREMA_1006,female,neutral,NEU,en,1006,Crema/1006_TIE_NEU_XX.wav,That is exactly what happened.,en,en,1.0,2.469125,5,base,2026-10-03T11:01:14.027510+00:00,,12.12
+CREMA-D,CREMA_1006,female,sad,SAD,en,1006,Crema/1006_TIE_SAD_XX.wav,That is exactly what happened.,en,en,1.0,3.6703125,5,base,2026-10-03T11:01:14.346223+00:00,,12.14
+CREMA-D,CREMA_1006,female,angry,ANG,en,1006,Crema/1006_TSI_ANG_XX.wav,The surface is slick!,en,en,1.0,2.5025,4,base,2026-10-03T11:01:14.634170+00:00,,12.11
+CREMA-D,CREMA_1006,female,disgust,DIS,en,1006,Crema/1006_TSI_DIS_XX.wav,The surface is slick.,en,en,1.0,3.2699375,4,base,2026-10-03T11:01:23.380383+00:00,,11.89
+CREMA-D,CREMA_1006,female,fearful,FEA,en,1006,Crema/1006_TSI_FEA_XX.wav,The surface is slid.,en,en,1.0,2.2355625,4,base,2026-10-03T11:01:23.630628+00:00,,11.76
+CREMA-D,CREMA_1006,female,happy,HAP,en,1006,Crema/1006_TSI_HAP_XX.wav,The surface is slick!,en,en,1.0,2.469125,4,base,2026-10-03T11:01:23.871608+00:00,,11.69
+CREMA-D,CREMA_1006,female,neutral,NEU,en,1006,Crema/1006_TSI_NEU_XX.wav,The surface is slick.,en,en,1.0,2.469125,4,base,2026-10-03T11:01:24.132560+00:00,,11.63
+CREMA-D,CREMA_1006,female,sad,SAD,en,1006,Crema/1006_TSI_SAD_XX.wav,The surface is slick.,en,en,1.0,3.06975,4,base,2026-10-03T11:01:24.433007+00:00,,11.6
+CREMA-D,CREMA_1006,female,angry,ANG,en,1006,Crema/1006_WSI_ANG_XX.wav,We'll stop in a couple of minutes.,en,en,1.0,2.7360625,7,base,2026-10-03T11:01:24.672667+00:00,,11.54
+CREMA-D,CREMA_1006,female,disgust,DIS,en,1006,Crema/1006_WSI_DIS_XX.wav,We'll stop in a couple of minutes.,en,en,1.0,2.8695,7,base,2026-10-03T11:01:24.922535+00:00,,11.49
+CREMA-D,CREMA_1006,female,fearful,FEA,en,1006,Crema/1006_WSI_FEA_XX.wav,We'll stop in a couple of minutes.,en,en,1.0,2.969625,7,base,2026-10-03T11:01:25.184288+00:00,,11.45
+CREMA-D,CREMA_1006,female,happy,HAP,en,1006,Crema/1006_WSI_HAP_XX.wav,We'll stop in a couple of minutes,en,en,1.0,2.7360625,7,base,2026-10-03T11:01:25.427600+00:00,,11.4
+CREMA-D,CREMA_1006,female,neutral,NEU,en,1006,Crema/1006_WSI_NEU_XX.wav,We'll stop in a couple of minutes.,en,en,1.0,3.43675,7,base,2026-10-03T11:01:25.680571+00:00,,11.33
+CREMA-D,CREMA_1006,female,sad,SAD,en,1006,Crema/1006_WSI_SAD_XX.wav,We'll stop in a couple of minutes.,en,en,1.0,3.903875,7,base,2026-10-03T11:01:25.972913+00:00,,11.34
+CREMA-D,CREMA_1008,female,angry,ANG,en,1008,Crema/1008_DFA_ANG_XX.wav,Don't forget a jacket!,en,en,1.0,3.103125,4,base,2026-10-03T11:02:46.328273+00:00,,9.94
+CREMA-D,CREMA_1008,female,disgust,DIS,en,1008,Crema/1008_DFA_DIS_XX.wav,Don't forget a jacket.,en,en,1.0,3.6369375,4,base,2026-10-03T11:02:46.542954+00:00,,9.95
+CREMA-D,CREMA_1008,female,fearful,FEA,en,1008,Crema/1008_DFA_FEA_XX.wav,Don't forget a jacket!,en,en,1.0,2.56925,4,base,2026-10-03T11:02:47.393042+00:00,,10.17
+CREMA-D,CREMA_1008,female,happy,HAP,en,1008,Crema/1008_DFA_HAP_XX.wav,Don't forget a jacket!,en,en,1.0,3.2031875,4,base,2026-10-03T11:02:53.343973+00:00,,9.72
+CREMA-D,CREMA_1008,female,neutral,NEU,en,1008,Crema/1008_DFA_NEU_XX.wav,Don't forget a jacket,en,en,1.0,2.402375,4,base,2026-10-03T11:02:54.218668+00:00,,9.73
+CREMA-D,CREMA_1008,female,sad,SAD,en,1008,Crema/1008_DFA_SAD_XX.wav,Don't forget a jacket,en,en,1.0,3.7370625,4,base,2026-10-03T11:02:54.444516+00:00,,9.69
+CREMA-D,CREMA_1008,female,angry,ANG,en,1008,Crema/1008_IEO_ANG_HI.wav,It's 11 o'clock!,en,en,1.0,2.8695625,3,base,2026-10-03T11:02:55.134282+00:00,,9.9
+CREMA-D,CREMA_1008,female,angry,ANG,en,1008,Crema/1008_IEO_ANG_LO.wav,It's 11 o'clock.,en,en,1.0,2.3023125,3,base,2026-10-03T11:02:55.398129+00:00,,9.88
+CREMA-D,CREMA_1008,female,angry,ANG,en,1008,Crema/1008_IEO_ANG_MD.wav,It's 11 o'clock!,en,en,1.0,2.56925,3,base,2026-10-03T11:02:55.628558+00:00,,9.79
+CREMA-D,CREMA_1008,female,disgust,DIS,en,1008,Crema/1008_IEO_DIS_HI.wav,It's eleven o'clock!,en,en,1.0,3.403375,3,base,2026-10-03T11:02:55.868341+00:00,,9.76
+CREMA-D,CREMA_1008,female,disgust,DIS,en,1008,Crema/1008_IEO_DIS_LO.wav,It's 11 o'clock.,en,en,1.0,2.6359375,3,base,2026-10-03T11:02:56.107755+00:00,,9.78
+CREMA-D,CREMA_1008,female,disgust,DIS,en,1008,Crema/1008_IEO_DIS_MD.wav,It's 11 o'clock.,en,en,1.0,3.1364375,3,base,2026-10-03T11:02:56.336762+00:00,,9.79
+CREMA-D,CREMA_1008,female,fearful,FEA,en,1008,Crema/1008_IEO_FEA_HI.wav,It's 11 o'clock!,en,en,1.0,3.036375,3,base,2026-10-03T11:02:57.202866+00:00,,9.81
+CREMA-D,CREMA_1008,female,fearful,FEA,en,1008,Crema/1008_IEO_FEA_LO.wav,It's 11 o'clock!,en,en,1.0,2.469125,3,base,2026-10-03T11:03:03.214476+00:00,,9.87
+CREMA-D,CREMA_1008,female,fearful,FEA,en,1008,Crema/1008_IEO_FEA_MD.wav,It's 11 o'clock.,en,en,1.0,2.002,3,base,2026-10-03T11:03:04.118394+00:00,,9.9
+CREMA-D,CREMA_1008,female,happy,HAP,en,1008,Crema/1008_IEO_HAP_HI.wav,It's 11 o'clock!,en,en,1.0,2.602625,3,base,2026-10-03T11:03:04.369490+00:00,,9.92
+CREMA-D,CREMA_1008,female,happy,HAP,en,1008,Crema/1008_IEO_HAP_LO.wav,It's 11 o'clock.,en,en,1.0,2.2021875,3,base,2026-10-03T11:03:05.078398+00:00,,9.94
+CREMA-D,CREMA_1008,female,happy,HAP,en,1008,Crema/1008_IEO_HAP_MD.wav,It's a love in a clock!,en,en,1.0,2.402375,6,base,2026-10-03T11:03:05.328061+00:00,,9.93
+CREMA-D,CREMA_1008,female,neutral,NEU,en,1008,Crema/1008_IEO_NEU_XX.wav,It's 11 o'clock.,en,en,1.0,1.401375,3,base,2026-10-03T11:03:05.561821+00:00,,9.93
+CREMA-D,CREMA_1008,female,sad,SAD,en,1008,Crema/1008_IEO_SAD_HI.wav,It's 11 o'clock.,en,en,1.0,3.2699375,3,base,2026-10-03T11:03:05.792079+00:00,,9.92
+CREMA-D,CREMA_1008,female,sad,SAD,en,1008,Crema/1008_IEO_SAD_LO.wav,It's 11 o'clock.,en,en,1.0,2.93625,3,base,2026-10-03T11:03:06.020160+00:00,,9.91
+CREMA-D,CREMA_1008,female,sad,SAD,en,1008,Crema/1008_IEO_SAD_MD.wav,It's 11 o'clock.,en,en,1.0,2.469125,3,base,2026-10-03T11:03:06.254746+00:00,,9.92
+CREMA-D,CREMA_1008,female,angry,ANG,en,1008,Crema/1008_IOM_ANG_XX.wav,I'm on my way to the meeting.,en,en,1.0,3.6703125,7,base,2026-10-03T11:03:07.147608+00:00,,9.94
+CREMA-D,CREMA_1008,female,disgust,DIS,en,1008,Crema/1008_IOM_DIS_XX.wav,I'm on my way to the meeting.,en,en,1.0,3.6369375,7,base,2026-10-03T11:03:13.189125+00:00,,9.97
+CREMA-D,CREMA_1008,female,fearful,FEA,en,1008,Crema/1008_IOM_FEA_XX.wav,I'm on my way to the meeting.,en,en,1.0,3.8038125,7,base,2026-10-03T11:03:14.079310+00:00,,9.96
+CREMA-D,CREMA_1008,female,happy,HAP,en,1008,Crema/1008_IOM_HAP_XX.wav,I'm on my way to the meeting,en,en,1.0,2.6359375,7,base,2026-10-03T11:03:14.325003+00:00,,9.95
+CREMA-D,CREMA_1008,female,neutral,NEU,en,1008,Crema/1008_IOM_NEU_XX.wav,I'm on my way to the meeting.,en,en,1.0,2.43575,7,base,2026-10-03T11:03:15.219238+00:00,,10.14
+CREMA-D,CREMA_1008,female,sad,SAD,en,1008,Crema/1008_IOM_SAD_XX.wav,I'm on my way to the meeting.,en,en,1.0,3.7036875,7,base,2026-10-03T11:03:15.467379+00:00,,10.14
+CREMA-D,CREMA_1008,female,angry,ANG,en,1008,Crema/1008_ITH_ANG_XX.wav,I think I have a doctor's appointment.,en,en,1.0,4.2375625,7,base,2026-10-03T11:03:15.714492+00:00,,10.15
+CREMA-D,CREMA_1008,female,disgust,DIS,en,1008,Crema/1008_ITH_DIS_XX.wav,I think I have a doctor's appointment.,en,en,1.0,3.8038125,7,base,2026-10-03T11:03:15.989165+00:00,,10.2
+CREMA-D,CREMA_1008,female,fearful,FEA,en,1008,Crema/1008_ITH_FEA_XX.wav,I think I have a doctor's appointment.,en,en,1.0,4.1374375,7,base,2026-10-03T11:03:16.255557+00:00,,10.23
+CREMA-D,CREMA_1008,female,happy,HAP,en,1008,Crema/1008_ITH_HAP_XX.wav,I think I have a dog.,en,en,1.0,2.2355625,6,base,2026-10-03T11:03:16.474924+00:00,,10.22
+CREMA-D,CREMA_1008,female,neutral,NEU,en,1008,Crema/1008_ITH_NEU_XX.wav,I think I have a doctor's appointment.,en,en,1.0,3.103125,7,base,2026-10-03T11:03:17.324095+00:00,,10.18
+CREMA-D,CREMA_1008,female,sad,SAD,en,1008,Crema/1008_ITH_SAD_XX.wav,I think I have a doctor's appointment.,en,en,1.0,4.3710625,7,base,2026-10-03T11:03:18.825416+00:00,,9.78
+CREMA-D,CREMA_1008,female,angry,ANG,en,1008,Crema/1008_ITS_ANG_XX.wav,I think I've seen this before.,en,en,1.0,3.1698125,6,base,2026-10-03T11:03:23.054377+00:00,,9.86
+CREMA-D,CREMA_1008,female,disgust,DIS,en,1008,Crema/1008_ITS_DIS_XX.wav,I think I've seen this before.,en,en,1.0,3.1364375,6,base,2026-10-03T11:03:23.917948+00:00,,9.84
+CREMA-D,CREMA_1008,female,fearful,FEA,en,1008,Crema/1008_ITS_FEA_XX.wav,I think I've seen this before.,en,en,1.0,3.1698125,6,base,2026-10-03T11:03:24.163267+00:00,,9.84
+CREMA-D,CREMA_1008,female,happy,HAP,en,1008,Crema/1008_ITS_HAP_XX.wav,I think I've seen this before!,en,en,1.0,2.6693125,6,base,2026-10-03T11:03:25.031360+00:00,,9.81
+CREMA-D,CREMA_1008,female,neutral,NEU,en,1008,Crema/1008_ITS_NEU_XX.wav,I think I've seen this before.,en,en,1.0,3.1698125,6,base,2026-10-03T11:03:25.267117+00:00,,9.8
+CREMA-D,CREMA_1008,female,sad,SAD,en,1008,Crema/1008_ITS_SAD_XX.wav,I think I've seen this before.,en,en,1.0,3.403375,6,base,2026-10-03T11:03:25.535648+00:00,,9.82
+CREMA-D,CREMA_1008,female,angry,ANG,en,1008,Crema/1008_IWL_ANG_XX.wav,I would like a new alarm clock!,en,en,1.0,3.8705625,7,base,2026-10-03T11:03:25.770992+00:00,,9.78
+CREMA-D,CREMA_1008,female,disgust,DIS,en,1008,Crema/1008_IWL_DIS_XX.wav,I would like a new alarm clock!,en,en,1.0,3.536875,7,base,2026-10-03T11:03:26.011539+00:00,,9.75
+CREMA-D,CREMA_1008,female,fearful,FEA,en,1008,Crema/1008_IWL_FEA_XX.wav,I would like a new alarm clock!,en,en,1.0,3.3033125,7,base,2026-10-03T11:03:26.249910+00:00,,9.77
+CREMA-D,CREMA_1008,female,happy,HAP,en,1008,Crema/1008_IWL_HAP_XX.wav,I would like a new alarm clock.,en,en,1.0,2.6359375,7,base,2026-10-03T11:03:27.111905+00:00,,9.79
+CREMA-D,CREMA_1008,female,neutral,NEU,en,1008,Crema/1008_IWL_NEU_XX.wav,I would like a new alarm clock.,en,en,1.0,2.6693125,7,base,2026-10-03T11:03:28.597435+00:00,,9.77
+CREMA-D,CREMA_1008,female,sad,SAD,en,1008,Crema/1008_IWL_SAD_XX.wav,I would like a new alarm clock.,en,en,1.0,3.93725,7,base,2026-10-03T11:03:32.757824+00:00,,9.7
+CREMA-D,CREMA_1008,female,angry,ANG,en,1008,Crema/1008_IWW_ANG_XX.wav,I wonder what this is about.,en,en,1.0,3.470125,6,base,2026-10-03T11:03:33.777943+00:00,,9.86
+CREMA-D,CREMA_1008,female,disgust,DIS,en,1008,Crema/1008_IWW_DIS_XX.wav,I wonder what this is?,en,en,1.0,2.2355625,5,base,2026-10-03T11:03:34.019685+00:00,,9.86
+CREMA-D,CREMA_1008,female,fearful,FEA,en,1008,Crema/1008_IWW_FEA_XX.wav,I wonder what this is about.,en,en,1.0,2.7026875,6,base,2026-10-03T11:03:34.944704+00:00,,9.91
+CREMA-D,CREMA_1008,female,happy,HAP,en,1008,Crema/1008_IWW_HAP_XX.wav,I wonder what this is about.,en,en,1.0,3.103125,6,base,2026-10-03T11:03:35.175934+00:00,,9.91
+CREMA-D,CREMA_1008,female,neutral,NEU,en,1008,Crema/1008_IWW_NEU_XX.wav,I wonder what this is about.,en,en,1.0,2.6359375,6,base,2026-10-03T11:03:35.405633+00:00,,9.87
+CREMA-D,CREMA_1008,female,sad,SAD,en,1008,Crema/1008_IWW_SAD_XX.wav,I wonder what this is about.,en,en,1.0,3.06975,6,base,2026-10-03T11:03:35.631570+00:00,,9.86
+CREMA-D,CREMA_1008,female,angry,ANG,en,1008,Crema/1008_MTI_ANG_XX.wav,Maybe tomorrow it will be cold.,en,en,1.0,3.536875,6,base,2026-10-03T11:03:35.880105+00:00,,9.87
+CREMA-D,CREMA_1008,female,disgust,DIS,en,1008,Crema/1008_MTI_DIS_XX.wav,Maybe tomorrow it will be cold.,en,en,1.0,3.8371875,6,base,2026-10-03T11:03:36.123540+00:00,,9.87
+CREMA-D,CREMA_1008,female,fearful,FEA,en,1008,Crema/1008_MTI_FEA_XX.wav,Maybe tomorrow we will be cold,en,en,1.0,3.57025,6,base,2026-10-03T11:03:36.974123+00:00,,9.86
+CREMA-D,CREMA_1008,female,happy,HAP,en,1008,Crema/1008_MTI_HAP_XX.wav,Maybe tomorrow it will be cold.,en,en,1.0,3.2365625,6,base,2026-10-03T11:03:38.658300+00:00,,10.06
+CREMA-D,CREMA_1008,female,neutral,NEU,en,1008,Crema/1008_MTI_NEU_XX.wav,Maybe tomorrow it will be cold,en,en,1.0,2.902875,6,base,2026-10-03T11:03:43.362422+00:00,,10.6
+CREMA-D,CREMA_1008,female,sad,SAD,en,1008,Crema/1008_MTI_SAD_XX.wav,Maybe tomorrow it will be cold.,en,en,1.0,3.603625,6,base,2026-10-03T11:03:44.591562+00:00,,10.81
+CREMA-D,CREMA_1008,female,angry,ANG,en,1008,Crema/1008_TAI_ANG_XX.wav,The airplane is almost full.,en,en,1.0,3.8038125,5,base,2026-10-03T11:03:44.900813+00:00,,10.88
+CREMA-D,CREMA_1008,female,disgust,DIS,en,1008,Crema/1008_TAI_DIS_XX.wav,The airplane is almost full.,en,en,1.0,4.104125,5,base,2026-10-03T11:03:45.997989+00:00,,11.05
+CREMA-D,CREMA_1008,female,fearful,FEA,en,1008,Crema/1008_TAI_FEA_XX.wav,The airplane is almost full!,en,en,1.0,3.470125,5,base,2026-10-03T11:03:46.295061+00:00,,11.12
+CREMA-D,CREMA_1008,female,happy,HAP,en,1008,Crema/1008_TAI_HAP_XX.wav,The airplane is almost full.,en,en,1.0,3.2031875,5,base,2026-10-03T11:03:46.603642+00:00,,11.2
+CREMA-D,CREMA_1008,female,neutral,NEU,en,1008,Crema/1008_TAI_NEU_XX.wav,The airplane is almost full.,en,en,1.0,3.6369375,5,base,2026-10-03T11:03:46.907654+00:00,,11.27
+CREMA-D,CREMA_1008,female,sad,SAD,en,1008,Crema/1008_TAI_SAD_XX.wav,The airplane is almost full.,en,en,1.0,3.7036875,5,base,2026-10-03T11:03:47.203682+00:00,,11.32
+CREMA-D,CREMA_1008,female,angry,ANG,en,1008,Crema/1008_TIE_ANG_XX.wav,That is exactly what happened.,en,en,1.0,4.971625,5,base,2026-10-03T11:03:47.531193+00:00,,11.41
+CREMA-D,CREMA_1008,female,disgust,DIS,en,1008,Crema/1008_TIE_DIS_XX.wav,That is exactly what happened.,en,en,1.0,4.8381875,5,base,2026-10-03T11:03:48.617021+00:00,,11.64
+CREMA-D,CREMA_1008,female,fearful,FEA,en,1008,Crema/1008_TIE_FEA_XX.wav,That is exactly what happened.,en,en,1.0,4.5045,5,base,2026-10-03T11:03:50.404827+00:00,,11.75
+CREMA-D,CREMA_1008,female,happy,HAP,en,1008,Crema/1008_TIE_HAP_XX.wav,That is exactly what happened.,en,en,1.0,3.403375,5,base,2026-10-03T11:03:55.074572+00:00,,11.71
+CREMA-D,CREMA_1008,female,neutral,NEU,en,1008,Crema/1008_TIE_NEU_XX.wav,That is exactly what happened.,en,en,1.0,3.036375,5,base,2026-10-03T11:03:56.114669+00:00,,11.52
+CREMA-D,CREMA_1008,female,sad,SAD,en,1008,Crema/1008_TIE_SAD_XX.wav,That is exactly what happened.,en,en,1.0,4.7046875,5,base,2026-10-03T11:03:56.416790+00:00,,11.52
+CREMA-D,CREMA_1008,female,angry,ANG,en,1008,Crema/1008_TSI_ANG_XX.wav,The surface is slick!,en,en,1.0,2.969625,4,base,2026-10-03T11:03:57.428221+00:00,,11.43
+CREMA-D,CREMA_1008,female,disgust,DIS,en,1008,Crema/1008_TSI_DIS_XX.wav,The surface is slick!,en,en,1.0,3.036375,4,base,2026-10-03T11:03:57.704773+00:00,,11.41
+CREMA-D,CREMA_1008,female,fearful,FEA,en,1008,Crema/1008_TSI_FEA_XX.wav,The surface is slick!,en,en,1.0,2.3356875,4,base,2026-10-03T11:03:57.982758+00:00,,11.38
+CREMA-D,CREMA_1008,female,happy,HAP,en,1008,Crema/1008_TSI_HAP_XX.wav,The surface is slick!,en,en,1.0,3.1698125,4,base,2026-10-03T11:03:58.261381+00:00,,11.35
+CREMA-D,CREMA_1008,female,neutral,NEU,en,1008,Crema/1008_TSI_NEU_XX.wav,The surface is slick.,en,en,1.0,3.6703125,4,base,2026-10-03T11:03:58.535608+00:00,,11.33
+CREMA-D,CREMA_1008,female,sad,SAD,en,1008,Crema/1008_TSI_SAD_XX.wav,The surface is slick.,en,en,1.0,3.003,4,base,2026-10-03T11:03:58.819363+00:00,,11.29
+CREMA-D,CREMA_1018,female,angry,ANG,en,1018,Crema/1018_DFA_ANG_XX.wav,Don't forget a jacket!,en,en,1.0,1.968625,4,base,2026-10-03T11:09:24.942191+00:00,,10.58
+CREMA-D,CREMA_1018,female,disgust,DIS,en,1018,Crema/1018_DFA_DIS_XX.wav,Don't forget a jacket,en,en,1.0,2.3023125,4,base,2026-10-03T11:09:25.165542+00:00,,10.6
+CREMA-D,CREMA_1018,female,fearful,FEA,en,1018,Crema/1018_DFA_FEA_XX.wav,Don't forget the jacket.,en,en,1.0,2.1354375,4,base,2026-10-03T11:09:26.126782+00:00,,10.66
+CREMA-D,CREMA_1018,female,happy,HAP,en,1018,Crema/1018_DFA_HAP_XX.wav,Don't forget a jacket,en,en,1.0,1.6349375,4,base,2026-10-03T11:09:26.423448+00:00,,10.75
+CREMA-D,CREMA_1018,female,neutral,NEU,en,1018,Crema/1018_DFA_NEU_XX.wav,Don't forget a jacket.,en,en,1.0,2.002,4,base,2026-10-03T11:09:26.657892+00:00,,10.75
+CREMA-D,CREMA_1018,female,sad,SAD,en,1018,Crema/1018_DFA_SAD_XX.wav,Don't forget a jacket.,en,en,1.0,1.6349375,4,base,2026-10-03T11:09:26.896832+00:00,,10.7
+CREMA-D,CREMA_1018,female,angry,ANG,en,1018,Crema/1018_IEO_ANG_HI.wav,It's 11 o'clock!,en,en,1.0,2.7026875,3,base,2026-10-03T11:09:27.900947+00:00,,11.15
+CREMA-D,CREMA_1018,female,angry,ANG,en,1018,Crema/1018_IEO_ANG_LO.wav,It's 11 o'clock,en,en,1.0,2.3023125,3,base,2026-10-03T11:09:28.738874+00:00,,11.01
+CREMA-D,CREMA_1018,female,angry,ANG,en,1018,Crema/1018_IEO_ANG_MD.wav,It's 11 o'clock!,en,en,1.0,1.901875,3,base,2026-10-03T11:09:30.425051+00:00,,11.02
+CREMA-D,CREMA_1018,female,disgust,DIS,en,1018,Crema/1018_IEO_DIS_HI.wav,It's 11 o'clock!,en,en,1.0,3.2031875,3,base,2026-10-03T11:09:35.862739+00:00,,10.92
+CREMA-D,CREMA_1018,female,disgust,DIS,en,1018,Crema/1018_IEO_DIS_LO.wav,It's all over the clock.,en,en,1.0,2.1688125,5,base,2026-10-03T11:09:36.097928+00:00,,10.93
+CREMA-D,CREMA_1018,female,disgust,DIS,en,1018,Crema/1018_IEO_DIS_MD.wav,It's 11 o'clock.,en,en,1.0,2.2355625,3,base,2026-10-03T11:09:37.049882+00:00,,10.92
+CREMA-D,CREMA_1018,female,fearful,FEA,en,1018,Crema/1018_IEO_FEA_HI.wav,It's 11 o'clock!,en,en,1.0,2.3356875,3,base,2026-10-03T11:09:37.326556+00:00,,10.9
+CREMA-D,CREMA_1018,female,fearful,FEA,en,1018,Crema/1018_IEO_FEA_LO.wav,to learn in a clock.,en,en,1.0,1.901875,5,base,2026-10-03T11:09:37.638890+00:00,,10.98
+CREMA-D,CREMA_1018,female,fearful,FEA,en,1018,Crema/1018_IEO_FEA_MD.wav,It's a little bit of clock,en,en,1.0,3.3033125,6,base,2026-10-03T11:09:37.929176+00:00,,11.03
+CREMA-D,CREMA_1018,female,happy,HAP,en,1018,Crema/1018_IEO_HAP_HI.wav,It's 11 o'clock.,en,en,1.0,2.3023125,3,base,2026-10-03T11:09:38.725632+00:00,,10.82
+CREMA-D,CREMA_1018,female,happy,HAP,en,1018,Crema/1018_IEO_HAP_LO.wav,It's all over the clock.,en,en,1.0,1.8018125,5,base,2026-10-03T11:09:39.425570+00:00,,10.69
+CREMA-D,CREMA_1018,female,happy,HAP,en,1018,Crema/1018_IEO_HAP_MD.wav,until 11 o'clock.,en,en,1.0,1.6349375,3,base,2026-10-03T11:09:41.005857+00:00,,10.58
+CREMA-D,CREMA_1018,female,neutral,NEU,en,1018,Crema/1018_IEO_NEU_XX.wav,It's 11 o'clock,en,en,1.0,2.002,3,base,2026-10-03T11:09:46.290974+00:00,,10.43
+CREMA-D,CREMA_1018,female,sad,SAD,en,1018,Crema/1018_IEO_SAD_HI.wav,It's 11 o'clock.,en,en,1.0,3.8371875,3,base,2026-10-03T11:09:46.527693+00:00,,10.43
+CREMA-D,CREMA_1018,female,sad,SAD,en,1018,Crema/1018_IEO_SAD_LO.wav,It's 11 o'clock.,en,en,1.0,2.8361875,3,base,2026-10-03T11:09:47.456985+00:00,,10.41
+CREMA-D,CREMA_1018,female,sad,SAD,en,1018,Crema/1018_IEO_SAD_MD.wav,It's 11 o'clock.,en,en,1.0,2.969625,3,base,2026-10-03T11:09:47.719672+00:00,,10.39
+CREMA-D,CREMA_1018,female,angry,ANG,en,1018,Crema/1018_IOM_ANG_XX.wav,I'm on my way to the meeting.,en,en,1.0,2.06875,7,base,2026-10-03T11:09:47.966066+00:00,,10.33
+CREMA-D,CREMA_1018,female,disgust,DIS,en,1018,Crema/1018_IOM_DIS_XX.wav,on my way to the meeting.,en,en,1.0,2.1354375,6,base,2026-10-03T11:09:48.195538+00:00,,10.27
+CREMA-D,CREMA_1018,female,fearful,FEA,en,1018,Crema/1018_IOM_FEA_XX.wav,"Mama, wait for the meeting.",en,en,1.0,2.8361875,5,base,2026-10-03T11:09:49.071432+00:00,,10.34
+CREMA-D,CREMA_1018,female,happy,HAP,en,1018,Crema/1018_IOM_HAP_XX.wav,I'm on my way to the meeting.,en,en,1.0,2.3023125,7,base,2026-10-03T11:09:49.921864+00:00,,10.5
+CREMA-D,CREMA_1018,female,neutral,NEU,en,1018,Crema/1018_IOM_NEU_XX.wav,I'm on my way to the meeting.,en,en,1.0,1.968625,7,base,2026-10-03T11:09:51.622038+00:00,,10.62
+CREMA-D,CREMA_1018,female,sad,SAD,en,1018,Crema/1018_IOM_SAD_XX.wav,I'm on my way to the meeting.,en,en,1.0,2.402375,7,base,2026-10-03T11:09:54.542187+00:00,,10.31
+CREMA-D,CREMA_1018,female,angry,ANG,en,1018,Crema/1018_ITH_ANG_XX.wav,I think I have a doctor's appointment.,en,en,1.0,2.8361875,7,base,2026-10-03T11:09:56.797927+00:00,,10.51
+CREMA-D,CREMA_1018,female,disgust,DIS,en,1018,Crema/1018_ITH_DIS_XX.wav,I think I have a doctor's appointment.,en,en,1.0,2.602625,7,base,2026-10-03T11:09:57.054498+00:00,,10.52
+CREMA-D,CREMA_1018,female,fearful,FEA,en,1018,Crema/1018_ITH_FEA_XX.wav,I think I have a doctor's appointment.,en,en,1.0,2.1354375,7,base,2026-10-03T11:09:57.954356+00:00,,10.49
+CREMA-D,CREMA_1018,female,happy,HAP,en,1018,Crema/1018_ITH_HAP_XX.wav,I think I have a doctor's appointment.,en,en,1.0,2.002,7,base,2026-10-03T11:09:58.208735+00:00,,10.49
+CREMA-D,CREMA_1018,female,neutral,NEU,en,1018,Crema/1018_ITH_NEU_XX.wav,I think I have a doctor's appointment.,en,en,1.0,2.2021875,7,base,2026-10-03T11:09:58.465424+00:00,,10.5
+CREMA-D,CREMA_1018,female,sad,SAD,en,1018,Crema/1018_ITH_SAD_XX.wav,I think I have a doctor's appointment.,en,en,1.0,2.43575,7,base,2026-10-03T11:09:58.708070+00:00,,10.51
+CREMA-D,CREMA_1018,female,angry,ANG,en,1018,Crema/1018_ITS_ANG_XX.wav,I think I've seen this before.,en,en,1.0,2.402375,6,base,2026-10-03T11:09:59.595774+00:00,,10.52
+CREMA-D,CREMA_1018,female,disgust,DIS,en,1018,Crema/1018_ITS_DIS_XX.wav,I think I've seen this before,en,en,1.0,2.43575,6,base,2026-10-03T11:09:59.839276+00:00,,10.17
+CREMA-D,CREMA_1018,female,fearful,FEA,en,1018,Crema/1018_ITS_FEA_XX.wav,I think I've seen this before.,en,en,1.0,1.8018125,6,base,2026-10-03T11:10:00.090597+00:00,,10.17
+CREMA-D,CREMA_1018,female,happy,HAP,en,1018,Crema/1018_ITS_HAP_XX.wav,I think I've seen this before.,en,en,1.0,1.901875,6,base,2026-10-03T11:10:01.645684+00:00,,10.02
+CREMA-D,CREMA_1018,female,neutral,NEU,en,1018,Crema/1018_ITS_NEU_XX.wav,I think I've seen this before.,en,en,1.0,2.3356875,6,base,2026-10-03T11:10:04.628502+00:00,,10.08
+CREMA-D,CREMA_1018,female,sad,SAD,en,1018,Crema/1018_ITS_SAD_XX.wav,I think I've seen this before.,en,en,1.0,2.5025,6,base,2026-10-03T11:10:06.904883+00:00,,10.11
+CREMA-D,CREMA_1018,female,angry,ANG,en,1018,Crema/1018_IWL_ANG_XX.wav,I would like a new alarm clock.,en,en,1.0,2.1354375,7,base,2026-10-03T11:10:07.149965+00:00,,10.09
+CREMA-D,CREMA_1018,female,disgust,DIS,en,1018,Crema/1018_IWL_DIS_XX.wav,I would like a new alarm clock.,en,en,1.0,2.602625,7,base,2026-10-03T11:10:08.029601+00:00,,10.07
+CREMA-D,CREMA_1018,female,fearful,FEA,en,1018,Crema/1018_IWL_FEA_XX.wav,I would like a new alarm clock.,en,en,1.0,2.1354375,7,base,2026-10-03T11:10:08.269329+00:00,,10.06
+CREMA-D,CREMA_1018,female,happy,HAP,en,1018,Crema/1018_IWL_HAP_XX.wav,I would like an alarm clock.,en,en,1.0,2.102125,6,base,2026-10-03T11:10:08.503918+00:00,,10.04
+CREMA-D,CREMA_1018,female,neutral,NEU,en,1018,Crema/1018_IWL_NEU_XX.wav,I would like a new alarm clock.,en,en,1.0,2.002,7,base,2026-10-03T11:10:08.738258+00:00,,10.03
+CREMA-D,CREMA_1018,female,sad,SAD,en,1018,Crema/1018_IWL_SAD_XX.wav,I would like a new alarm clock,en,en,1.0,2.2755625,7,base,2026-10-03T11:10:09.654216+00:00,,10.06
+CREMA-D,CREMA_1018,female,angry,ANG,en,1018,Crema/1018_IWW_ANG_XX.wav,I wonder what this is about.,en,en,1.0,2.102125,6,base,2026-10-03T11:10:09.887037+00:00,,10.05
+CREMA-D,CREMA_1018,female,disgust,DIS,en,1018,Crema/1018_IWW_DIS_XX.wav,I wonder what this is about,en,en,1.0,2.6359375,6,base,2026-10-03T11:10:10.137802+00:00,,10.05
+CREMA-D,CREMA_1018,female,fearful,FEA,en,1018,Crema/1018_IWW_FEA_XX.wav,I wonder what this is about.,en,en,1.0,3.2031875,6,base,2026-10-03T11:10:11.644981+00:00,,10.0
+CREMA-D,CREMA_1018,female,happy,HAP,en,1018,Crema/1018_IWW_HAP_XX.wav,I want to know what this is about.,en,en,1.0,1.968625,8,base,2026-10-03T11:10:14.503244+00:00,,9.87
+CREMA-D,CREMA_1018,female,neutral,NEU,en,1018,Crema/1018_IWW_NEU_XX.wav,I wonder what this is about?,en,en,1.0,2.2755625,6,base,2026-10-03T11:10:16.796532+00:00,,9.89
+CREMA-D,CREMA_1018,female,sad,SAD,en,1018,Crema/1018_IWW_SAD_XX.wav,I wonder what this is about.,en,en,1.0,2.7694375,6,base,2026-10-03T11:10:17.020678+00:00,,9.87
+CREMA-D,CREMA_1018,female,angry,ANG,en,1018,Crema/1018_MTI_ANG_XX.wav,Maybe tomorrow will be cold.,en,en,1.0,2.035375,5,base,2026-10-03T11:10:17.906763+00:00,,9.88
+CREMA-D,CREMA_1018,female,disgust,DIS,en,1018,Crema/1018_MTI_DIS_XX.wav,Maybe tomorrow will be cold.,en,en,1.0,2.5025,5,base,2026-10-03T11:10:18.113519+00:00,,9.84
+CREMA-D,CREMA_1018,female,fearful,FEA,en,1018,Crema/1018_MTI_FEA_XX.wav,Maybe tomorrow will be cold.,en,en,1.0,1.8351875,5,base,2026-10-03T11:10:18.330953+00:00,,9.83
+CREMA-D,CREMA_1018,female,happy,HAP,en,1018,Crema/1018_MTI_HAP_XX.wav,Maybe tomorrow it will be cold.,en,en,1.0,1.968625,6,base,2026-10-03T11:10:18.573309+00:00,,9.83
+CREMA-D,CREMA_1018,female,neutral,NEU,en,1018,Crema/1018_MTI_NEU_XX.wav,Maybe tomorrow it will be cold.,en,en,1.0,2.2755625,6,base,2026-10-03T11:10:19.423245+00:00,,9.77
+CREMA-D,CREMA_1018,female,sad,SAD,en,1018,Crema/1018_MTI_SAD_XX.wav,Maybe tomorrow it will be cold.,en,en,1.0,2.102125,6,base,2026-10-03T11:10:19.659302+00:00,,9.77
+CREMA-D,CREMA_1018,female,angry,ANG,en,1018,Crema/1018_TAI_ANG_XX.wav,The airplane is almost full.,en,en,1.0,2.6693125,5,base,2026-10-03T11:10:19.887184+00:00,,9.75
+CREMA-D,CREMA_1018,female,disgust,DIS,en,1018,Crema/1018_TAI_DIS_XX.wav,The airplane is almost full.,en,en,1.0,3.2365625,5,base,2026-10-03T11:10:21.394369+00:00,,9.75
+CREMA-D,CREMA_1018,female,fearful,FEA,en,1018,Crema/1018_TAI_FEA_XX.wav,The airplane is almost full.,en,en,1.0,2.002,5,base,2026-10-03T11:10:24.243794+00:00,,9.74
+CREMA-D,CREMA_1018,female,happy,HAP,en,1018,Crema/1018_TAI_HAP_XX.wav,Airplane is almost full.,en,en,1.0,2.002,4,base,2026-10-03T11:10:26.471605+00:00,,9.67
+CREMA-D,CREMA_1018,female,neutral,NEU,en,1018,Crema/1018_TAI_NEU_XX.wav,The airplane is almost full.,en,en,1.0,2.3356875,5,base,2026-10-03T11:10:26.697078+00:00,,9.68
+CREMA-D,CREMA_1018,female,sad,SAD,en,1018,Crema/1018_TAI_SAD_XX.wav,The airplane is almost full.,en,en,1.0,3.003,5,base,2026-10-03T11:10:27.549917+00:00,,9.64
+CREMA-D,CREMA_1018,female,angry,ANG,en,1018,Crema/1018_TIE_ANG_XX.wav,That is exactly what happened.,en,en,1.0,3.6369375,5,base,2026-10-03T11:10:27.777706+00:00,,9.66
+CREMA-D,CREMA_1018,female,disgust,DIS,en,1018,Crema/1018_TIE_DIS_XX.wav,That is exactly what happened.,en,en,1.0,3.8038125,5,base,2026-10-03T11:10:28.015354+00:00,,9.68
+CREMA-D,CREMA_1018,female,fearful,FEA,en,1018,Crema/1018_TIE_FEA_XX.wav,That is exactly what happened.,en,en,1.0,3.37,5,base,2026-10-03T11:10:28.252124+00:00,,9.68
+CREMA-D,CREMA_1018,female,happy,HAP,en,1018,Crema/1018_TIE_HAP_XX.wav,That is exactly what happened.,en,en,1.0,2.2355625,5,base,2026-10-03T11:10:29.095372+00:00,,9.67
+CREMA-D,CREMA_1018,female,neutral,NEU,en,1018,Crema/1018_TIE_NEU_XX.wav,That is exactly what happened.,en,en,1.0,2.469125,5,base,2026-10-03T11:10:29.319267+00:00,,9.66
+CREMA-D,CREMA_1018,female,sad,SAD,en,1018,Crema/1018_TIE_SAD_XX.wav,That is exactly what happened.,en,en,1.0,3.903875,5,base,2026-10-03T11:10:29.534022+00:00,,9.65
+CREMA-D,CREMA_1018,female,angry,ANG,en,1018,Crema/1018_TSI_ANG_XX.wav,The surface is slick.,en,en,1.0,1.901875,4,base,2026-10-03T11:10:31.037563+00:00,,9.64
+CREMA-D,CREMA_1018,female,disgust,DIS,en,1018,Crema/1018_TSI_DIS_XX.wav,The surface is slick.,en,en,1.0,3.103125,4,base,2026-10-03T11:10:33.910617+00:00,,9.67
+CREMA-D,CREMA_1018,female,fearful,FEA,en,1018,Crema/1018_TSI_FEA_XX.wav,The surface is slick.,en,en,1.0,1.6683125,4,base,2026-10-03T11:10:36.097882+00:00,,9.63
+CREMA-D,CREMA_1018,female,happy,HAP,en,1018,Crema/1018_TSI_HAP_XX.wav,The surface is slick.,en,en,1.0,1.5015,4,base,2026-10-03T11:10:36.305350+00:00,,9.61
+CREMA-D,CREMA_1018,female,neutral,NEU,en,1018,Crema/1018_TSI_NEU_XX.wav,The surface is slick.,en,en,1.0,1.601625,4,base,2026-10-03T11:10:37.158564+00:00,,9.61
+CREMA-D,CREMA_1018,female,sad,SAD,en,1018,Crema/1018_TSI_SAD_XX.wav,The surface is slick.,en,en,1.0,2.035375,4,base,2026-10-03T11:10:37.398220+00:00,,9.62
+CREMA-D,CREMA_1018,female,angry,ANG,en,1018,Crema/1018_WSI_ANG_XX.wav,We'll stop in a couple of minutes,en,en,1.0,2.2021875,7,base,2026-10-03T11:10:37.629048+00:00,,9.61
+CREMA-D,CREMA_1018,female,disgust,DIS,en,1018,Crema/1018_WSI_DIS_XX.wav,We'll stop in a couple of minutes.,en,en,1.0,3.1698125,7,base,2026-10-03T11:10:37.884917+00:00,,9.63
+CREMA-D,CREMA_1018,female,fearful,FEA,en,1018,Crema/1018_WSI_FEA_XX.wav,We'll stop in a couple of minutes,en,en,1.0,2.2021875,7,base,2026-10-03T11:10:38.752811+00:00,,9.66
+CREMA-D,CREMA_1018,female,happy,HAP,en,1018,Crema/1018_WSI_HAP_XX.wav,We'll stop in a couple of minutes,en,en,1.0,2.1354375,7,base,2026-10-03T11:10:39.001455+00:00,,9.68
+CREMA-D,CREMA_1018,female,neutral,NEU,en,1018,Crema/1018_WSI_NEU_XX.wav,We'll stop in a couple of minutes.,en,en,1.0,2.469125,7,base,2026-10-03T11:10:39.252275+00:00,,9.72
+CREMA-D,CREMA_1018,female,sad,SAD,en,1018,Crema/1018_WSI_SAD_XX.wav,We'll stop in a couple of minutes,en,en,1.0,2.402375,7,base,2026-10-03T11:10:40.789108+00:00,,9.75
+CREMA-D,CREMA_1025,female,angry,ANG,en,1025,Crema/1025_DFA_ANG_XX.wav,Don't forget a jacket.,en,en,1.0,2.1688125,4,base,2026-10-03T11:14:25.066374+00:00,,10.07
+CREMA-D,CREMA_1025,female,disgust,DIS,en,1025,Crema/1025_DFA_DIS_XX.wav,Don't forget a jacket.,en,en,1.0,4.004,4,base,2026-10-03T11:14:25.291407+00:00,,10.09
+CREMA-D,CREMA_1025,female,fearful,FEA,en,1025,Crema/1025_DFA_FEA_XX.wav,Don't forget a jacket.,en,en,1.0,2.8028125,4,base,2026-10-03T11:14:25.565201+00:00,,10.09
+CREMA-D,CREMA_1025,female,happy,HAP,en,1025,Crema/1025_DFA_HAP_XX.wav,Don't forget to check it!,en,en,1.0,1.7684375,5,base,2026-10-03T11:14:26.446598+00:00,,10.14
+CREMA-D,CREMA_1025,female,neutral,NEU,en,1025,Crema/1025_DFA_NEU_XX.wav,Don't forget a jacket.,en,en,1.0,2.93625,4,base,2026-10-03T11:14:26.672025+00:00,,10.15
+CREMA-D,CREMA_1025,female,sad,SAD,en,1025,Crema/1025_DFA_SAD_XX.wav,Don't forget it jacket,en,en,1.0,2.402375,4,base,2026-10-03T11:14:26.892342+00:00,,10.12
+CREMA-D,CREMA_1025,female,angry,ANG,en,1025,Crema/1025_IEO_ANG_HI.wav,It's eleven o'clock!,en,en,1.0,3.8705625,3,base,2026-10-03T11:14:28.406943+00:00,,10.05
+CREMA-D,CREMA_1025,female,angry,ANG,en,1025,Crema/1025_IEO_ANG_LO.wav,It's 11 o'clock.,en,en,1.0,2.002,3,base,2026-10-03T11:14:31.275417+00:00,,9.87
+CREMA-D,CREMA_1025,female,angry,ANG,en,1025,Crema/1025_IEO_ANG_MD.wav,It's 11 o'clock,en,en,1.0,3.1698125,3,base,2026-10-03T11:14:33.495983+00:00,,9.84
+CREMA-D,CREMA_1025,female,disgust,DIS,en,1025,Crema/1025_IEO_DIS_HI.wav,It's eleven o'clock,en,en,1.0,3.37,3,base,2026-10-03T11:14:33.725723+00:00,,9.8
+CREMA-D,CREMA_1025,female,disgust,DIS,en,1025,Crema/1025_IEO_DIS_LO.wav,It's 11 o'clock.,en,en,1.0,2.8695,3,base,2026-10-03T11:14:34.642569+00:00,,9.8
+CREMA-D,CREMA_1025,female,disgust,DIS,en,1025,Crema/1025_IEO_DIS_MD.wav,It's 11 o'clock.,en,en,1.0,2.93625,3,base,2026-10-03T11:14:34.890235+00:00,,9.82
+CREMA-D,CREMA_1025,female,fearful,FEA,en,1025,Crema/1025_IEO_FEA_HI.wav,It's over the clock!,en,en,1.0,2.3356875,4,base,2026-10-03T11:14:35.120117+00:00,,9.83
+CREMA-D,CREMA_1025,female,fearful,FEA,en,1025,Crema/1025_IEO_FEA_LO.wav,It's 11 o'clock.,en,en,1.0,3.06975,3,base,2026-10-03T11:14:35.384018+00:00,,9.82
+CREMA-D,CREMA_1025,female,fearful,FEA,en,1025,Crema/1025_IEO_FEA_MD.wav,it's 11 o'clock,en,en,1.0,2.93625,3,base,2026-10-03T11:14:36.246124+00:00,,9.8
+CREMA-D,CREMA_1025,female,happy,HAP,en,1025,Crema/1025_IEO_HAP_HI.wav,it's 11 o'clock,en,en,1.0,1.901875,3,base,2026-10-03T11:14:36.472601+00:00,,9.8
+CREMA-D,CREMA_1025,female,happy,HAP,en,1025,Crema/1025_IEO_HAP_LO.wav,It's 11 o'clock.,en,en,1.0,1.7350625,3,base,2026-10-03T11:14:36.705494+00:00,,9.81
+CREMA-D,CREMA_1025,female,happy,HAP,en,1025,Crema/1025_IEO_HAP_MD.wav,it's 11 o'clock,en,en,1.0,1.8351875,3,base,2026-10-03T11:14:38.229471+00:00,,9.82
+CREMA-D,CREMA_1025,female,neutral,NEU,en,1025,Crema/1025_IEO_NEU_XX.wav,It's 11 o'clock,en,en,1.0,2.102125,3,base,2026-10-03T11:14:41.112610+00:00,,9.84
+CREMA-D,CREMA_1025,female,sad,SAD,en,1025,Crema/1025_IEO_SAD_HI.wav,It's a love of the clock.,en,en,1.0,3.2365625,6,base,2026-10-03T11:14:43.351797+00:00,,9.86
+CREMA-D,CREMA_1025,female,sad,SAD,en,1025,Crema/1025_IEO_SAD_LO.wav,It's 11 o'clock.,en,en,1.0,2.1688125,3,base,2026-10-03T11:14:43.582928+00:00,,9.86
+CREMA-D,CREMA_1025,female,sad,SAD,en,1025,Crema/1025_IEO_SAD_MD.wav,It's 11 o'clock.,en,en,1.0,3.37,3,base,2026-10-03T11:14:44.470579+00:00,,9.83
+CREMA-D,CREMA_1025,female,angry,ANG,en,1025,Crema/1025_IOM_ANG_XX.wav,I'm on my way to the meeting.,en,en,1.0,1.7684375,7,base,2026-10-03T11:14:44.719432+00:00,,9.83
+CREMA-D,CREMA_1025,female,disgust,DIS,en,1025,Crema/1025_IOM_DIS_XX.wav,I'm on my way to the meeting.,en,en,1.0,2.7694375,7,base,2026-10-03T11:14:44.968519+00:00,,9.85
+CREMA-D,CREMA_1025,female,fearful,FEA,en,1025,Crema/1025_IOM_FEA_XX.wav,I'm on my way to the meeting.,en,en,1.0,2.6693125,7,base,2026-10-03T11:14:45.217589+00:00,,9.83
+CREMA-D,CREMA_1025,female,happy,HAP,en,1025,Crema/1025_IOM_HAP_XX.wav,I'm on my way to the meeting.,en,en,1.0,2.6359375,7,base,2026-10-03T11:14:46.141812+00:00,,9.89
+CREMA-D,CREMA_1025,female,neutral,NEU,en,1025,Crema/1025_IOM_NEU_XX.wav,I'm on my way to the meeting.,en,en,1.0,1.901875,7,base,2026-10-03T11:14:46.383488+00:00,,9.91
+CREMA-D,CREMA_1025,female,sad,SAD,en,1025,Crema/1025_IOM_SAD_XX.wav,I'm on my way to the meeting.,en,en,1.0,2.56925,7,base,2026-10-03T11:14:46.628830+00:00,,9.92
+CREMA-D,CREMA_1025,female,angry,ANG,en,1025,Crema/1025_ITH_ANG_XX.wav,I think I have a doctor's appointment.,en,en,1.0,2.2755625,7,base,2026-10-03T11:14:48.185484+00:00,,9.96
+CREMA-D,CREMA_1025,female,disgust,DIS,en,1025,Crema/1025_ITH_DIS_XX.wav,I think I have a doctor's appointment.,en,en,1.0,3.5035,7,base,2026-10-03T11:14:51.108312+00:00,,9.99
+CREMA-D,CREMA_1025,female,fearful,FEA,en,1025,Crema/1025_ITH_FEA_XX.wav,I think I have a doctor's appointment.,en,en,1.0,3.470125,7,base,2026-10-03T11:14:53.346073+00:00,,9.99
+CREMA-D,CREMA_1025,female,happy,HAP,en,1025,Crema/1025_ITH_HAP_XX.wav,I think I have a doctor's appointment.,en,en,1.0,2.5025,7,base,2026-10-03T11:14:53.605468+00:00,,10.02
+CREMA-D,CREMA_1025,female,neutral,NEU,en,1025,Crema/1025_ITH_NEU_XX.wav,I think I have a doctor's appointment.,en,en,1.0,2.902875,7,base,2026-10-03T11:14:54.538906+00:00,,10.07
+CREMA-D,CREMA_1025,female,sad,SAD,en,1025,Crema/1025_ITH_SAD_XX.wav,I think I have a doctor's appointment.,en,en,1.0,2.5025,7,base,2026-10-03T11:14:54.791532+00:00,,10.07
+CREMA-D,CREMA_1025,female,angry,ANG,en,1025,Crema/1025_ITS_ANG_XX.wav,I think I've seen this before.,en,en,1.0,2.102125,6,base,2026-10-03T11:14:55.031324+00:00,,10.06
+CREMA-D,CREMA_1025,female,disgust,DIS,en,1025,Crema/1025_ITS_DIS_XX.wav,I think I've seen this before.,en,en,1.0,3.903875,6,base,2026-10-03T11:14:55.266811+00:00,,10.05
+CREMA-D,CREMA_1025,female,fearful,FEA,en,1025,Crema/1025_ITS_FEA_XX.wav,I think I've seen this before.,en,en,1.0,2.2755625,6,base,2026-10-03T11:14:56.116615+00:00,,9.97
+CREMA-D,CREMA_1025,female,happy,HAP,en,1025,Crema/1025_ITS_HAP_XX.wav,I think I've seen this before.,en,en,1.0,2.43575,6,base,2026-10-03T11:14:56.366926+00:00,,9.98
+CREMA-D,CREMA_1025,female,neutral,NEU,en,1025,Crema/1025_ITS_NEU_XX.wav,I think I've seen this before.,en,en,1.0,2.6359375,6,base,2026-10-03T11:14:56.648045+00:00,,10.02
+CREMA-D,CREMA_1025,female,sad,SAD,en,1025,Crema/1025_ITS_SAD_XX.wav,I think I've seen this before.,en,en,1.0,2.8361875,6,base,2026-10-03T11:14:58.165130+00:00,,9.98
+CREMA-D,CREMA_1025,female,angry,ANG,en,1025,Crema/1025_IWL_ANG_XX.wav,I would like a new alarm clock.,en,en,1.0,2.6359375,7,base,2026-10-03T11:15:01.021713+00:00,,9.91
+CREMA-D,CREMA_1025,female,disgust,DIS,en,1025,Crema/1025_IWL_DIS_XX.wav,I would like a new alarm clock.,en,en,1.0,3.8705625,7,base,2026-10-03T11:15:03.214004+00:00,,9.87
+CREMA-D,CREMA_1025,female,fearful,FEA,en,1025,Crema/1025_IWL_FEA_XX.wav,I would like a new alarm clock.,en,en,1.0,3.036375,7,base,2026-10-03T11:15:03.455148+00:00,,9.85
+CREMA-D,CREMA_1025,female,happy,HAP,en,1025,Crema/1025_IWL_HAP_XX.wav,I would like a new alarm clock.,en,en,1.0,2.2755625,7,base,2026-10-03T11:15:04.373089+00:00,,9.83
+CREMA-D,CREMA_1025,female,neutral,NEU,en,1025,Crema/1025_IWL_NEU_XX.wav,I would like a new alarm clock.,en,en,1.0,2.7026875,7,base,2026-10-03T11:15:04.639263+00:00,,9.85
+CREMA-D,CREMA_1025,female,sad,SAD,en,1025,Crema/1025_IWL_SAD_XX.wav,I would like a new alarm clock.,en,en,1.0,3.8038125,7,base,2026-10-03T11:15:04.889638+00:00,,9.86
+CREMA-D,CREMA_1025,female,angry,ANG,en,1025,Crema/1025_IWW_ANG_XX.wav,I wonder what this is about?,en,en,1.0,2.002,6,base,2026-10-03T11:15:05.113048+00:00,,9.85
+CREMA-D,CREMA_1025,female,disgust,DIS,en,1025,Crema/1025_IWW_DIS_XX.wav,I wonder what this is about.,en,en,1.0,2.8695,6,base,2026-10-03T11:15:05.971122+00:00,,9.85
+CREMA-D,CREMA_1025,female,fearful,FEA,en,1025,Crema/1025_IWW_FEA_XX.wav,I wonder what this is about.,en,en,1.0,2.535875,6,base,2026-10-03T11:15:06.193797+00:00,,9.83
+CREMA-D,CREMA_1025,female,happy,HAP,en,1025,Crema/1025_IWW_HAP_XX.wav,I wonder what this is about.,en,en,1.0,2.002,6,base,2026-10-03T11:15:06.422514+00:00,,9.77
+CREMA-D,CREMA_1025,female,neutral,NEU,en,1025,Crema/1025_IWW_NEU_XX.wav,I wonder what this is about.,en,en,1.0,3.103125,6,base,2026-10-03T11:15:07.959765+00:00,,9.79
+CREMA-D,CREMA_1025,female,sad,SAD,en,1025,Crema/1025_IWW_SAD_XX.wav,I wonder what this is about.,en,en,1.0,2.3356875,6,base,2026-10-03T11:15:10.765473+00:00,,9.74
+CREMA-D,CREMA_1025,female,angry,ANG,en,1025,Crema/1025_MTI_ANG_XX.wav,Maybe tomorrow it will be cold.,en,en,1.0,2.469125,6,base,2026-10-03T11:15:12.890764+00:00,,9.68
+CREMA-D,CREMA_1025,female,disgust,DIS,en,1025,Crema/1025_MTI_DIS_XX.wav,Maybe tomorrow it will be cold.,en,en,1.0,2.902875,6,base,2026-10-03T11:15:13.137494+00:00,,9.68
+CREMA-D,CREMA_1025,female,fearful,FEA,en,1025,Crema/1025_MTI_FEA_XX.wav,maybe tomorrow it will be cold,en,en,1.0,3.1698125,6,base,2026-10-03T11:15:13.992764+00:00,,9.62
+CREMA-D,CREMA_1025,female,happy,HAP,en,1025,Crema/1025_MTI_HAP_XX.wav,Maybe tomorrow it will be cold,en,en,1.0,2.7360625,6,base,2026-10-03T11:15:14.260291+00:00,,9.62
+CREMA-D,CREMA_1025,female,neutral,NEU,en,1025,Crema/1025_MTI_NEU_XX.wav,"Maybe tomorrow, it will be cold.",en,en,1.0,3.2699375,6,base,2026-10-03T11:15:14.487322+00:00,,9.6
+CREMA-D,CREMA_1025,female,sad,SAD,en,1025,Crema/1025_MTI_SAD_XX.wav,Maybe tomorrow it will be cold,en,en,1.0,3.036375,6,base,2026-10-03T11:15:14.710981+00:00,,9.6
+CREMA-D,CREMA_1025,female,angry,ANG,en,1025,Crema/1025_TAI_ANG_XX.wav,The airplane is almost full.,en,en,1.0,2.1354375,5,base,2026-10-03T11:15:15.566410+00:00,,9.59
+CREMA-D,CREMA_1025,female,disgust,DIS,en,1025,Crema/1025_TAI_DIS_XX.wav,The airplane is almost full.,en,en,1.0,3.470125,5,base,2026-10-03T11:15:15.789042+00:00,,9.59
+CREMA-D,CREMA_1025,female,fearful,FEA,en,1025,Crema/1025_TAI_FEA_XX.wav,The airplane is almost full.,en,en,1.0,2.8695,5,base,2026-10-03T11:15:16.020554+00:00,,9.6
+CREMA-D,CREMA_1025,female,happy,HAP,en,1025,Crema/1025_TAI_HAP_XX.wav,The airplane is almost full.,en,en,1.0,2.7026875,5,base,2026-10-03T11:15:17.492384+00:00,,9.53
+CREMA-D,CREMA_1025,female,neutral,NEU,en,1025,Crema/1025_TAI_NEU_XX.wav,The airplane is almost full.,en,en,1.0,2.7026875,5,base,2026-10-03T11:15:20.424317+00:00,,9.66
+CREMA-D,CREMA_1025,female,sad,SAD,en,1025,Crema/1025_TAI_SAD_XX.wav,The airplane is almost full.,en,en,1.0,2.93625,5,base,2026-10-03T11:15:22.603415+00:00,,9.71
+CREMA-D,CREMA_1025,female,angry,ANG,en,1025,Crema/1025_TIE_ANG_XX.wav,That is exactly what happened.,en,en,1.0,3.903875,5,base,2026-10-03T11:15:22.828201+00:00,,9.69
+CREMA-D,CREMA_1025,female,disgust,DIS,en,1025,Crema/1025_TIE_DIS_XX.wav,That is exactly what happened.,en,en,1.0,4.8715625,5,base,2026-10-03T11:15:23.689568+00:00,,9.69
+CREMA-D,CREMA_1025,female,fearful,FEA,en,1025,Crema/1025_TIE_FEA_XX.wav,That is exactly what happened.,en,en,1.0,3.6703125,5,base,2026-10-03T11:15:23.904830+00:00,,9.64
+CREMA-D,CREMA_1025,female,happy,HAP,en,1025,Crema/1025_TIE_HAP_XX.wav,That is exactly what happened.,en,en,1.0,3.57025,5,base,2026-10-03T11:15:24.121158+00:00,,9.63
+CREMA-D,CREMA_1025,female,neutral,NEU,en,1025,Crema/1025_TIE_NEU_XX.wav,That is exactly what happened.,en,en,1.0,3.43675,5,base,2026-10-03T11:15:24.336247+00:00,,9.62
+CREMA-D,CREMA_1025,female,sad,SAD,en,1025,Crema/1025_TIE_SAD_XX.wav,That is exactly what happened.,en,en,1.0,4.1708125,5,base,2026-10-03T11:15:25.173084+00:00,,9.61
+CREMA-D,CREMA_1025,female,angry,ANG,en,1025,Crema/1025_TSI_ANG_XX.wav,The surface is slick!,en,en,1.0,2.06875,4,base,2026-10-03T11:15:25.371470+00:00,,9.58
+CREMA-D,CREMA_1025,female,disgust,DIS,en,1025,Crema/1025_TSI_DIS_XX.wav,The surface is slick.,en,en,1.0,2.7026875,4,base,2026-10-03T11:15:25.572830+00:00,,9.55
+CREMA-D,CREMA_1025,female,fearful,FEA,en,1025,Crema/1025_TSI_FEA_XX.wav,The surface is slick.,en,en,1.0,2.2689375,4,base,2026-10-03T11:15:27.109966+00:00,,9.62
+CREMA-D,CREMA_1025,female,happy,HAP,en,1025,Crema/1025_TSI_HAP_XX.wav,The surface is slick.,en,en,1.0,2.43575,4,base,2026-10-03T11:15:29.912114+00:00,,9.49
+CREMA-D,CREMA_1025,female,neutral,NEU,en,1025,Crema/1025_TSI_NEU_XX.wav,The surface is slick.,en,en,1.0,2.43575,4,base,2026-10-03T11:15:32.020631+00:00,,9.42
+CREMA-D,CREMA_1025,female,sad,SAD,en,1025,Crema/1025_TSI_SAD_XX.wav,The surface is slick.,en,en,1.0,2.602625,4,base,2026-10-03T11:15:32.220214+00:00,,9.39
+CREMA-D,CREMA_1025,female,angry,ANG,en,1025,Crema/1025_WSI_ANG_XX.wav,We'll stop in a couple of minutes.,en,en,1.0,2.1688125,7,base,2026-10-03T11:15:33.090876+00:00,,9.4
+CREMA-D,CREMA_1025,female,disgust,DIS,en,1025,Crema/1025_WSI_DIS_XX.wav,We'll stop in a couple of minutes,en,en,1.0,2.535875,7,base,2026-10-03T11:15:33.341262+00:00,,9.44
+CREMA-D,CREMA_1025,female,fearful,FEA,en,1025,Crema/1025_WSI_FEA_XX.wav,We'll stop in a couple of minutes.,en,en,1.0,1.901875,7,base,2026-10-03T11:15:33.589442+00:00,,9.47
+CREMA-D,CREMA_1025,female,happy,HAP,en,1025,Crema/1025_WSI_HAP_XX.wav,We'll stop in a couple of minutes.,en,en,1.0,2.7694375,7,base,2026-10-03T11:15:33.839673+00:00,,9.5
+CREMA-D,CREMA_1025,female,neutral,NEU,en,1025,Crema/1025_WSI_NEU_XX.wav,We'll stop in a couple of minutes.,en,en,1.0,3.103125,7,base,2026-10-03T11:15:34.729009+00:00,,9.55
+CREMA-D,CREMA_1025,female,sad,SAD,en,1025,Crema/1025_WSI_SAD_XX.wav,We'll stop in a couple of minutes.,en,en,1.0,2.2689375,7,base,2026-10-03T11:15:34.987779+00:00,,9.62
+CREMA-D,CREMA_1046,female,angry,ANG,en,1046,Crema/1046_DFA_ANG_XX.wav,Don't forget a jacket.,en,en,1.0,2.2826875,4,base,2026-10-03T11:21:43.508555+00:00,,9.83
+CREMA-D,CREMA_1046,female,disgust,DIS,en,1046,Crema/1046_DFA_DIS_XX.wav,Don't forget to check it.,en,en,1.0,2.1688125,5,base,2026-10-03T11:21:43.740858+00:00,,9.85
+CREMA-D,CREMA_1046,female,fearful,FEA,en,1046,Crema/1046_DFA_FEA_XX.wav,Don't forget to jack it!,en,en,1.0,1.93525,5,base,2026-10-03T11:21:44.608956+00:00,,9.86
+CREMA-D,CREMA_1046,female,happy,HAP,en,1046,Crema/1046_DFA_HAP_XX.wav,Don't forget to jack it.,en,en,1.0,2.035375,5,base,2026-10-03T11:21:45.489454+00:00,,9.89
+CREMA-D,CREMA_1046,female,neutral,NEU,en,1046,Crema/1046_DFA_NEU_XX.wav,Don't forget a jacket,en,en,1.0,2.1688125,4,base,2026-10-03T11:21:45.739462+00:00,,9.93
+CREMA-D,CREMA_1046,female,sad,SAD,en,1046,Crema/1046_DFA_SAD_XX.wav,Don't forget to check it,en,en,1.0,2.002,5,base,2026-10-03T11:21:45.967464+00:00,,9.91
+CREMA-D,CREMA_1046,female,angry,ANG,en,1046,Crema/1046_IEO_ANG_HI.wav,It's 11 o'clock!,en,en,1.0,2.3356875,3,base,2026-10-03T11:21:47.459212+00:00,,9.83
+CREMA-D,CREMA_1046,female,angry,ANG,en,1046,Crema/1046_IEO_ANG_LO.wav,It's 11 o'clock.,en,en,1.0,2.102125,3,base,2026-10-03T11:21:48.982524+00:00,,9.77
+CREMA-D,CREMA_1046,female,angry,ANG,en,1046,Crema/1046_IEO_ANG_MD.wav,It's 11 o'clock.,en,en,1.0,2.2689375,3,base,2026-10-03T11:21:49.918493+00:00,,9.75
+CREMA-D,CREMA_1046,female,disgust,DIS,en,1046,Crema/1046_IEO_DIS_HI.wav,It's 11 o'clock,en,en,1.0,1.968625,3,base,2026-10-03T11:21:52.076222+00:00,,9.67
+CREMA-D,CREMA_1046,female,disgust,DIS,en,1046,Crema/1046_IEO_DIS_LO.wav,It's 11 o'clock.,en,en,1.0,1.901875,3,base,2026-10-03T11:21:52.300585+00:00,,9.63
+CREMA-D,CREMA_1046,female,disgust,DIS,en,1046,Crema/1046_IEO_DIS_MD.wav,It's 11 o'clock.,en,en,1.0,2.035375,3,base,2026-10-03T11:21:53.190004+00:00,,9.68
+CREMA-D,CREMA_1046,female,fearful,FEA,en,1046,Crema/1046_IEO_FEA_HI.wav,It's the look of the clock!,en,en,1.0,1.7350625,6,base,2026-10-03T11:21:53.425305+00:00,,9.68
+CREMA-D,CREMA_1046,female,fearful,FEA,en,1046,Crema/1046_IEO_FEA_LO.wav,It's a little bit loud.,en,en,1.0,1.8685,5,base,2026-10-03T11:21:54.272869+00:00,,9.66
+CREMA-D,CREMA_1046,female,fearful,FEA,en,1046,Crema/1046_IEO_FEA_MD.wav,It's a lot of them block.,en,en,1.0,1.7684375,6,base,2026-10-03T11:21:55.140937+00:00,,9.65
+CREMA-D,CREMA_1046,female,happy,HAP,en,1046,Crema/1046_IEO_HAP_HI.wav,It's 11 o'clock!,en,en,1.0,1.7350625,3,base,2026-10-03T11:21:55.372088+00:00,,9.63
+CREMA-D,CREMA_1046,female,happy,HAP,en,1046,Crema/1046_IEO_HAP_LO.wav,It's 11 o'clock,en,en,1.0,1.8351875,3,base,2026-10-03T11:21:55.601409+00:00,,9.63
+CREMA-D,CREMA_1046,female,happy,HAP,en,1046,Crema/1046_IEO_HAP_MD.wav,It's 11 o'clock.,en,en,1.0,1.7684375,3,base,2026-10-03T11:21:57.118620+00:00,,9.66
+CREMA-D,CREMA_1046,female,neutral,NEU,en,1046,Crema/1046_IEO_NEU_XX.wav,It's 11 o'clock,en,en,1.0,1.7016875,3,base,2026-10-03T11:21:58.616892+00:00,,9.63
+CREMA-D,CREMA_1046,female,sad,SAD,en,1046,Crema/1046_IEO_SAD_HI.wav,It's 11 o'clock.,en,en,1.0,2.3023125,3,base,2026-10-03T11:21:59.459201+00:00,,9.54
+CREMA-D,CREMA_1046,female,sad,SAD,en,1046,Crema/1046_IEO_SAD_LO.wav,It's a love by Clark.,en,en,1.0,1.901875,5,base,2026-10-03T11:22:01.640580+00:00,,9.56
+CREMA-D,CREMA_1046,female,sad,SAD,en,1046,Crema/1046_IEO_SAD_MD.wav,It's a lot more quiet.,en,en,1.0,2.06875,5,base,2026-10-03T11:22:01.869419+00:00,,9.57
+CREMA-D,CREMA_1046,female,angry,ANG,en,1046,Crema/1046_IOM_ANG_XX.wav,I'm on my way to the meeting.,en,en,1.0,2.3356875,7,base,2026-10-03T11:22:02.757684+00:00,,9.57
+CREMA-D,CREMA_1046,female,disgust,DIS,en,1046,Crema/1046_IOM_DIS_XX.wav,I want my way to the meeting.,en,en,1.0,2.5025,7,base,2026-10-03T11:22:02.993579+00:00,,9.57
+CREMA-D,CREMA_1046,female,fearful,FEA,en,1046,Crema/1046_IOM_FEA_XX.wav,I'm on my way to the meeting.,en,en,1.0,2.602625,7,base,2026-10-03T11:22:03.885874+00:00,,9.61
+CREMA-D,CREMA_1046,female,happy,HAP,en,1046,Crema/1046_IOM_HAP_XX.wav,I'm on my way to the meeting.,en,en,1.0,1.901875,7,base,2026-10-03T11:22:04.873712+00:00,,9.73
+CREMA-D,CREMA_1046,female,neutral,NEU,en,1046,Crema/1046_IOM_NEU_XX.wav,I'm on my way to the meeting.,en,en,1.0,2.102125,7,base,2026-10-03T11:22:05.122860+00:00,,9.75
+CREMA-D,CREMA_1046,female,sad,SAD,en,1046,Crema/1046_IOM_SAD_XX.wav,I'm on my way to the meeting.,en,en,1.0,1.901875,7,base,2026-10-03T11:22:05.368152+00:00,,9.77
+CREMA-D,CREMA_1046,female,angry,ANG,en,1046,Crema/1046_ITH_ANG_XX.wav,I think I have a doctor's appointment.,en,en,1.0,2.1688125,7,base,2026-10-03T11:22:06.960244+00:00,,9.84
+CREMA-D,CREMA_1046,female,disgust,DIS,en,1046,Crema/1046_ITH_DIS_XX.wav,I think I have a doctor's appointment.,en,en,1.0,2.43575,7,base,2026-10-03T11:22:08.502904+00:00,,9.89
+CREMA-D,CREMA_1046,female,fearful,FEA,en,1046,Crema/1046_ITH_FEA_XX.wav,I think I have a doctor's appointment.,en,en,1.0,1.93525,7,base,2026-10-03T11:22:09.481307+00:00,,10.02
+CREMA-D,CREMA_1046,female,happy,HAP,en,1046,Crema/1046_ITH_HAP_XX.wav,I think I have a doctor's appointment.,en,en,1.0,2.102125,7,base,2026-10-03T11:22:11.680730+00:00,,10.04
+CREMA-D,CREMA_1046,female,neutral,NEU,en,1046,Crema/1046_ITH_NEU_XX.wav,I think I have a doctor's appointment.,en,en,1.0,2.3690625,7,base,2026-10-03T11:22:11.939043+00:00,,10.07
+CREMA-D,CREMA_1046,female,sad,SAD,en,1046,Crema/1046_ITH_SAD_XX.wav,I think I have a doctor's appointment.,en,en,1.0,2.402375,7,base,2026-10-03T11:22:12.816299+00:00,,10.06
+CREMA-D,CREMA_1046,female,angry,ANG,en,1046,Crema/1046_ITS_ANG_XX.wav,I think I've seen this before.,en,en,1.0,2.56925,6,base,2026-10-03T11:22:13.069952+00:00,,10.07
+CREMA-D,CREMA_1046,female,disgust,DIS,en,1046,Crema/1046_ITS_DIS_XX.wav,I think I've seen this before.,en,en,1.0,2.2689375,6,base,2026-10-03T11:22:14.051615+00:00,,10.16
+CREMA-D,CREMA_1046,female,fearful,FEA,en,1046,Crema/1046_ITS_FEA_XX.wav,I think I've seen this before.,en,en,1.0,2.06875,6,base,2026-10-03T11:22:14.994561+00:00,,10.12
+CREMA-D,CREMA_1046,female,happy,HAP,en,1046,Crema/1046_ITS_HAP_XX.wav,I think I've seen this before!,en,en,1.0,2.1354375,6,base,2026-10-03T11:22:15.230996+00:00,,10.11
+CREMA-D,CREMA_1046,female,neutral,NEU,en,1046,Crema/1046_ITS_NEU_XX.wav,I think I've seen this before.,en,en,1.0,2.102125,6,base,2026-10-03T11:22:15.473679+00:00,,10.1
+CREMA-D,CREMA_1046,female,sad,SAD,en,1046,Crema/1046_ITS_SAD_XX.wav,I think I've seen this before.,en,en,1.0,2.3023125,6,base,2026-10-03T11:22:16.963111+00:00,,10.0
+CREMA-D,CREMA_1046,female,angry,ANG,en,1046,Crema/1046_IWL_ANG_XX.wav,I would like a new alarm clock,en,en,1.0,2.1354375,7,base,2026-10-03T11:22:18.473133+00:00,,9.97
+CREMA-D,CREMA_1046,female,disgust,DIS,en,1046,Crema/1046_IWL_DIS_XX.wav,I would like a new alarm clock.,en,en,1.0,2.2689375,7,base,2026-10-03T11:22:19.339669+00:00,,9.86
+CREMA-D,CREMA_1046,female,fearful,FEA,en,1046,Crema/1046_IWL_FEA_XX.wav,I would like to do a warm clock,en,en,1.0,2.102125,8,base,2026-10-03T11:22:21.516509+00:00,,9.84
+CREMA-D,CREMA_1046,female,happy,HAP,en,1046,Crema/1046_IWL_HAP_XX.wav,I would like a new alarm clock.,en,en,1.0,2.035375,7,base,2026-10-03T11:22:21.749410+00:00,,9.81
+CREMA-D,CREMA_1046,female,neutral,NEU,en,1046,Crema/1046_IWL_NEU_XX.wav,I would like a new alarm clock,en,en,1.0,2.402375,7,base,2026-10-03T11:22:22.619654+00:00,,9.8
+CREMA-D,CREMA_1046,female,sad,SAD,en,1046,Crema/1046_IWL_SAD_XX.wav,I would like a new alarm clock.,en,en,1.0,2.2826875,7,base,2026-10-03T11:22:22.871181+00:00,,9.8
+CREMA-D,CREMA_1046,female,angry,ANG,en,1046,Crema/1046_IWW_ANG_XX.wav,I wonder what this is about,en,en,1.0,2.1354375,6,base,2026-10-03T11:22:23.714075+00:00,,9.66
+CREMA-D,CREMA_1046,female,disgust,DIS,en,1046,Crema/1046_IWW_DIS_XX.wav,I wonder what this is about.,en,en,1.0,1.8685625,6,base,2026-10-03T11:22:24.664075+00:00,,9.67
+CREMA-D,CREMA_1046,female,fearful,FEA,en,1046,Crema/1046_IWW_FEA_XX.wav,And what about this is about?,en,en,1.0,2.5025,6,base,2026-10-03T11:22:24.906068+00:00,,9.67
+CREMA-D,CREMA_1046,female,happy,HAP,en,1046,Crema/1046_IWW_HAP_XX.wav,I wonder what this is about?,en,en,1.0,1.8685625,6,base,2026-10-03T11:22:25.129382+00:00,,9.66
+CREMA-D,CREMA_1046,female,neutral,NEU,en,1046,Crema/1046_IWW_NEU_XX.wav,I wonder what this is about,en,en,1.0,2.2826875,6,base,2026-10-03T11:22:26.612949+00:00,,9.65
+CREMA-D,CREMA_1046,female,sad,SAD,en,1046,Crema/1046_IWW_SAD_XX.wav,I wonder what this is about.,en,en,1.0,1.93525,6,base,2026-10-03T11:22:28.153649+00:00,,9.68
+CREMA-D,CREMA_1046,female,angry,ANG,en,1046,Crema/1046_MTI_ANG_XX.wav,Maybe tomorrow it will be cold.,en,en,1.0,2.6693125,6,base,2026-10-03T11:22:29.002142+00:00,,9.66
+CREMA-D,CREMA_1046,female,disgust,DIS,en,1046,Crema/1046_MTI_DIS_XX.wav,Maybe tomorrow it will be cold.,en,en,1.0,2.535875,6,base,2026-10-03T11:22:31.160784+00:00,,9.64
+CREMA-D,CREMA_1046,female,fearful,FEA,en,1046,Crema/1046_MTI_FEA_XX.wav,Maybe tomorrow it will be cold,en,en,1.0,2.2826875,6,base,2026-10-03T11:22:31.386058+00:00,,9.64
+CREMA-D,CREMA_1046,female,happy,HAP,en,1046,Crema/1046_MTI_HAP_XX.wav,Maybe tomorrow I'll be cold,en,en,1.0,2.002,5,base,2026-10-03T11:22:32.246487+00:00,,9.62
+CREMA-D,CREMA_1046,female,neutral,NEU,en,1046,Crema/1046_MTI_NEU_XX.wav,Maybe tomorrow it will be cold.,en,en,1.0,2.06875,6,base,2026-10-03T11:22:32.465748+00:00,,9.59
+CREMA-D,CREMA_1046,female,sad,SAD,en,1046,Crema/1046_MTI_SAD_XX.wav,Maybe tomorrow it will be cold,en,en,1.0,2.3023125,6,base,2026-10-03T11:22:33.353333+00:00,,9.64
+CREMA-D,CREMA_1046,female,angry,ANG,en,1046,Crema/1046_TAI_ANG_XX.wav,The airplane is almost full,en,en,1.0,2.2021875,5,base,2026-10-03T11:22:34.227116+00:00,,9.56
+CREMA-D,CREMA_1046,female,disgust,DIS,en,1046,Crema/1046_TAI_DIS_XX.wav,The airplane is also full.,en,en,1.0,2.002,5,base,2026-10-03T11:22:34.441559+00:00,,9.53
+CREMA-D,CREMA_1046,female,fearful,FEA,en,1046,Crema/1046_TAI_FEA_XX.wav,The airplane is almost full,en,en,1.0,2.035375,5,base,2026-10-03T11:22:34.668871+00:00,,9.54
+CREMA-D,CREMA_1046,female,happy,HAP,en,1046,Crema/1046_TAI_HAP_XX.wav,The airplane is almost full.,en,en,1.0,1.968625,5,base,2026-10-03T11:22:36.202478+00:00,,9.59
+CREMA-D,CREMA_1046,female,neutral,NEU,en,1046,Crema/1046_TAI_NEU_XX.wav,The airplane is almost full.,en,en,1.0,2.2021875,5,base,2026-10-03T11:22:37.687802+00:00,,9.53
+CREMA-D,CREMA_1046,female,sad,SAD,en,1046,Crema/1046_TAI_SAD_XX.wav,The airplane is almost full.,en,en,1.0,2.102125,5,base,2026-10-03T11:22:38.533203+00:00,,9.53
+CREMA-D,CREMA_1046,female,angry,ANG,en,1046,Crema/1046_TIE_ANG_XX.wav,That is exactly what happened,en,en,1.0,2.2755625,5,base,2026-10-03T11:22:40.800058+00:00,,9.64
+CREMA-D,CREMA_1046,female,disgust,DIS,en,1046,Crema/1046_TIE_DIS_XX.wav,That is exactly what happened.,en,en,1.0,2.06875,5,base,2026-10-03T11:22:41.015091+00:00,,9.63
+CREMA-D,CREMA_1046,female,fearful,FEA,en,1046,Crema/1046_TIE_FEA_XX.wav,That is exactly what happened.,en,en,1.0,1.968625,5,base,2026-10-03T11:22:41.865283+00:00,,9.62
+CREMA-D,CREMA_1046,female,happy,HAP,en,1046,Crema/1046_TIE_HAP_XX.wav,That is exactly what happened.,en,en,1.0,2.2021875,5,base,2026-10-03T11:22:42.092042+00:00,,9.63
+CREMA-D,CREMA_1046,female,neutral,NEU,en,1046,Crema/1046_TIE_NEU_XX.wav,That is exactly what happened.,en,en,1.0,2.369,5,base,2026-10-03T11:22:42.944898+00:00,,9.59
+CREMA-D,CREMA_1046,female,sad,SAD,en,1046,Crema/1046_TIE_SAD_XX.wav,That is exactly what happened.,en,en,1.0,2.2689375,5,base,2026-10-03T11:22:43.796102+00:00,,9.57
+CREMA-D,CREMA_1046,female,angry,ANG,en,1046,Crema/1046_TSI_ANG_XX.wav,The surface is slick.,en,en,1.0,1.8351875,4,base,2026-10-03T11:22:44.026048+00:00,,9.58
+CREMA-D,CREMA_1046,female,disgust,DIS,en,1046,Crema/1046_TSI_DIS_XX.wav,This surface is slick.,en,en,1.0,2.1354375,4,base,2026-10-03T11:22:44.225063+00:00,,9.55
+CREMA-D,CREMA_1046,female,fearful,FEA,en,1046,Crema/1046_TSI_FEA_XX.wav,The surface is slick.,en,en,1.0,1.7016875,4,base,2026-10-03T11:22:45.696889+00:00,,9.49
+CREMA-D,CREMA_1046,female,happy,HAP,en,1046,Crema/1046_TSI_HAP_XX.wav,The surface is slick.,en,en,1.0,1.601625,4,base,2026-10-03T11:22:47.214203+00:00,,9.53
+CREMA-D,CREMA_1046,female,neutral,NEU,en,1046,Crema/1046_TSI_NEU_XX.wav,The surface is slick.,en,en,1.0,2.035375,4,base,2026-10-03T11:22:48.034944+00:00,,9.5
+CREMA-D,CREMA_1046,female,sad,SAD,en,1046,Crema/1046_TSI_SAD_XX.wav,The surface is slick.,en,en,1.0,1.93525,4,base,2026-10-03T11:22:50.172668+00:00,,9.37
+CREMA-D,CREMA_1046,female,angry,ANG,en,1046,Crema/1046_WSI_ANG_XX.wav,We'll stop in a couple of minutes,en,en,1.0,2.3690625,7,base,2026-10-03T11:22:50.413175+00:00,,9.4
+CREMA-D,CREMA_1046,female,disgust,DIS,en,1046,Crema/1046_WSI_DIS_XX.wav,We'll stop in a couple of minutes.,en,en,1.0,2.2826875,7,base,2026-10-03T11:22:51.286979+00:00,,9.42
+CREMA-D,CREMA_1046,female,fearful,FEA,en,1046,Crema/1046_WSI_FEA_XX.wav,We'll stop in a couple of minutes.,en,en,1.0,1.901875,7,base,2026-10-03T11:22:51.533462+00:00,,9.44
+CREMA-D,CREMA_1046,female,happy,HAP,en,1046,Crema/1046_WSI_HAP_XX.wav,We'll start with a couple of minutes.,en,en,1.0,1.7350625,7,base,2026-10-03T11:22:52.455146+00:00,,9.51
+CREMA-D,CREMA_1046,female,neutral,NEU,en,1046,Crema/1046_WSI_NEU_XX.wav,We'll stop in a couple of minutes,en,en,1.0,1.93525,7,base,2026-10-03T11:22:53.314900+00:00,,9.52
+CREMA-D,CREMA_1046,female,sad,SAD,en,1046,Crema/1046_WSI_SAD_XX.wav,We'll stop in a couple of minutes.,en,en,1.0,1.93525,7,base,2026-10-03T11:22:53.561247+00:00,,9.53
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0001.wav,Itu profesional ya,id,id,1.0,2.125,3,base,2026-10-03T13:11:00.091085+00:00,,42.86
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0002.wav,Gimana sih bapak mak masalah cingga bisa cerit air?,id,id,1.0,3.5416875,9,base,2026-10-03T13:10:28.984186+00:00,,11.49
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0003.wav,Kalo dia minter bisa ke nama macam macam,id,id,1.0,2.5,8,base,2026-10-03T13:10:29.284478+00:00,,11.2
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0004.wav,"Duh, duh, duh, duh, duh!",id,id,1.0,2.7916875,5,base,2026-10-03T13:10:30.346100+00:00,,10.98
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0005.wav,"Dim, dah!",id,id,1.0,1.875,2,base,2026-10-03T13:10:38.845596+00:00,,11.9
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0006.wav,Ga usah ngomongin lagi masalah penyakit papa.,id,id,1.0,2.6666875,7,base,2026-10-03T13:10:39.422813+00:00,,12.24
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0007.wav,Bapak yang tahu badannya bapak seperti apa?,id,id,1.0,3.833375,7,base,2026-10-03T13:10:40.003974+00:00,,12.4
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0008.wav,"serah bapak-bapak mau di pereks-terkain, ada pereks-terkain, serah-serah.",id,id,1.0,3.625,8,base,2026-10-03T13:10:43.236007+00:00,,14.25
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0009.wav,"Kau atum udang sama, jangan di paksa-paksa.",id,id,1.0,3.333375,7,base,2026-10-03T13:10:49.732385+00:00,,20.45
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0010.wav,5... ...tadara-kata-dara.,id,id,1.0,2.875,2,base,2026-10-03T13:10:44.636527+00:00,,14.29
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0011.wav,"Ada anak kecil umur 4 tahun, bangun setiap pagi salah subuh, ada!",id,id,1.0,5.7083125,12,base,2026-10-03T13:10:51.560455+00:00,,12.71
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0012.wav,"lagi ya, darah itu yang harus tahu diri",id,id,1.0,3.2916875,8,base,2026-10-03T13:10:51.849834+00:00,,12.43
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0013.wav,"Dia yang harus tahu ada mitu seharga rinyat, gitu.",id,id,1.0,3.9166875,9,base,2026-10-03T13:10:52.234772+00:00,,12.23
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0014.wav,Bukanku berdikbarik lagi nih?,id,id,1.0,2.0416875,4,base,2026-10-03T13:11:30.057915+00:00,,46.82
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0015.wav,kamu beneran gak masalah ngeliat memang begitu gitu aja,id,id,1.0,3.1666875,9,base,2026-10-03T13:10:55.425145+00:00,,11.15
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0016.wav,Maksudnya kamu bisa dong di mangatin bimang untuk menuhin potensinya.,id,id,1.0,3.7083125,10,base,2026-10-03T13:10:55.812704+00:00,,11.18
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0017.wav,"Fiat kamu batau ini, kamu involved?",id,id,1.0,1.9583125,6,base,2026-10-03T13:11:03.380024+00:00,,13.65
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0018.wav,Masa dia nggak ada perubahan.,id,id,1.0,2.0416875,5,base,2026-10-03T13:11:04.884481+00:00,,13.32
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0019.wav,mau mau mau mau saya bimma,id,id,1.0,2.4583125,6,base,2026-10-03T13:11:40.864798+00:00,,49.01
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0020.wav,"Adah, aku punya yang lagi nih",id,id,1.0,1.875,6,base,2026-10-03T13:11:05.334118+00:00,,13.1
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0021.wav,...pada mengeskirme ke nantulah! Atau siang!,id,id,1.0,3.2916875,6,base,2026-10-03T13:11:45.090557+00:00,,49.66
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0022.wav,Gua nanggal aku bimak Namanya rumah cerita dohan,id,id,1.0,3.6666875,8,base,2026-10-03T13:11:11.530037+00:00,,15.72
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0023.wav,"A, begini mau gue malas aja",id,id,1.0,2.5,6,base,2026-10-03T13:11:15.318204+00:00,,17.11
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0024.wav,Cepet munuh barin lu tuh kondaknya mandi pola!,id,id,1.0,2.4583125,8,base,2026-10-03T13:11:48.613179+00:00,,49.87
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0025.wav,"Bagaimana gue ternyata yang A, D",id,id,1.0,2.083375,6,base,2026-10-03T13:11:15.934098+00:00,,16.17
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0026.wav,Usting wak! Begana dan horasi,id,id,1.0,2.4583125,5,base,2026-10-03T13:11:49.560735+00:00,,49.47
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0027.wav,"Ya, kalau begitu, balik acu kurunga kita.",id,id,1.0,2.375,7,base,2026-10-03T13:11:18.716910+00:00,,15.34
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0028.wav,"Amu jalan-jalan ke situ, Ramu.",id,id,1.0,1.75,5,base,2026-10-03T13:11:52.158734+00:00,,47.27
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0029.wav,Mangkai khawatir gusin doang biim,id,id,1.0,2.4166875,5,base,2026-10-03T13:11:52.783088+00:00,,47.45
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0030.wav,emang lo kira gue bisa ngajil lu berapa-dua itu,id,id,1.0,2.7083125,9,base,2026-10-03T13:11:26.027868+00:00,,14.5
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0031.wav,kamu bilang emud kat sama Adam.,id,id,1.0,2.7916875,6,base,2026-10-03T13:11:27.878259+00:00,,12.56
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0032.wav,Sekarang tiba-tiba bilang mencari kerja gimana sih?,id,id,1.0,3.2916875,7,base,2026-10-03T13:11:28.894294+00:00,,12.96
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0033.wav,Menengahkan kamu itu latihan dulu jadi orang tua,id,id,1.0,2.625,8,base,2026-10-03T13:11:30.343272+00:00,,11.63
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0034.wav,Baru bisa bawa adem keluar dari rumah ini.,id,id,1.0,2.9583125,8,base,2026-10-03T13:11:39.800081+00:00,,13.77
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0035.wav,ini Norr binga!,id,id,1.0,1.25,3,base,2026-10-03T13:12:06.637354+00:00,,38.76
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0036.wav,"Ya, benar dong, ibu.",id,id,1.0,1.583375,4,base,2026-10-03T13:12:10.562020+00:00,,41.67
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0037.wav,Gak apa bu? Lanjutin aja kali mati bimbo pekan di...,id,id,1.0,2.7083125,10,base,2026-10-03T13:11:44.214125+00:00,,14.16
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0038.wav,"Lai, wak! Tanah nak jenis lama lama ya?",id,id,1.0,2.333375,8,base,2026-10-03T13:12:16.776694+00:00,,46.43
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0039.wav,Kamu itu jadi bahwa pernah nggak mikirin nasibnya ada.,id,id,1.0,5.125,9,base,2026-10-03T13:11:51.614718+00:00,,11.81
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0040.wav,Pemangga!,id,id,1.0,1.25,1,base,2026-10-03T13:11:52.373065+00:00,,11.51
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0041.wav,Ini kerenah si penyepa manda!,id,id,1.0,1.875,5,base,2026-10-03T13:11:55.393682+00:00,,11.18
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0042.wav,"Bo, Bima itu bukan anak kecil lagi",id,id,1.0,2.125,7,base,2026-10-03T13:11:56.032565+00:00,,10.94
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0043.wav,kita latihan,id,id,1.0,1.7083125,2,base,2026-10-03T13:11:59.454976+00:00,,10.84
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0044.wav,"Untuk di balik ini, harusnya akan arimin gue.",id,id,1.0,2.75,8,base,2026-10-03T13:12:00.164263+00:00,,10.6
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0045.wav,kita ngalagi-lagi kacara peranting-peranting kegin,id,id,1.0,2.7916875,5,base,2026-10-03T13:12:02.315179+00:00,,10.7
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0046.wav,"Tunggakan kayak gini ya, kalau kampungnya ini siatif belajar.",id,id,1.0,3.875,9,base,2026-10-03T13:12:02.702503+00:00,,10.54
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0047.wav,kamu darling aring aring aring dan online ke,id,id,1.0,3.375,8,base,2026-10-03T13:12:33.788593+00:00,,41.41
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0048.wav,Aku ramun.,id,id,1.0,1.333375,2,base,2026-10-03T13:12:34.161493+00:00,,41.38
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0049.wav,Tapi disana nggak ada subtitle,id,id,1.0,2.125,5,base,2026-10-03T13:12:06.246234+00:00,,10.85
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0050.wav,Yang mungkai kamu belajar bersa inggris!,id,id,1.0,2.7916875,6,base,2026-10-03T13:12:06.959417+00:00,,10.93
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0051.wav,Aku disampaikan apalah inget kamu.,id,id,1.0,2.375,5,base,2026-10-03T13:12:10.151456+00:00,,10.7
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0052.wav,Menurut saya buingkan jangan cukup.,id,id,1.0,2.0416875,5,base,2026-10-03T13:12:10.856498+00:00,,10.69
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0053.wav,Mereka ngerus ngerus ngerus ngerus ngerus,id,id,1.0,2.875,6,base,2026-10-03T13:12:44.389762+00:00,,42.07
+E-SERAVD,ESERAVD_02_DHB,female,angry,01,id,02-DHB,E-SERAVD/01_Angry/DHB/02-01-DHB-T-0054.wav,terus banyak artinya,id,id,1.0,1.6666875,3,base,2026-10-03T13:12:13.335347+00:00,,10.63
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0001.wav,jadi masalahnya udah di sayapu,id,id,1.0,2.25,5,base,2026-10-03T12:56:27.843758+00:00,,11.38
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0002.wav,Karena saya sedih terus dibuat pasami.,id,id,1.0,2.4166875,6,base,2026-10-03T12:56:31.619777+00:00,,12.43
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0003.wav,Saya itu kan hamil memurti ke belestak pun.,id,id,1.0,4.125,8,base,2026-10-03T12:56:43.827395+00:00,,18.78
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0004.wav,Ini kenapa saya memutuskan untuk balik di Rikorea?,id,id,1.0,3.5,8,base,2026-10-03T12:56:46.633183+00:00,,18.79
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0005.wav,udah waktunya dingin lebih tegas di keluarga ini,id,id,1.0,3.1666875,8,base,2026-10-03T12:56:47.789071+00:00,,18.69
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0006.wav,bimma tungguan mau kasi kolok aneh,id,id,1.0,2.6666875,6,base,2026-10-03T12:57:25.872056+00:00,,54.69
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0007.wav,"Bo, denger bimadulu",id,id,1.0,3.625,3,base,2026-10-03T12:56:49.935029+00:00,,18.31
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0008.wav,"Ini kan cuma semantara. Iya, sampai duit dimacukku.",id,id,1.0,4.7916875,8,base,2026-10-03T12:56:52.802239+00:00,,15.51
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0009.wav,Ibu ngamu yang kalau ada mitu harus dia soalnya pembentu.,id,id,1.0,3.4583125,10,base,2026-10-03T12:56:58.731149+00:00,,14.9
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0010.wav,darahkan gak kerja dulu buk.,id,id,1.0,2.083375,5,base,2026-10-03T12:57:01.575978+00:00,,14.94
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0011.wav,Trus dimongapain di sini,id,id,1.0,2.333375,4,base,2026-10-03T12:57:02.775250+00:00,,14.99
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0012.wav,"cerituk angka juga, lu lo kaya ibu",id,id,1.0,3.333375,7,base,2026-10-03T12:57:42.241274+00:00,,52.31
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0013.wav,mencandabur,id,id,1.0,1.75,1,base,2026-10-03T12:57:07.100611+00:00,,15.75
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0014.wav,Chanda ya,id,id,1.0,1.4166875,2,base,2026-10-03T12:57:08.191373+00:00,,15.39
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0015.wav,wak ini aneh seilang,id,id,1.0,3.625,4,base,2026-10-03T12:57:45.577365+00:00,,49.78
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0016.wav,Kenapa menuju sekali?,id,id,1.0,1.9583125,3,base,2026-10-03T12:57:14.433239+00:00,,15.7
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0017.wav,apalagi sih klient aku kan berdua,id,id,1.0,3.0416875,6,base,2026-10-03T12:57:15.969993+00:00,,15.61
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0018.wav,Apa yang kalian lakukan per dua sangpah lho lho lho lho lho lho lho lho,id,id,1.0,5.125,15,base,2026-10-03T12:57:20.422713+00:00,,18.85
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0019.wav,"Perna di mah itu kecilan, di saat waktu kecil dari panangan saya.",id,id,1.0,4.875,12,base,2026-10-03T12:57:20.426916+00:00,,18.02
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0020.wav,Ayah pernafwa!,id,id,1.0,1.375,2,base,2026-10-03T12:57:51.005703+00:00,,48.23
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0021.wav,Semuanya harianya,id,id,1.0,1.583375,2,base,2026-10-03T12:57:50.468388+00:00,,46.14
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0022.wav,Gantung Makamu,id,id,1.0,1.75,2,base,2026-10-03T12:57:56.111914+00:00,,49.01
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0023.wav,"antik, kalau ada yang kurang-kurang, aku yang tambah ini",id,id,1.0,4.7916875,9,base,2026-10-03T12:57:23.311327+00:00,,15.12
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0024.wav,Muka siara.,id,id,1.0,1.625,2,base,2026-10-03T12:57:29.317870+00:00,,14.88
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0025.wav,Nanti aku ganti.,id,id,1.0,2.875,3,base,2026-10-03T12:57:33.286639+00:00,,17.32
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0026.wav,utama usah pien,id,id,1.0,2.4166875,3,base,2026-10-03T12:57:34.039328+00:00,,13.62
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0027.wav,dan kamu kandang kaku jom kaya.,id,id,1.0,2.333375,6,base,2026-10-03T12:58:08.079192+00:00,,47.65
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0028.wav,Saya coba cek kembali lagi apa ya?,id,id,1.0,2.25,7,base,2026-10-03T12:57:36.657788+00:00,,13.35
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0029.wav,komosori parket jiun jiunnya,id,id,1.0,2.25,4,base,2026-10-03T12:58:13.220650+00:00,,47.35
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0030.wav,Jangan jauhnya,id,id,1.0,2.2916875,2,base,2026-10-03T12:58:15.933810+00:00,,46.62
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0031.wav,Terus abis,id,id,1.0,1.7916875,2,base,2026-10-03T12:57:46.535183+00:00,,13.25
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0032.wav,Kau belum ada orang,id,id,1.0,2.0,4,base,2026-10-03T12:57:47.562045+00:00,,13.52
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0033.wav,Ubarun di Karancen.,id,id,1.0,1.6666875,3,base,2026-10-03T12:57:49.659341+00:00,,13.0
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0034.wav,batah ini sama Parisa,id,id,1.0,1.9166875,4,base,2026-10-03T12:57:54.932804+00:00,,12.69
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0035.wav,Aku baru ngasih tahu aku gak enak sama kamu.,id,id,1.0,3.7083125,9,base,2026-10-03T12:57:59.345269+00:00,,13.77
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0036.wav,"Ya, tapi mungkin ada baku sendiri juga, simpen.",id,id,1.0,3.583375,8,base,2026-10-03T12:58:00.651313+00:00,,14.12
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0037.wav,kemudian menjadi rapi ke urus,id,id,1.0,3.833375,5,base,2026-10-03T12:58:01.834186+00:00,,14.27
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0038.wav,"Waduh, ibu taku papa",id,id,1.0,1.875,4,base,2026-10-03T12:58:40.015391+00:00,,50.35
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0039.wav,Hanu mau maksudnya bapak siarai Aku sama siapa,id,id,1.0,4.5416875,8,base,2026-10-03T12:58:04.948851+00:00,,14.48
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0040.wav,Kena ada aku.,id,id,1.0,2.125,3,base,2026-10-03T12:58:05.237702+00:00,,14.23
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0041.wav,Kalkun yang vorkas niirin.,id,id,1.0,2.5416875,4,base,2026-10-03T12:58:47.672132+00:00,,52.74
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0042.wav,apa pun yang terus yakin?,id,id,1.0,3.25,5,base,2026-10-03T12:58:10.153259+00:00,,14.04
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0043.wav,Aku dianji.,id,id,1.0,1.7083125,2,base,2026-10-03T12:58:12.512031+00:00,,13.17
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0044.wav,kita akan datang di keluarga,id,id,1.0,2.625,5,base,2026-10-03T12:58:13.587668+00:00,,12.93
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0045.wav,mempakai acara apa lagi dar?,id,id,1.0,2.833375,5,base,2026-10-03T12:58:14.772669+00:00,,12.94
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0046.wav,Terakhir vama dengar daris kupupa takamu,id,id,1.0,3.2916875,6,base,2026-10-03T12:58:17.800193+00:00,,12.85
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0047.wav,kata dia lagi meditasi di balik,id,id,1.0,2.7083125,6,base,2026-10-03T12:58:18.184853+00:00,,12.95
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0048.wav,Healing,id,id,1.0,1.5416875,1,base,2026-10-03T12:59:01.203571+00:00,,53.12
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0049.wav,Papa lagi gak lamin masalah lebih berat lagi ma?,id,id,1.0,3.5,9,base,2026-10-03T12:58:23.541573+00:00,,13.39
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0050.wav,atau mungkin cuman kabura aja darah?,id,id,1.0,2.5,6,base,2026-10-03T12:58:26.313654+00:00,,13.8
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0051.wav,Sari nafka,id,id,1.0,1.7083125,2,base,2026-10-03T12:58:26.632345+00:00,,13.41
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0052.wav,"iya, iya, iya, iya!",id,id,1.0,3.625,4,base,2026-10-03T12:59:07.490983+00:00,,53.9
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0053.wav,Apa kata wajah riben?,id,id,1.0,2.6666875,4,base,2026-10-03T12:59:08.947152+00:00,,54.17
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0054.wav,Wukongan mereka.,id,id,1.0,1.7916875,2,base,2026-10-03T12:59:10.171601+00:00,,54.24
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0055.wav,Sampai keapan sih? Faket Adam buat jadi alasan kamu.,id,id,1.0,4.7916875,9,base,2026-10-03T12:58:30.760067+00:00,,12.96
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0056.wav,"Dua kura, sumah bukong",id,id,1.0,2.2916875,4,base,2026-10-03T12:59:14.847369+00:00,,56.66
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0057.wav,Maka hois lalu ngeliat kurang...,id,id,1.0,1.6666875,5,base,2026-10-03T12:59:19.836224+00:00,,56.29
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0058.wav,Itu cuma minta kabu so... Koos!,id,id,1.0,2.583375,6,base,2026-10-03T12:59:22.056025+00:00,,55.74
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0059.wav,diharus paket caranya,id,id,1.0,2.125,3,base,2026-10-03T12:58:59.985681+00:00,,33.35
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0060.wav,Kapan aku maksa!,id,id,1.0,1.7083125,3,base,2026-10-03T12:58:50.151922+00:00,,19.39
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0061.wav,di skala apa?,id,id,1.0,1.5,3,base,2026-10-03T12:59:33.366999+00:00,,53.35
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0062.wav,One more subit too,id,id,1.0,1.875,4,base,2026-10-03T12:59:37.603936+00:00,,49.93
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0063.wav,Semua itu harus pakai caranya kam..,id,id,1.0,3.125,6,base,2026-10-03T12:59:04.308526+00:00,,14.15
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0064.wav,Pat Aunra,id,id,1.0,1.6666875,2,base,2026-10-03T12:59:16.032768+00:00,,16.05
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0065.wav,Patawun kamu cuma ada di layar ini.,id,id,1.0,3.083375,7,base,2026-10-03T12:59:17.167861+00:00,,15.96
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0066.wav,Lufy di okal,id,id,1.0,1.7083125,3,base,2026-10-03T12:59:20.607836+00:00,,16.3
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0067.wav,"Dan kemudian, kemudian, kemudian, kemudian...",id,id,1.0,2.1666875,5,base,2026-10-03T12:59:23.373866+00:00,,15.88
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0068.wav,darah yang nuluh casting routine,id,id,1.0,4.9166875,5,base,2026-10-03T12:59:24.623017+00:00,,15.68
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0069.wav,Dari hari aku olahirin adda.,id,id,1.0,3.1666875,5,base,2026-10-03T12:59:25.696090+00:00,,15.52
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0070.wav,Sampai detik ini,id,id,1.0,1.9166875,3,base,2026-10-03T12:59:59.291563+00:00,,44.44
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0071.wav,aku udah bukan daripada cara sama kamu lagi,id,id,1.0,3.1666875,8,base,2026-10-03T12:59:29.347718+00:00,,13.31
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0072.wav,Aku don't know,id,id,1.0,1.875,3,base,2026-10-03T13:00:01.433733+00:00,,44.27
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0073.wav,terhadap untuk tanpa kamu,id,id,1.0,3.0416875,4,base,2026-10-03T13:00:03.425112+00:00,,43.59
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0074.wav,...mata-tap tumbuh,id,id,1.0,2.0,2,base,2026-10-03T13:00:04.624064+00:00,,44.02
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0075.wav,ini ke luarga yang kakajian,id,id,1.0,2.0,5,base,2026-10-03T12:59:34.695546+00:00,,12.64
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0076.wav,"Nggak berfungsi di sini, bingga",id,id,1.0,3.25,5,base,2026-10-03T12:59:35.962195+00:00,,12.59
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0077.wav,gue akan bisa jadi pun yang terbaik buat adam,id,id,1.0,3.9166875,9,base,2026-10-03T12:59:36.980698+00:00,,12.36
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0078.wav,keluarga ini,id,id,1.0,1.625,2,base,2026-10-03T12:59:37.862876+00:00,,12.17
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0079.wav,"Ternyata, baik-baik aja, juga, ternyata.",id,id,1.0,2.6666875,5,base,2026-10-03T13:00:13.765694+00:00,,44.42
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0080.wav,...sitau biar melewap.,id,id,1.0,2.1666875,3,base,2026-10-03T13:00:16.738972+00:00,,43.37
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0081.wav,Aku yang gak bisa mimpin kamera.,id,id,1.0,2.125,6,base,2026-10-03T12:59:47.738076+00:00,,13.04
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0082.wav,kamu detral jauh,id,id,1.0,2.0416875,3,base,2026-10-03T12:59:48.601131+00:00,,12.64
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0083.wav,"tapi bimangan bisa jadi laki-laki utus sama dia, Pak.",id,id,1.0,3.375,9,base,2026-10-03T12:59:49.394784+00:00,,12.41
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0084.wav,"rasanya dia kayak injap, injap bim.",id,id,1.0,3.7083125,6,base,2026-10-03T12:59:49.770275+00:00,,12.17
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0085.wav,Istirikol git.,id,id,1.0,1.875,2,base,2026-10-03T13:00:22.356125+00:00,,44.49
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0086.wav,Demang napet,id,id,1.0,1.375,2,base,2026-10-03T13:00:30.867075+00:00,,43.13
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0087.wav,kakat tegak mau dengalkan anda melagi,id,id,1.0,2.833375,6,base,2026-10-03T13:00:00.921021+00:00,,12.32
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0088.wav,Kuala masalah tegel aput,id,id,1.0,2.4583125,4,base,2026-10-03T13:00:33.399986+00:00,,44.0
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0089.wav,lebih baik ada menterbial satan Pak Aku,id,id,1.0,3.2083125,7,base,2026-10-03T13:00:02.175671+00:00,,12.4
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0090.wav,diri pada aku ganggal,id,id,1.0,2.1666875,4,base,2026-10-03T13:00:12.724321+00:00,,13.43
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0091.wav,Denandang,id,id,1.0,1.625,1,base,2026-10-03T13:00:14.008322+00:00,,13.09
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0092.wav,lho biasa mau finakku,id,id,1.0,1.7083125,4,base,2026-10-03T13:00:46.008210+00:00,,44.57
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0093.wav,kakak gak bisa maafin papai,id,id,1.0,2.4583125,5,base,2026-10-03T13:00:15.314428+00:00,,13.14
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0094.wav,yang tadi,id,id,1.0,1.75,2,base,2026-10-03T13:00:16.124461+00:00,,12.7
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0095.wav,Nandis,id,id,1.0,3.25,1,base,2026-10-03T13:00:49.663878+00:00,,45.04
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0096.wav,Apunulah jumpa yang maa,id,id,1.0,2.6666875,4,base,2026-10-03T13:00:56.628039+00:00,,43.9
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0097.wav,"tapi aku belum bisa jadi istri yang baik, buk-buk pima",id,id,1.0,3.5416875,10,base,2026-10-03T13:00:25.806705+00:00,,12.04
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0098.wav,kadai putra rusai yang dekanan,id,id,1.0,3.25,5,base,2026-10-03T13:00:58.677967+00:00,,44.67
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0099.wav,sehingga ibu lupa,id,id,1.0,2.1666875,3,base,2026-10-03T13:00:27.662644+00:00,,12.35
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0100.wav,Kalau ada bituh harus tumbuh dan besar.,id,id,1.0,5.1666875,7,base,2026-10-03T13:00:28.840147+00:00,,12.72
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0101.wav,terkadang pun,id,id,1.0,1.625,2,base,2026-10-03T13:01:00.547849+00:00,,43.81
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0102.wav,"ibu ga perlu minta maaf, bu",id,id,1.0,3.4583125,6,base,2026-10-03T13:00:34.570279+00:00,,12.21
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0103.wav,ibu adalah kuning benda khab,id,id,1.0,3.6666875,5,base,2026-10-03T13:01:08.124344+00:00,,42.32
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0104.wav,Terima kasih banyak sama ibu,id,id,1.0,4.083375,5,base,2026-10-03T13:00:40.681135+00:00,,13.02
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0105.wav,Mampu ngerau,id,id,1.0,2.4166875,2,base,2026-10-03T13:01:10.784005+00:00,,41.94
+E-SERAVD,ESERAVD_02_DHB,female,sad,02,id,02-DHB,E-SERAVD/02_Sad/DHB/02-02-DHB-T-0106.wav,"iya, iya, iya",id,id,1.0,2.7083125,3,base,2026-10-03T13:01:13.131594+00:00,,42.26
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0001.wav,bukannya mulai hari ini,id,id,1.0,3.875,4,base,2026-10-03T12:47:11.344605+00:00,,10.34
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0002.wav,Aku akan terawak kamu sama Adam Big Bates.,id,id,1.0,2.875,8,base,2026-10-03T12:47:11.610563+00:00,,10.25
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0003.wav,terbanyak yang suka sama aku.,id,id,1.0,2.125,5,base,2026-10-03T12:47:12.460309+00:00,,10.21
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0004.wav,kita warin langsung jadi kari awan tetap sama,id,id,1.0,4.2916875,8,base,2026-10-03T12:47:14.477712+00:00,,10.27
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0005.wav,mau udah-udah,id,id,1.0,2.083375,2,base,2026-10-03T12:47:14.729763+00:00,,9.97
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0006.wav,Bismillahirrahmanirrahim.,id,id,1.0,1.375,1,base,2026-10-03T12:47:17.439032+00:00,,9.94
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0007.wav,kamu mau udu atau mau wanda,id,id,1.0,3.083375,6,base,2026-10-03T12:47:44.443123+00:00,,36.04
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0008.wav,jangan lupa baca doa yang benar,id,id,1.0,2.25,6,base,2026-10-03T12:47:19.020263+00:00,,9.91
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0009.wav,Tapi kalau lo bisa develop ide buat marah keting,id,id,1.0,3.083375,9,base,2026-10-03T12:47:20.591391+00:00,,10.0
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0010.wav,Ada mau makan apa sayang?,id,id,1.0,1.5416875,5,base,2026-10-03T12:47:21.464418+00:00,,10.12
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0011.wav,"ya, mau saya m'goreng, ilbu nena bi",id,id,1.0,2.7916875,7,base,2026-10-03T12:47:47.914126+00:00,,36.3
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0012.wav,"Buh, tujuan assessment hari ini bukan untuk mencari siapa yang salah.",id,id,1.0,5.9583125,11,base,2026-10-03T12:47:22.783664+00:00,,10.32
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0013.wav,buat apa di saya datang kesini?,id,id,1.0,3.0,6,base,2026-10-03T12:47:24.500964+00:00,,10.02
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0014.wav,soalnya kadang itu udah terlalu di manja in bin,id,id,1.0,4.833375,9,base,2026-10-03T12:47:24.892689+00:00,,10.16
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0015.wav,bila kita fokus ke hari ini saja,id,id,1.0,2.7916875,7,base,2026-10-03T12:47:27.509304+00:00,,10.07
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0016.wav,kita disini Pak supaya,id,id,1.0,2.9583125,4,base,2026-10-03T12:47:29.499997+00:00,,10.48
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0017.wav,bisa bantu ada untuk kehatihan mengaturkan emosinya.,id,id,1.0,3.625,7,base,2026-10-03T12:47:31.115223+00:00,,10.52
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0018.wav,"supaya nanti ketika dia tumbuh, saat dia dewasa",id,id,1.0,4.5,8,base,2026-10-03T12:47:32.050821+00:00,,10.59
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0019.wav,dia bisa maksimal mengubangkan potensi dirinya.,id,id,1.0,3.9166875,6,base,2026-10-03T12:47:33.573622+00:00,,10.79
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0020.wav,Denganya kejap datang,id,id,1.0,1.7916875,3,base,2026-10-03T12:48:00.202412+00:00,,36.59
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0021.wav,Tegas aja tidak cukup.,id,id,1.0,2.375,4,base,2026-10-03T12:47:35.160001+00:00,,10.66
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0022.wav,ibu harus dekat dengan Adam.,id,id,1.0,2.583375,5,base,2026-10-03T12:47:35.415536+00:00,,10.52
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0023.wav,"kamu kemudian di krasiama, bima di benerin dong, harus terbuka",id,id,1.0,4.333375,10,base,2026-10-03T12:47:36.473230+00:00,,10.39
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0024.wav,Jadari skara yang biar nggak kaya.,id,id,1.0,2.4166875,6,base,2026-10-03T12:47:37.997293+00:00,,10.49
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0025.wav,"Maksudnya, benar-benar mempukti dulu dementer.",id,id,1.0,2.625,5,base,2026-10-03T12:48:06.710365+00:00,,37.21
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0026.wav,keren yang kegitu.,id,id,1.0,2.125,3,base,2026-10-03T12:47:46.509349+00:00,,15.39
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0027.wav,"Papa udah kontak mama, soal utang bisnisnya",id,id,1.0,3.583375,7,base,2026-10-03T12:47:42.307456+00:00,,10.26
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0028.wav,Uang kamu itu buat keluarga kalian.,id,id,1.0,3.125,6,base,2026-10-03T12:47:43.973892+00:00,,10.4
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0029.wav,Di bagaimana matahang suami baga air?,id,id,1.0,2.5,6,base,2026-10-03T12:48:12.549943+00:00,,37.39
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0030.wav,ibu ingin memikankan cahaya kok sayang?,id,id,1.0,2.0416875,6,base,2026-10-03T12:48:12.985886+00:00,,37.57
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0031.wav,Menurutnya,id,id,1.0,2.0,1,base,2026-10-03T12:48:14.135962+00:00,,37.66
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0032.wav,Masih kerja di situ kamu.,id,id,1.0,1.9583125,5,base,2026-10-03T12:47:48.176052+00:00,,10.18
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0033.wav,Betul muka kerja sayang.,id,id,1.0,1.4583125,4,base,2026-10-03T12:47:52.971583+00:00,,10.66
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0034.wav,"Ya, anda kan suka.",id,id,1.0,1.9166875,4,base,2026-10-03T12:47:54.470613+00:00,,10.5
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0035.wav,Saya menunjuk sini.,id,id,1.0,1.625,3,base,2026-10-03T12:48:23.139171+00:00,,38.7
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0036.wav,tadi mama ngomong apa sama bimama?,id,id,1.0,2.375,6,base,2026-10-03T12:47:57.183886+00:00,,10.67
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0037.wav,Mama jalan gitu dong.,id,id,1.0,1.9166875,4,base,2026-10-03T12:47:58.358229+00:00,,10.44
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0038.wav,"kalau tiap ada yang gak enak dikit, kita pergi terus, ya susah",id,id,1.0,4.9583125,12,base,2026-10-03T12:47:58.709346+00:00,,10.53
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0039.wav,Aku bakal cari rumahnya,id,id,1.0,1.7916875,4,base,2026-10-03T12:48:03.194715+00:00,,10.22
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0040.wav,sama nanti aku cijil muangkan mu yang kepake buat berkontratan,id,id,1.0,4.25,10,base,2026-10-03T12:48:05.344388+00:00,,10.87
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0041.wav,Aku kepala keluarga,id,id,1.0,1.9583125,3,base,2026-10-03T12:48:08.508777+00:00,,11.32
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0042.wav,Dan itu tanggung jawabah,id,id,1.0,2.2916875,4,base,2026-10-03T12:48:09.774072+00:00,,11.42
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0043.wav,Ini ada hantunya.,id,id,1.0,1.333375,3,base,2026-10-03T12:48:09.993923+00:00,,11.28
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0044.wav,koko gala kulaku,id,id,1.0,1.833375,3,base,2026-10-03T12:48:47.451688+00:00,,47.25
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0045.wav,iyitungin ikannya ikutungin,id,id,1.0,1.875,3,base,2026-10-03T12:48:14.408846+00:00,,11.21
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0046.wav,Kok banyak barang-barang begini nak kemana?,id,id,1.0,3.4583125,6,base,2026-10-03T12:48:16.794750+00:00,,11.45
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0047.wav,Hormati keputusan mima.,id,id,1.0,1.75,3,base,2026-10-03T12:48:17.592743+00:00,,10.88
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0048.wav,tamasuk nulung,id,id,1.0,1.9166875,2,base,2026-10-03T12:48:19.610623+00:00,,11.1
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0049.wav,itu kalau ke atas ada minggu di jaga ini yang di atik ya,id,id,1.0,2.9166875,13,base,2026-10-03T12:48:22.049068+00:00,,12.27
+E-SERAVD,ESERAVD_02_DHB,female,neutral,03,id,02-DHB,E-SERAVD/03_Neutral/DHB/02-03-DHB-T-0050.wav,Anggap promas sendiri aja,id,id,1.0,2.333375,4,base,2026-10-03T12:48:22.422840+00:00,,12.43
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0001.wav,"ayo, salim dulu sama mama",id,id,1.0,2.333375,5,base,2026-10-03T12:34:38.688709+00:00,,13.16
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0002.wav,"Tungguh Lidam, jumpa",id,id,1.0,2.0416875,3,base,2026-10-03T12:35:14.375631+00:00,,47.89
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0003.wav,Ini dari mama,id,id,1.0,2.0416875,3,base,2026-10-03T12:34:43.263584+00:00,,14.1
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0004.wav,mau mau mau mau mau mau mau mau,id,id,1.0,2.1666875,8,base,2026-10-03T12:34:43.600056+00:00,,14.05
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0005.wav,Marau udah di sini coba kita,id,id,1.0,2.9166875,6,base,2026-10-03T12:34:51.817556+00:00,,13.89
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0006.wav,aku udah nampak tahu ngetel banget liatin komen lurang,id,id,1.0,3.2083125,9,base,2026-10-03T12:34:52.929505+00:00,,14.24
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0007.wav,"Ago, sambungnya, suami saya.",id,id,1.0,4.4166875,4,base,2026-10-03T12:34:57.688912+00:00,,14.42
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0008.wav,"sama mama aja yuk, kita jalan-jalan naik mobil kebiasanya",id,id,1.0,3.6666875,9,base,2026-10-03T12:34:58.240763+00:00,,14.64
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0009.wav,Tidak. Terima kasih. Terima kasih.,id,id,1.0,3.0416875,5,base,2026-10-03T12:35:19.617025+00:00,,33.38
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0010.wav,Sebelahnya umamnya,id,id,1.0,2.625,2,base,2026-10-03T12:35:05.793451+00:00,,13.98
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0011.wav,sama lu balumlah,id,id,1.0,3.083375,3,base,2026-10-03T12:35:06.650335+00:00,,13.72
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0012.wav,Dama WAKWAK,id,id,1.0,3.4583125,2,base,2026-10-03T12:35:42.903517+00:00,,47.99
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0013.wav,"Ada Q1, Q2.",id,id,1.0,3.625,3,base,2026-10-03T12:35:10.627115+00:00,,12.94
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0014.wav,Dan ada bubu,id,id,1.0,3.375,3,base,2026-10-03T12:35:10.933350+00:00,,12.69
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0015.wav,Jauh tita baaan,id,id,1.0,1.875,3,base,2026-10-03T12:35:56.801449+00:00,,54.2
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0016.wav,Itu banget kan?,id,id,1.0,1.7916875,3,base,2026-10-03T12:35:15.561634+00:00,,12.1
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0017.wav,Al-Bergilus ini!,id,id,1.0,1.75,2,base,2026-10-03T12:35:58.665663+00:00,,54.68
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0018.wav,Masih itu mau gantin soal misalnya,id,id,1.0,2.7916875,6,base,2026-10-03T12:35:17.848417+00:00,,12.05
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0019.wav,"ikut kelas, komunitas, berhenti!",id,id,1.0,2.5416875,4,base,2026-10-03T12:35:18.347383+00:00,,12.01
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0020.wav,"Ada sesabukannya satu dibaca ya, gratis!",id,id,1.0,4.1666875,6,base,2026-10-03T12:35:18.824043+00:00,,12.17
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0021.wav,Lagi-lagi nanti,id,id,1.0,2.0416875,2,base,2026-10-03T12:36:06.299361+00:00,,55.67
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0022.wav,"Murah dong, paling murah dikit",id,id,1.0,2.7916875,5,base,2026-10-03T12:35:23.581750+00:00,,12.65
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0023.wav,apa muda benar apa muda?,id,id,1.0,2.6666875,5,base,2026-10-03T12:35:26.901859+00:00,,12.53
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0024.wav,"Dari sekolah sekarang, pokoknya jendurin ternyata!",id,id,1.0,4.2916875,6,base,2026-10-03T12:36:12.051460+00:00,,56.49
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0025.wav,"Oh, benar-benar besok arganya mahal!",id,id,1.0,4.375,5,base,2026-10-03T12:35:30.929003+00:00,,13.08
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0026.wav,Ini kita jangan pintar-pantar ketensi Adam Adam namanya Adam,id,id,1.0,3.6666875,9,base,2026-10-03T12:35:31.507908+00:00,,13.16
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0027.wav,Ini bisa gue orang dari wasa sama anak kecuk,id,id,1.0,5.125,9,base,2026-10-03T12:35:31.926222+00:00,,13.1
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0028.wav,"But for me, Beast.",id,id,1.0,1.5416875,4,base,2026-10-03T12:36:16.290765+00:00,,56.67
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0029.wav,"Fak, tinggal kasih aja dari dua puluh rebo!",id,id,1.0,4.7083125,8,base,2026-10-03T12:35:39.292195+00:00,,15.71
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0030.wav,Pokoknya harus cari iyan kamu bis,id,id,1.0,2.5416875,6,base,2026-10-03T12:36:29.155110+00:00,,62.25
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0031.wav,"Mau aku, aku ambil dan kamu mau oke",id,id,1.0,4.7083125,8,base,2026-10-03T12:36:32.316478+00:00,,61.39
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0032.wav,"Lu itu bim, udah jekijasi",id,id,1.0,2.1666875,5,base,2026-10-03T12:35:53.689341+00:00,,22.18
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0033.wav,"Lada keren banget di kam, keren banget",id,id,1.0,4.2083125,7,base,2026-10-03T12:35:54.108379+00:00,,22.18
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0034.wav,Bebeknya satu juta,id,id,1.0,2.4583125,3,base,2026-10-03T12:35:59.574471+00:00,,20.28
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0035.wav,dan selesai,id,id,1.0,3.2916875,2,base,2026-10-03T12:36:03.422296+00:00,,20.52
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0036.wav,"Ini disikon ya, disikon sepuluh perasaan",id,id,1.0,1.833375,6,base,2026-10-03T12:36:08.418439+00:00,,14.73
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0037.wav,"Perthian ada tiga warna, ada merah, biru dan merah marun",id,id,1.0,3.5,10,base,2026-10-03T12:36:09.030519+00:00,,14.92
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0038.wav,Kemudian antik,id,id,1.0,1.4166875,2,base,2026-10-03T12:36:11.296113+00:00,,14.49
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0039.wav,Kamu lucu?,id,id,1.0,1.25,2,base,2026-10-03T12:36:12.372375+00:00,,13.71
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0040.wav,seru banget di dalam,id,id,1.0,2.083375,4,base,2026-10-03T12:36:13.416933+00:00,,13.84
+E-SERAVD,ESERAVD_02_DHB,female,happy,04,id,02-DHB,E-SERAVD/04_Happy/DHB/02-04-DHB-T-0041.wav,iya iya iya iya iya,id,id,1.0,4.083375,5,base,2026-10-03T12:36:17.541401+00:00,,14.12
+IndoWaveSentiment,IndoWave_Actor_08,female,neutral,01,id,08,IndoWaveSentiment/Actor_08/08-01-01-01.wav,Kualitas api nitiku bagus.,id,id,1.0,3.0,4,base,2026-10-03T13:19:43.022634+00:00,,10.35
+IndoWaveSentiment,IndoWave_Actor_08,female,neutral,01,id,08,IndoWaveSentiment/Actor_08/08-01-01-02.wav,Kualitas hape ini cukup bagus.,id,id,1.0,3.0,5,base,2026-10-03T13:19:43.910741+00:00,,10.29
+IndoWaveSentiment,IndoWave_Actor_08,female,neutral,01,id,08,IndoWaveSentiment/Actor_08/08-01-01-03.wav,Kualitas apainitiku bagus.,id,id,1.0,3.0,3,base,2026-10-03T13:19:45.538617+00:00,,10.35
+IndoWaveSentiment,IndoWave_Actor_08,female,neutral,01,id,08,IndoWaveSentiment/Actor_08/08-01-02-01.wav,Kualitas apain idiko bagus.,id,id,1.0,3.0,4,base,2026-10-03T13:19:48.450169+00:00,,10.34
+IndoWaveSentiment,IndoWave_Actor_08,female,neutral,01,id,08,IndoWaveSentiment/Actor_08/08-01-02-02.wav,Kualitas api nitikup bakus.,id,id,1.0,3.0,4,base,2026-10-03T13:19:49.388613+00:00,,10.37
+IndoWaveSentiment,IndoWave_Actor_08,female,neutral,01,id,08,IndoWaveSentiment/Actor_08/08-01-02-03.wav,Kualitas hape ini cukup bagus.,id,id,1.0,3.0,5,base,2026-10-03T13:19:50.334263+00:00,,10.42
+IndoWaveSentiment,IndoWave_Actor_08,female,happy,03,id,08,IndoWaveSentiment/Actor_08/08-03-01-01.wav,Kualitas api ini cukup bagus.,id,id,1.0,3.0,5,base,2026-10-03T13:19:54.320021+00:00,,10.41
+IndoWaveSentiment,IndoWave_Actor_08,female,happy,03,id,08,IndoWaveSentiment/Actor_08/08-03-01-02.wav,Kualitas api ini cukup bagus.,id,id,1.0,3.0,5,base,2026-10-03T13:19:55.960938+00:00,,10.42
+IndoWaveSentiment,IndoWave_Actor_08,female,happy,03,id,08,IndoWaveSentiment/Actor_08/08-03-01-03.wav,Koalitas hape ini cukup bagus.,id,id,1.0,3.0,5,base,2026-10-03T13:19:58.903119+00:00,,10.45
+IndoWaveSentiment,IndoWave_Actor_08,female,happy,03,id,08,IndoWaveSentiment/Actor_08/08-03-02-01.wav,Kualitas hape ini cukup bagus!,id,id,1.0,3.0,5,base,2026-10-03T13:19:59.840639+00:00,,10.45
+IndoWaveSentiment,IndoWave_Actor_08,female,happy,03,id,08,IndoWaveSentiment/Actor_08/08-03-02-02.wav,Kualitas hape ini cukup bagus.,id,id,1.0,3.0,5,base,2026-10-03T13:20:00.771515+00:00,,10.44
+IndoWaveSentiment,IndoWave_Actor_08,female,happy,03,id,08,IndoWaveSentiment/Actor_08/08-03-02-03.wav,Kualitas hape ini cukup bagus.,id,id,1.0,3.0,5,base,2026-10-03T13:20:01.049021+00:00,,10.43
+IndoWaveSentiment,IndoWave_Actor_08,female,sad,04,id,08,IndoWaveSentiment/Actor_08/08-04-01-01.wav,Kualitas hape ini cukup bagus.,id,id,1.0,3.5,5,base,2026-10-03T13:20:01.960079+00:00,,10.42
+IndoWaveSentiment,IndoWave_Actor_08,female,sad,04,id,08,IndoWaveSentiment/Actor_08/08-04-01-02.wav,Kuali dessa penituko bagus.,id,id,1.0,3.5,4,base,2026-10-03T13:20:28.140532+00:00,,36.29
+IndoWaveSentiment,IndoWave_Actor_08,female,sad,04,id,08,IndoWaveSentiment/Actor_08/08-04-01-03.wav,Kualitas hape ini cukup bagus.,id,id,1.0,3.5,5,base,2026-10-03T13:20:02.500025+00:00,,10.36
+IndoWaveSentiment,IndoWave_Actor_08,female,sad,04,id,08,IndoWaveSentiment/Actor_08/08-04-02-01.wav,Kualitas HP ini cukup bagus,id,id,1.0,3.8,5,base,2026-10-03T13:20:02.781082+00:00,,10.37
+IndoWaveSentiment,IndoWave_Actor_08,female,sad,04,id,08,IndoWaveSentiment/Actor_08/08-04-02-02.wav,Koalitas hape ini... Choco Bagus,id,id,1.0,3.8,5,base,2026-10-03T13:20:03.743339+00:00,,10.33
+IndoWaveSentiment,IndoWave_Actor_08,female,sad,04,id,08,IndoWaveSentiment/Actor_08/08-04-02-03.wav,Koalitas sampai ini cukup bagus.,id,id,1.0,3.8,5,base,2026-10-03T13:20:04.641146+00:00,,10.32
+IndoWaveSentiment,IndoWave_Actor_08,female,angry,05,id,08,IndoWaveSentiment/Actor_08/08-05-01-01.wav,Kualitas hape ini cukup bagus,id,id,1.0,3.5,5,base,2026-10-03T13:20:06.222652+00:00,,10.26
+IndoWaveSentiment,IndoWave_Actor_08,female,angry,05,id,08,IndoWaveSentiment/Actor_08/08-05-01-02.wav,Kualitas hape ini cukup bagus,id,id,1.0,3.5,5,base,2026-10-03T13:20:08.987442+00:00,,10.08
+IndoWaveSentiment,IndoWave_Actor_08,female,angry,05,id,08,IndoWaveSentiment/Actor_08/08-05-01-03.wav,Kau itu sampai ini cukup bagus,id,id,1.0,3.5,6,base,2026-10-03T13:20:09.891275+00:00,,10.05
+IndoWaveSentiment,IndoWave_Actor_08,female,angry,05,id,08,IndoWaveSentiment/Actor_08/08-05-02-01.wav,Kualitas hape ini cukup bagus.,id,id,1.0,3.8,5,base,2026-10-03T13:20:10.822157+00:00,,10.05
+IndoWaveSentiment,IndoWave_Actor_08,female,angry,05,id,08,IndoWaveSentiment/Actor_08/08-05-02-02.wav,Kualitas hape ini cukup bagus,id,id,1.0,3.8,5,base,2026-10-03T13:20:11.095599+00:00,,10.05
+IndoWaveSentiment,IndoWave_Actor_08,female,angry,05,id,08,IndoWaveSentiment/Actor_08/08-05-02-03.wav,Kualitas hape ini cukup bagus,id,id,1.0,3.8,5,base,2026-10-03T13:20:11.959185+00:00,,10.0
+RAVDESS,RAVDESS_Actor_14,female,neutral,01,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-01-01-01-01-14.wav,Kids are talking by the door.,en,en,1.0,3.470125,6,base,2026-10-03T10:42:55.351270+00:00,,19.14
+RAVDESS,RAVDESS_Actor_14,female,neutral,01,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-01-01-01-02-14.wav,Kids are talking by the door.,en,en,1.0,3.3366875,6,base,2026-10-03T10:43:10.197478+00:00,,24.17
+RAVDESS,RAVDESS_Actor_14,female,neutral,01,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-01-01-02-01-14.wav,Dogs are sitting by the door.,en,en,1.0,3.470125,6,base,2026-10-03T10:43:12.382000+00:00,,24.1
+RAVDESS,RAVDESS_Actor_14,female,neutral,01,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-01-01-02-02-14.wav,Dogs are sitting by the door.,en,en,1.0,3.57025,6,base,2026-10-03T10:43:13.049178+00:00,,24.2
+RAVDESS,RAVDESS_Actor_14,female,happy,03,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-03-01-01-01-14.wav,Kids are talking by the door.,en,en,1.0,3.7036875,6,base,2026-10-03T10:43:13.659187+00:00,,24.23
+RAVDESS,RAVDESS_Actor_14,female,happy,03,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-03-01-01-02-14.wav,Kids are talking by the door!,en,en,1.0,3.6703125,6,base,2026-10-03T10:43:14.246640+00:00,,24.2
+RAVDESS,RAVDESS_Actor_14,female,happy,03,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-03-01-02-01-14.wav,Dogs are sitting by the door.,en,en,1.0,3.403375,6,base,2026-10-03T10:43:14.933279+00:00,,24.23
+RAVDESS,RAVDESS_Actor_14,female,happy,03,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-03-01-02-02-14.wav,Dogs are sitting by the door.,en,en,1.0,3.470125,6,base,2026-10-03T10:43:15.569888+00:00,,24.25
+RAVDESS,RAVDESS_Actor_14,female,happy,03,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-03-02-01-01-14.wav,Kids are talking by the door!,en,en,1.0,3.7704375,6,base,2026-10-03T10:43:16.196302+00:00,,24.29
+RAVDESS,RAVDESS_Actor_14,female,happy,03,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-03-02-01-02-14.wav,Kids are talking by the door!,en,en,1.0,3.7370625,6,base,2026-10-03T10:43:16.828853+00:00,,24.23
+RAVDESS,RAVDESS_Actor_14,female,happy,03,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-03-02-02-01-14.wav,Dogs are sitting by the door!,en,en,1.0,3.8371875,6,base,2026-10-03T10:43:17.436365+00:00,,24.23
+RAVDESS,RAVDESS_Actor_14,female,happy,03,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-03-02-02-02-14.wav,Dogs are sitting by the door!,en,en,1.0,3.7370625,6,base,2026-10-03T10:43:19.645696+00:00,,24.29
+RAVDESS,RAVDESS_Actor_14,female,sad,04,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-04-01-01-01-14.wav,Kids are talking by the door.,en,en,1.0,3.7370625,6,base,2026-10-03T10:43:34.611587+00:00,,24.41
+RAVDESS,RAVDESS_Actor_14,female,sad,04,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-04-01-01-02-14.wav,Kids are talking by the door.,en,en,1.0,3.603625,6,base,2026-10-03T10:43:36.811181+00:00,,24.43
+RAVDESS,RAVDESS_Actor_14,female,sad,04,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-04-01-02-01-14.wav,Dogs are sitting by the door.,en,en,1.0,3.603625,6,base,2026-10-03T10:43:37.416848+00:00,,24.37
+RAVDESS,RAVDESS_Actor_14,female,sad,04,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-04-01-02-02-14.wav,Dogs are sitting by the door.,en,en,1.0,3.536875,6,base,2026-10-03T10:43:38.016842+00:00,,24.35
+RAVDESS,RAVDESS_Actor_14,female,sad,04,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-04-02-01-01-14.wav,Kids are talking by the door.,en,en,1.0,3.8705,6,base,2026-10-03T10:43:38.620244+00:00,,24.37
+RAVDESS,RAVDESS_Actor_14,female,sad,04,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-04-02-01-02-14.wav,Kids are talking by the door.,en,en,1.0,3.6703125,6,base,2026-10-03T10:43:39.149592+00:00,,24.21
+RAVDESS,RAVDESS_Actor_14,female,sad,04,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-04-02-02-01-14.wav,Dogs are sitting by the door.,en,en,1.0,3.6703125,6,base,2026-10-03T10:43:39.660610+00:00,,24.09
+RAVDESS,RAVDESS_Actor_14,female,sad,04,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-04-02-02-02-14.wav,Dogs are sitting by the door.,en,en,1.0,3.9039375,6,base,2026-10-03T10:43:40.199138+00:00,,24.0
+RAVDESS,RAVDESS_Actor_14,female,angry,05,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-05-01-01-01-14.wav,Kids are talking by the door.,en,en,1.0,3.6035625,6,base,2026-10-03T10:43:40.734343+00:00,,23.9
+RAVDESS,RAVDESS_Actor_14,female,angry,05,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-05-01-01-02-14.wav,Kids are talking by the door.,en,en,1.0,3.7036875,6,base,2026-10-03T10:43:41.406352+00:00,,23.97
+RAVDESS,RAVDESS_Actor_14,female,angry,05,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-05-01-02-01-14.wav,Dogs are sitting by the door.,en,en,1.0,3.7370625,6,base,2026-10-03T10:43:43.557572+00:00,,23.91
+RAVDESS,RAVDESS_Actor_14,female,angry,05,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-05-01-02-02-14.wav,Dogs are sitting by the door.,en,en,1.0,3.9039375,6,base,2026-10-03T10:43:58.559764+00:00,,23.95
+RAVDESS,RAVDESS_Actor_14,female,angry,05,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-05-02-01-01-14.wav,Kids are talking by the door!,en,en,1.0,4.2709375,6,base,2026-10-03T10:44:00.708764+00:00,,23.9
+RAVDESS,RAVDESS_Actor_14,female,angry,05,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-05-02-01-02-14.wav,Kids are talking by the door!,en,en,1.0,4.371,6,base,2026-10-03T10:44:01.291040+00:00,,23.87
+RAVDESS,RAVDESS_Actor_14,female,angry,05,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-05-02-02-01-14.wav,Dogs are sitting by the door!,en,en,1.0,4.1708125,6,base,2026-10-03T10:44:02.018673+00:00,,24.0
+RAVDESS,RAVDESS_Actor_14,female,angry,05,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-05-02-02-02-14.wav,Dogs are sitting by the door!,en,en,1.0,4.4044375,6,base,2026-10-03T10:44:02.618583+00:00,,24.0
+RAVDESS,RAVDESS_Actor_14,female,fearful,06,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-06-01-01-01-14.wav,Kids are talking by the door.,en,en,1.0,3.37,6,base,2026-10-03T10:44:03.200650+00:00,,24.04
+RAVDESS,RAVDESS_Actor_14,female,fearful,06,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-06-01-01-02-14.wav,Kids are talking by the door.,en,en,1.0,3.57025,6,base,2026-10-03T10:44:03.791982+00:00,,24.13
+RAVDESS,RAVDESS_Actor_14,female,fearful,06,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-06-01-02-01-14.wav,Dogs are sitting by the door.,en,en,1.0,3.3700625,6,base,2026-10-03T10:44:04.375728+00:00,,24.18
+RAVDESS,RAVDESS_Actor_14,female,fearful,06,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-06-01-02-02-14.wav,Dogs are sitting by the door.,en,en,1.0,3.37,6,base,2026-10-03T10:44:04.982987+00:00,,24.24
+RAVDESS,RAVDESS_Actor_14,female,fearful,06,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-06-02-01-01-14.wav,Kids are talking by the door!,en,en,1.0,3.37,6,base,2026-10-03T10:44:05.653673+00:00,,24.24
+RAVDESS,RAVDESS_Actor_14,female,fearful,06,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-06-02-01-02-14.wav,Kids are talking by the door!,en,en,1.0,3.403375,6,base,2026-10-03T10:44:07.771117+00:00,,24.21
+RAVDESS,RAVDESS_Actor_14,female,fearful,06,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-06-02-02-01-14.wav,Dogs are sitting by the door!,en,en,1.0,3.5035,6,base,2026-10-03T10:44:23.265918+00:00,,24.7
+RAVDESS,RAVDESS_Actor_14,female,fearful,06,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-06-02-02-02-14.wav,Dogs are sitting by the door!,en,en,1.0,3.470125,6,base,2026-10-03T10:44:25.679703+00:00,,24.97
+RAVDESS,RAVDESS_Actor_14,female,disgust,07,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-07-01-01-01-14.wav,Kids are talking by the door.,en,en,1.0,3.7704375,6,base,2026-10-03T10:44:26.295322+00:00,,25.0
+RAVDESS,RAVDESS_Actor_14,female,disgust,07,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-07-01-01-02-14.wav,Kids are talking by the door.,en,en,1.0,3.6369375,6,base,2026-10-03T10:44:27.011676+00:00,,24.99
+RAVDESS,RAVDESS_Actor_14,female,disgust,07,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-07-01-02-01-14.wav,Dogs are sitting by the door.,en,en,1.0,3.7370625,6,base,2026-10-03T10:44:27.668346+00:00,,25.05
+RAVDESS,RAVDESS_Actor_14,female,disgust,07,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-07-01-02-02-14.wav,Dogs are sitting by the door.,en,en,1.0,3.7704375,6,base,2026-10-03T10:44:28.352407+00:00,,25.15
+RAVDESS,RAVDESS_Actor_14,female,disgust,07,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-07-02-01-01-14.wav,Kids are talking by the door.,en,en,1.0,3.93725,6,base,2026-10-03T10:44:29.027518+00:00,,25.23
+RAVDESS,RAVDESS_Actor_14,female,disgust,07,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-07-02-01-02-14.wav,Kids are talking by the door.,en,en,1.0,3.7370625,6,base,2026-10-03T10:44:29.699545+00:00,,25.32
+RAVDESS,RAVDESS_Actor_14,female,disgust,07,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-07-02-02-01-14.wav,Dogs are sitting by the door.,en,en,1.0,3.6703125,6,base,2026-10-03T10:44:30.407607+00:00,,25.42
+RAVDESS,RAVDESS_Actor_14,female,disgust,07,en,14,Ravdess/audio_speech_actors_01-24/Actor_14/03-01-07-02-02-02-14.wav,Dogs are sitting by the door.,en,en,1.0,3.8038125,6,base,2026-10-03T10:44:31.023295+00:00,,25.36
+RAVDESS,RAVDESS_Actor_20,female,neutral,01,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-01-01-01-01-20.wav,Kids are talking by the door.,en,en,1.0,3.470125,6,base,2026-10-03T10:48:15.667556+00:00,,25.67
+RAVDESS,RAVDESS_Actor_20,female,neutral,01,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-01-01-01-02-20.wav,Kids are talking by the door.,en,en,1.0,3.57025,6,base,2026-10-03T10:48:18.043034+00:00,,25.69
+RAVDESS,RAVDESS_Actor_20,female,neutral,01,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-01-01-02-01-20.wav,Dogs are sitting by the door.,en,en,1.0,3.43675,6,base,2026-10-03T10:48:18.729845+00:00,,25.67
+RAVDESS,RAVDESS_Actor_20,female,neutral,01,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-01-01-02-02-20.wav,Dogs are sitting by the door.,en,en,1.0,3.536875,6,base,2026-10-03T10:48:19.387279+00:00,,25.64
+RAVDESS,RAVDESS_Actor_20,female,happy,03,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-03-01-01-01-20.wav,Kids are talking by the door.,en,en,1.0,3.536875,6,base,2026-10-03T10:48:20.363254+00:00,,25.94
+RAVDESS,RAVDESS_Actor_20,female,happy,03,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-03-01-01-02-20.wav,Kids are talking by the door.,en,en,1.0,3.7036875,6,base,2026-10-03T10:48:21.048280+00:00,,25.92
+RAVDESS,RAVDESS_Actor_20,female,happy,03,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-03-01-02-01-20.wav,And dogs are sitting by the door.,en,en,1.0,3.470125,7,base,2026-10-03T10:48:21.810794+00:00,,26.0
+RAVDESS,RAVDESS_Actor_20,female,happy,03,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-03-01-02-02-20.wav,Dogs are sitting by the door.,en,en,1.0,3.403375,6,base,2026-10-03T10:48:22.501757+00:00,,26.02
+RAVDESS,RAVDESS_Actor_20,female,happy,03,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-03-02-01-01-20.wav,Kids are talking by the door!,en,en,1.0,3.6703125,6,base,2026-10-03T10:48:23.173053+00:00,,26.0
+RAVDESS,RAVDESS_Actor_20,female,happy,03,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-03-02-01-02-20.wav,And kids are talking by the door.,en,en,1.0,4.3043125,7,base,2026-10-03T10:48:23.919166+00:00,,26.04
+RAVDESS,RAVDESS_Actor_20,female,happy,03,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-03-02-02-01-20.wav,Dogs are sitting by the door!,en,en,1.0,3.57025,6,base,2026-10-03T10:48:26.183199+00:00,,26.0
+RAVDESS,RAVDESS_Actor_20,female,happy,03,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-03-02-02-02-20.wav,Dogs are sitting by the door!,en,en,1.0,3.7036875,6,base,2026-10-03T10:48:41.058832+00:00,,25.39
+RAVDESS,RAVDESS_Actor_20,female,sad,04,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-04-01-01-01-20.wav,Kids are talking by the door.,en,en,1.0,3.6035625,6,base,2026-10-03T10:48:43.058962+00:00,,25.01
+RAVDESS,RAVDESS_Actor_20,female,sad,04,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-04-01-01-02-20.wav,Kids are talking by the door.,en,en,1.0,3.5035,6,base,2026-10-03T10:48:43.707356+00:00,,24.97
+RAVDESS,RAVDESS_Actor_20,female,sad,04,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-04-01-02-01-20.wav,Tox is sitting by the door.,en,en,1.0,3.470125,6,base,2026-10-03T10:48:44.376717+00:00,,24.99
+RAVDESS,RAVDESS_Actor_20,female,sad,04,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-04-01-02-02-20.wav,dogs are sitting by the door,en,en,1.0,3.3700625,6,base,2026-10-03T10:48:45.225958+00:00,,24.86
+RAVDESS,RAVDESS_Actor_20,female,sad,04,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-04-02-01-01-20.wav,Kids are talking by the door.,en,en,1.0,3.7704375,6,base,2026-10-03T10:48:45.876512+00:00,,24.83
+RAVDESS,RAVDESS_Actor_20,female,sad,04,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-04-02-01-02-20.wav,Kids are talking by the door!,en,en,1.0,4.2375625,6,base,2026-10-03T10:48:46.553732+00:00,,24.74
+RAVDESS,RAVDESS_Actor_20,female,sad,04,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-04-02-02-01-20.wav,Dogs are sitting by the door.,en,en,1.0,3.8038125,6,base,2026-10-03T10:48:47.274765+00:00,,24.77
+RAVDESS,RAVDESS_Actor_20,female,sad,04,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-04-02-02-02-20.wav,The dogs are sitting by the door.,en,en,1.0,3.970625,7,base,2026-10-03T10:48:47.971135+00:00,,24.79
+RAVDESS,RAVDESS_Actor_20,female,angry,05,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-05-01-01-01-20.wav,Kids are talking by the door.,en,en,1.0,3.2365625,6,base,2026-10-03T10:48:48.620786+00:00,,24.7
+RAVDESS,RAVDESS_Actor_20,female,angry,05,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-05-01-01-02-20.wav,Good kids are talking by the door!,en,en,1.0,3.7370625,7,base,2026-10-03T10:48:50.959342+00:00,,24.77
+RAVDESS,RAVDESS_Actor_20,female,angry,05,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-05-01-02-01-20.wav,Dogs are sitting by the door.,en,en,1.0,3.6703125,6,base,2026-10-03T10:49:06.782280+00:00,,25.72
+RAVDESS,RAVDESS_Actor_20,female,angry,05,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-05-01-02-02-20.wav,Dogs are sitting by the door.,en,en,1.0,3.8038125,6,base,2026-10-03T10:49:09.134121+00:00,,26.07
+RAVDESS,RAVDESS_Actor_20,female,angry,05,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-05-02-01-01-20.wav,Kids are talking by the door.,en,en,1.0,4.1375,6,base,2026-10-03T10:49:09.808012+00:00,,26.1
+RAVDESS,RAVDESS_Actor_20,female,angry,05,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-05-02-01-02-20.wav,Kids are talking by the door!,en,en,1.0,4.07075,6,base,2026-10-03T10:49:10.473317+00:00,,26.09
+RAVDESS,RAVDESS_Actor_20,female,angry,05,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-05-02-02-01-20.wav,The dogs are sitting by the door!,en,en,1.0,4.4044375,7,base,2026-10-03T10:49:11.173242+00:00,,25.95
+RAVDESS,RAVDESS_Actor_20,female,angry,05,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-05-02-02-02-20.wav,Dogs are sitting by the door.,en,en,1.0,3.536875,6,base,2026-10-03T10:49:11.875741+00:00,,26.0
+RAVDESS,RAVDESS_Actor_20,female,fearful,06,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-06-01-01-01-20.wav,Kids are talking by the door.,en,en,1.0,3.8038125,6,base,2026-10-03T10:49:12.556730+00:00,,26.0
+RAVDESS,RAVDESS_Actor_20,female,fearful,06,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-06-01-01-02-20.wav,Kids are talking by the door.,en,en,1.0,4.371,6,base,2026-10-03T10:49:13.302100+00:00,,26.03
+RAVDESS,RAVDESS_Actor_20,female,fearful,06,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-06-01-02-01-20.wav,Dogs are sitting by the door.,en,en,1.0,3.93725,6,base,2026-10-03T10:49:13.977886+00:00,,26.0
+RAVDESS,RAVDESS_Actor_20,female,fearful,06,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-06-01-02-02-20.wav,The dogs are sitting by the door.,en,en,1.0,3.3033125,7,base,2026-10-03T10:49:14.710259+00:00,,26.08
+RAVDESS,RAVDESS_Actor_20,female,fearful,06,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-06-02-01-01-20.wav,Kids are talking by the door!,en,en,1.0,4.2375625,6,base,2026-10-03T10:49:17.112652+00:00,,26.15
+RAVDESS,RAVDESS_Actor_20,female,fearful,06,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-06-02-01-02-20.wav,Kids are talking by the door!,en,en,1.0,4.1708125,6,base,2026-10-03T10:49:33.159299+00:00,,26.38
+RAVDESS,RAVDESS_Actor_20,female,fearful,06,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-06-02-02-01-20.wav,Dogs are sitting by the door!,en,en,1.0,3.8705625,6,base,2026-10-03T10:49:35.428752+00:00,,26.29
+RAVDESS,RAVDESS_Actor_20,female,fearful,06,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-06-02-02-02-20.wav,Dogs are sitting by the door!,en,en,1.0,3.9039375,6,base,2026-10-03T10:49:36.022287+00:00,,26.21
+RAVDESS,RAVDESS_Actor_20,female,disgust,07,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-07-01-01-01-20.wav,Kids are talking by the door.,en,en,1.0,3.8705,6,base,2026-10-03T10:49:36.597087+00:00,,26.12
+RAVDESS,RAVDESS_Actor_20,female,disgust,07,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-07-01-01-02-20.wav,Kids are talking by the door.,en,en,1.0,3.7370625,6,base,2026-10-03T10:49:37.220895+00:00,,26.04
+RAVDESS,RAVDESS_Actor_20,female,disgust,07,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-07-01-02-01-20.wav,Dogs are sitting by the door.,en,en,1.0,3.6369375,6,base,2026-10-03T10:49:37.828307+00:00,,25.95
+RAVDESS,RAVDESS_Actor_20,female,disgust,07,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-07-01-02-02-20.wav,Dogs are sitting by the door.,en,en,1.0,3.8371875,6,base,2026-10-03T10:49:38.429278+00:00,,25.87
+RAVDESS,RAVDESS_Actor_20,female,disgust,07,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-07-02-01-01-20.wav,Kids are talking by the door.,en,en,1.0,4.104125,6,base,2026-10-03T10:49:39.024683+00:00,,25.72
+RAVDESS,RAVDESS_Actor_20,female,disgust,07,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-07-02-01-02-20.wav,The kids are talking by the door.,en,en,1.0,4.1040625,7,base,2026-10-03T10:49:39.898140+00:00,,25.92
+RAVDESS,RAVDESS_Actor_20,female,disgust,07,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-07-02-02-01-20.wav,Dogs are sitting by the door!,en,en,1.0,4.7380625,6,base,2026-10-03T10:49:40.641889+00:00,,25.93
+RAVDESS,RAVDESS_Actor_20,female,disgust,07,en,20,Ravdess/audio_speech_actors_01-24/Actor_20/03-01-07-02-02-02-20.wav,Dogs are sitting by the door.,en,en,1.0,3.8705,6,base,2026-10-03T10:49:43.070588+00:00,,25.95

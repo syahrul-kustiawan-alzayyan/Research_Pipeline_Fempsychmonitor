@@ -1,0 +1,26 @@
+{
+ "TESS": {
+  "T_text": 5.000000000000002,
+  "audio": 0.94,
+  "fused_tmass": 0.9392,
+  "mean_t": 0.1823
+ },
+ "CREMA-D": {
+  "T_text": 5.000000000000002,
+  "audio": 0.8171,
+  "fused_tmass": 0.8157,
+  "mean_t": 0.2174
+ },
+ "RAVDESS": {
+  "T_text": 5.000000000000002,
+  "audio": 0.8523,
+  "fused_tmass": 0.8636,
+  "mean_t": 0.1989
+ },
+ "E-SERAVD": {
+  "T_text": 4.400000000000001,
+  "audio": 0.5097,
+  "fused_tmass": 0.5194,
+  "mean_t": 0.174
+ }
+}

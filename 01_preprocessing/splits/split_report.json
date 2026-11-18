@@ -1,0 +1,55 @@
+{
+  "overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "dist_percent": {
+    "train": {
+      "angry": 18.5,
+      "disgust": 14.0,
+      "fearful": 14.0,
+      "happy": 19.15,
+      "neutral": 16.73,
+      "sad": 17.63
+    },
+    "val": {
+      "angry": 18.73,
+      "disgust": 11.66,
+      "fearful": 11.66,
+      "happy": 17.2,
+      "neutral": 15.9,
+      "sad": 24.85
+    },
+    "test": {
+      "angry": 17.97,
+      "disgust": 15.33,
+      "fearful": 15.33,
+      "happy": 17.21,
+      "neutral": 16.67,
+      "sad": 17.48
+    }
+  },
+  "dist_dataset": {
+    "train": {
+      "CREMA-D": 2288,
+      "E-SERAVD": 768,
+      "IndoWaveSentiment": 72,
+      "RAVDESS": 352,
+      "TESS": 1200
+    },
+    "val": {
+      "CREMA-D": 486,
+      "E-SERAVD": 251,
+      "IndoWaveSentiment": 24,
+      "RAVDESS": 88
+    },
+    "test": {
+      "CREMA-D": 738,
+      "E-SERAVD": 181,
+      "IndoWaveSentiment": 24,
+      "RAVDESS": 88,
+      "TESS": 1200
+    }
+  }
+}

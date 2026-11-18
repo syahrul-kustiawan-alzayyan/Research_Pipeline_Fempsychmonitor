@@ -2,7 +2,6 @@
   "creators": [
     {
       "name": "Kurniadi, Dede",
-      "orcid": "0000-0002-XXXX-XXXX",
       "affiliation": "Faculty of Computer Science, Institut Teknologi Garut, West Java, Indonesia",
       "type": "ProjectLeader"
     },
@@ -28,7 +27,7 @@
     },
     {
       "name": "Agustiansyah, Yoga",
-      "affiliation": "Faculty of Computer Science, Institut Teknologi 环境 Garut, West Java, Indonesia",
+      "affiliation": "Faculty of Computer Science, Institut Teknologi Garut, West Java, Indonesia",
       "type": "ProjectMember"
     },
     {
@@ -39,9 +38,9 @@
   ],
   "title": "Fem-PsychMonitor: speaker-disjoint frozen-SSL speech emotion recognition pipeline and evaluation artifacts",
   "version": "1.0.0",
-  "description": "Implementation code and reproducibility artifacts for the IJIES submission 'Fem-PsychMonitor: An Android mHealth System for Female Emotional Wellness Monitoring via Speaker-Disjoint Frozen SSL and Multimodal Fusion' (Paper ID 20267350). Contains speaker- and film-disjoint split manifests, training and evaluation configurations with seeds 7/42/123, the leakage-audit script, lexicon v1, and per-utterance held-out predictions with coded speaker identifiers. No audio recordings are distributed.",
+  "description": "Research pipeline for the IJIES submission 'Fem-PsychMonitor: An Android mHealth System for Female Emotional Wellness Monitoring via Speaker-Disjoint Frozen SSL and Multimodal Fusion' (Paper ID 20267350). Organized as seven stages: 01_preprocessing (dataset filtering, seed-7 speaker- and film-disjoint split, split verification), 02_feature_extraction (MFCC-ZCR legacy features and WavLM/HuBERT embeddings), 03_training (legacy CNN-BiLSTM, frozen WavLM-base-plus and HuBERT encoders with the three-seed ensemble, gender ablation), 04_evaluation (per-dataset and pooled evaluation, bootstrap confidence intervals, cross-gender and text-channel evaluation), 05_fusion (audio-text fusion ablation, calibration, confident-switch rule), 06_cascade_gate (on-device to server cascade, margin routing versus random routing), 07_benchmark (component latency, WavLM load test, end-to-end timing). The release additionally ships the reproducibility artifacts referenced in the manuscript: the per-utterance train, validation and test split manifests with per-corpus speaker and film key assignments, together with the leakage audit report recording zero key overlap; affective lexicon v1 with term counts, provenance, selection rules and validation results; the fusion calibration and confident-switch threshold records; and the per-utterance held-out predictions with confidence scores for the pooled test set and for TESS. No audio recordings and no participant-identifiable material are distributed.",
   "access_right": "open",
-  "license": [{"id": "mit"}, {"id": "cc-by-4.0"}],
+  "license": "mit",
   "upload_type": "software",
   "language": "eng",
   "keywords": [

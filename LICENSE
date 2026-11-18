@@ -1,0 +1,42 @@
+MIT License
+
+Copyright (c) 2026 Faculty of Computer Science, Institut Teknologi Garut, West Java, Indonesia
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Third-party data notice
+
+The MIT License above covers the source code in this repository. The data
+files under `05_fusion/lexicon/` are derived from third-party sources and
+are not covered by it:
+
+- `en.json` is derived from the NRC Emotion Lexicon v0.92 (Mohammad & Turney
+  2013), which is free for research use with citation required. Commercial use
+  requires a separate NRC licence.
+- `id.json` is derived from the Indonesian NRC EmoLex translation
+  (EmoTweetID 2025), the peer-reviewed keyword lists of Ricco48 et al.
+  (2022, Data in Brief), and curated conversational slang.
+
+See `05_fusion/lexicon/LEXICON_README.md` for full provenance, selection
+rules, validation results and term counts.
+
+No audio recordings and no participant-identifiable material are distributed
+with this release.

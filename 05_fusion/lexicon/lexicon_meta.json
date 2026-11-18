@@ -1,0 +1,60 @@
+{
+  "version": "v1",
+  "en": {
+    "source": "NRC Emotion Lexicon v0.92 (Mohammad & Turney 2013), crowdsourced, binary; free for research, cite required",
+    "mapping": {
+      "joy": "happy",
+      "sadness": "sad",
+      "anger": "angry",
+      "fear": "fearful",
+      "disgust": "disgust"
+    },
+    "rule": "keep word iff exactly ONE of the 5 target emotions (multi-target dropped as ambiguous)",
+    "neutral": "10 functional low-arousal conversational markers; neutral mainly via no-hit fallback",
+    "counts": {
+      "happy": 592,
+      "sad": 324,
+      "angry": 268,
+      "fearful": 410,
+      "disgust": 303,
+      "neutral": 10
+    },
+    "total": 1907
+  },
+  "id": {
+    "sources": [
+      "nrc_id.json (Indonesian NRC EmoLex, EmoTweetID 2025, Google-Translate based: documented limitation)",
+      "Ricco48 et al. 2022 Data in Brief keyword lists (sad/angry/joy/love/fear/neutral); love mapped to happy",
+      "curated conversational slang (tagged, reviewable)"
+    ],
+    "rule": "same single-target rule; priority NRC > peer-review keywords > slang on collision",
+    "added_ricco": {
+      "sad": 16,
+      "angry": 10,
+      "happy": 12,
+      "fearful": 8,
+      "neutral": 4,
+      "disgust": 1
+    },
+    "added_slang": {
+      "happy": 3,
+      "sad": 4,
+      "angry": 2,
+      "fearful": 1,
+      "disgust": 1,
+      "neutral": 2
+    },
+    "neutral": "Ricco48 neutral list (biasa/normal/santai/pesan/kabar) + slang; fallback covers the rest",
+    "counts": {
+      "happy": 672,
+      "sad": 315,
+      "angry": 223,
+      "fearful": 329,
+      "disgust": 257,
+      "neutral": 6
+    },
+    "total": 1802
+  },
+  "matching": "word match + Indonesian light stemming (prefix/suffix strip + meny->s, men->t rules); EN relies on NRC inflections",
+  "honesty_note": "counts differ from paper draft (381/424): these are method-derived, not tuned to match; update manuscript numbers"
+}
