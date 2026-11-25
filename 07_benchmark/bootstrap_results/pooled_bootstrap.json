@@ -1,0 +1,62 @@
+{
+ "audio-only vs pred_text-only": {
+  "n_utterances": 2231,
+  "n_speakers": 14,
+  "mean_diff": 0.0009,
+  "ci95": [
+   -0.0178,
+   0.0214
+  ],
+  "ci_includes_zero": true,
+  "per_speaker_min": -0.0488,
+  "per_speaker_max": 0.0833
+ },
+ "audio-only vs pred_fuse-50:50": {
+  "n_utterances": 2231,
+  "n_speakers": 14,
+  "mean_diff": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "ci_includes_zero": true,
+  "per_speaker_min": 0.0,
+  "per_speaker_max": 0.0
+ },
+ "audio-only vs pred_fuse-60:40": {
+  "n_utterances": 2231,
+  "n_speakers": 14,
+  "mean_diff": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "ci_includes_zero": true,
+  "per_speaker_min": 0.0,
+  "per_speaker_max": 0.0
+ },
+ "audio-only vs pred_fuse-70:30": {
+  "n_utterances": 2231,
+  "n_speakers": 14,
+  "mean_diff": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "ci_includes_zero": true,
+  "per_speaker_min": 0.0,
+  "per_speaker_max": 0.0
+ },
+ "audio-only vs pred_learned-w=0.20": {
+  "n_utterances": 2231,
+  "n_speakers": 14,
+  "mean_diff": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "ci_includes_zero": true,
+  "per_speaker_min": 0.0,
+  "per_speaker_max": 0.0
+ }
+}

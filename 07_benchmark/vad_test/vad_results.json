@@ -1,0 +1,1215 @@
+{
+ "config": {
+  "sr": 16000,
+  "duration_s": 3.0
+ },
+ "tests": [
+  {
+   "name": "silence_-60dBFS",
+   "category": "silence",
+   "source_file": null,
+   "file_valid": true,
+   "vad": {
+    "is_speech": false,
+    "speech_ratio": 0.0,
+    "max_energy_db": -240.0,
+    "noise_floor_db": -240.0,
+    "snr_db": 0.0,
+    "n_frames": 150
+   },
+   "rms_db": -240.0,
+   "max_abs": 0.0
+  },
+  {
+   "name": "tone_440Hz_-60dBFS",
+   "category": "tone",
+   "source_file": null,
+   "file_valid": true,
+   "vad": {
+    "is_speech": false,
+    "speech_ratio": 0.0,
+    "max_energy_db": -59.926666259765625,
+    "noise_floor_db": -60.06794738769531,
+    "snr_db": 0.1412811279296875,
+    "n_frames": 150
+   },
+   "rms_db": -60.0,
+   "max_abs": 0.0014142136787995696
+  },
+  {
+   "name": "noise_-60dBFS",
+   "category": "noise",
+   "source_file": null,
+   "file_valid": true,
+   "vad": {
+    "is_speech": false,
+    "speech_ratio": 0.0,
+    "max_energy_db": -59.27949905395508,
+    "noise_floor_db": -60.40599060058594,
+    "snr_db": 1.1264915466308594,
+    "n_frames": 150
+   },
+   "rms_db": -60.0,
+   "max_abs": 0.004674398340284824
+  },
+  {
+   "name": "silence_-50dBFS",
+   "category": "silence",
+   "source_file": null,
+   "file_valid": true,
+   "vad": {
+    "is_speech": false,
+    "speech_ratio": 0.0,
+    "max_energy_db": -240.0,
+    "noise_floor_db": -240.0,
+    "snr_db": 0.0,
+    "n_frames": 150
+   },
+   "rms_db": -240.0,
+   "max_abs": 0.0
+  },
+  {
+   "name": "tone_440Hz_-50dBFS",
+   "category": "tone",
+   "source_file": null,
+   "file_valid": true,
+   "vad": {
+    "is_speech": false,
+    "speech_ratio": 0.0,
+    "max_energy_db": -49.926666259765625,
+    "noise_floor_db": -50.06794738769531,
+    "snr_db": 0.1412811279296875,
+    "n_frames": 150
+   },
+   "rms_db": -50.0,
+   "max_abs": 0.004472136031836271
+  },
+  {
+   "name": "noise_-50dBFS",
+   "category": "noise",
+   "source_file": null,
+   "file_valid": true,
+   "vad": {
+    "is_speech": false,
+    "speech_ratio": 0.0,
+    "max_energy_db": -49.27949905395508,
+    "noise_floor_db": -50.40599060058594,
+    "snr_db": 1.1264915466308594,
+    "n_frames": 150
+   },
+   "rms_db": -50.0,
+   "max_abs": 0.014781744219362736
+  },
+  {
+   "name": "silence_-40dBFS",
+   "category": "silence",
+   "source_file": null,
+   "file_valid": true,
+   "vad": {
+    "is_speech": false,
+    "speech_ratio": 0.0,
+    "max_energy_db": -240.0,
+    "noise_floor_db": -240.0,
+    "snr_db": 0.0,
+    "n_frames": 150
+   },
+   "rms_db": -240.0,
+   "max_abs": 0.0
+  },
+  {
+   "name": "tone_440Hz_-40dBFS",
+   "category": "tone",
+   "source_file": null,
+   "file_valid": true,
+   "vad": {
+    "is_speech": false,
+    "speech_ratio": 1.0,
+    "max_energy_db": -39.926666259765625,
+    "noise_floor_db": -40.06794738769531,
+    "snr_db": 0.1412811279296875,
+    "n_frames": 150
+   },
+   "rms_db": -40.0,
+   "max_abs": 0.01414213515818119
+  },
+  {
+   "name": "noise_-40dBFS",
+   "category": "noise",
+   "source_file": null,
+   "file_valid": true,
+   "vad": {
+    "is_speech": false,
+    "speech_ratio": 1.0,
+    "max_energy_db": -39.27949905395508,
+    "noise_floor_db": -40.4059944152832,
+    "snr_db": 1.126495361328125,
+    "n_frames": 150
+   },
+   "rms_db": -40.0,
+   "max_abs": 0.046743981540203094
+  },
+  {
+   "name": "silence_-30dBFS",
+   "category": "silence",
+   "source_file": null,
+   "file_valid": true,
+   "vad": {
+    "is_speech": false,
+    "speech_ratio": 0.0,
+    "max_energy_db": -240.0,
+    "noise_floor_db": -240.0,
+    "snr_db": 0.0,
+    "n_frames": 150
+   },
+   "rms_db": -240.0,
+   "max_abs": 0.0
+  },
+  {
+   "name": "tone_440Hz_-30dBFS",
+   "category": "tone",
+   "source_file": null,
+   "file_valid": true,
+   "vad": {
+    "is_speech": false,
+    "speech_ratio": 1.0,
+    "max_energy_db": -29.926666259765625,
+    "noise_floor_db": -30.067949295043945,
+    "snr_db": 0.1412830352783203,
+    "n_frames": 150
+   },
+   "rms_db": -30.0,
+   "max_abs": 0.04472135752439499
+  },
+  {
+   "name": "noise_-30dBFS",
+   "category": "noise",
+   "source_file": null,
+   "file_valid": true,
+   "vad": {
+    "is_speech": false,
+    "speech_ratio": 1.0,
+    "max_energy_db": -29.279499053955078,
+    "noise_floor_db": -30.405994415283203,
+    "snr_db": 1.126495361328125,
+    "n_frames": 150
+   },
+   "rms_db": -30.0,
+   "max_abs": 0.1478174328804016
+  },
+  {
+   "name": "silence_-20dBFS",
+   "category": "silence",
+   "source_file": null,
+   "file_valid": true,
+   "vad": {
+    "is_speech": false,
+    "speech_ratio": 0.0,
+    "max_energy_db": -240.0,
+    "noise_floor_db": -240.0,
+    "snr_db": 0.0,
+    "n_frames": 150
+   },
+   "rms_db": -240.0,
+   "max_abs": 0.0
+  },
+  {
+   "name": "tone_440Hz_-20dBFS",
+   "category": "tone",
+   "source_file": null,
+   "file_valid": true,
+   "vad": {
+    "is_speech": false,
+    "speech_ratio": 1.0,
+    "max_energy_db": -19.926666259765625,
+    "noise_floor_db": -20.067947387695312,
+    "snr_db": 0.1412811279296875,
+    "n_frames": 150
+   },
+   "rms_db": -19.999998092651367,
+   "max_abs": 0.1414213627576828
+  },
+  {
+   "name": "noise_-20dBFS",
+   "category": "noise",
+   "source_file": null,
+   "file_valid": true,
+   "vad": {
+    "is_speech": false,
+    "speech_ratio": 1.0,
+    "max_energy_db": -19.279497146606445,
+    "noise_floor_db": -20.405994415283203,
+    "snr_db": 1.1264972686767578,
+    "n_frames": 150
+   },
+   "rms_db": -20.0,
+   "max_abs": 0.46743983030319214
+  },
+  {
+   "name": "TESS_real_OAF_back_angry.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Tess\\OAF_angry\\OAF_back_angry.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.36,
+    "max_energy_db": -15.610490798950195,
+    "noise_floor_db": -240.0,
+    "snr_db": 224.38951110839844,
+    "n_frames": 150
+   },
+   "rms_db": -27.96988296508789,
+   "max_abs": 0.3358423709869385
+  },
+  {
+   "name": "TESS_real_OAF_bar_angry.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Tess\\OAF_angry\\OAF_bar_angry.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.38,
+    "max_energy_db": -21.887592315673828,
+    "noise_floor_db": -240.0,
+    "snr_db": 218.11241149902344,
+    "n_frames": 150
+   },
+   "rms_db": -33.61259841918945,
+   "max_abs": 0.17374667525291443
+  },
+  {
+   "name": "TESS_real_OAF_base_angry.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Tess\\OAF_angry\\OAF_base_angry.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.36,
+    "max_energy_db": -17.770822525024414,
+    "noise_floor_db": -240.0,
+    "snr_db": 222.2291717529297,
+    "n_frames": 150
+   },
+   "rms_db": -30.690153121948242,
+   "max_abs": 0.25674968957901
+  },
+  {
+   "name": "TESS_real_OAF_bath_angry.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Tess\\OAF_angry\\OAF_bath_angry.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.4,
+    "max_energy_db": -15.909736633300781,
+    "noise_floor_db": -240.0,
+    "snr_db": 224.09027099609375,
+    "n_frames": 150
+   },
+   "rms_db": -27.470666885375977,
+   "max_abs": 0.34244826436042786
+  },
+  {
+   "name": "TESS_real_OAF_bean_angry.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Tess\\OAF_angry\\OAF_bean_angry.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.3933333333333333,
+    "max_energy_db": -19.020244598388672,
+    "noise_floor_db": -240.0,
+    "snr_db": 220.97975158691406,
+    "n_frames": 150
+   },
+   "rms_db": -31.983957290649414,
+   "max_abs": 0.27673888206481934
+  },
+  {
+   "name": "TESS_real_OAF_beg_angry.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Tess\\OAF_angry\\OAF_beg_angry.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.38,
+    "max_energy_db": -21.129589080810547,
+    "noise_floor_db": -240.0,
+    "snr_db": 218.8704071044922,
+    "n_frames": 150
+   },
+   "rms_db": -31.67087173461914,
+   "max_abs": 0.20647473633289337
+  },
+  {
+   "name": "TESS_real_OAF_bite_angry.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Tess\\OAF_angry\\OAF_bite_angry.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.38,
+    "max_energy_db": -17.474395751953125,
+    "noise_floor_db": -240.0,
+    "snr_db": 222.52560424804688,
+    "n_frames": 150
+   },
+   "rms_db": -28.57791519165039,
+   "max_abs": 0.2951928973197937
+  },
+  {
+   "name": "TESS_real_OAF_boat_angry.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Tess\\OAF_angry\\OAF_boat_angry.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.37333333333333335,
+    "max_energy_db": -20.445945739746094,
+    "noise_floor_db": -240.0,
+    "snr_db": 219.55404663085938,
+    "n_frames": 150
+   },
+   "rms_db": -30.656429290771484,
+   "max_abs": 0.17739452421665192
+  },
+  {
+   "name": "TESS_real_OAF_bone_angry.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Tess\\OAF_angry\\OAF_bone_angry.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.47333333333333333,
+    "max_energy_db": -15.636099815368652,
+    "noise_floor_db": -240.0,
+    "snr_db": 224.36390686035156,
+    "n_frames": 150
+   },
+   "rms_db": -26.598596572875977,
+   "max_abs": 0.29997095465660095
+  },
+  {
+   "name": "TESS_real_OAF_book_angry.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Tess\\OAF_angry\\OAF_book_angry.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.37333333333333335,
+    "max_energy_db": -18.585128784179688,
+    "noise_floor_db": -240.0,
+    "snr_db": 221.4148712158203,
+    "n_frames": 150
+   },
+   "rms_db": -29.694000244140625,
+   "max_abs": 0.24515105783939362
+  },
+  {
+   "name": "TESS_real_OAF_bought_angry.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Tess\\OAF_angry\\OAF_bought_angry.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.4066666666666667,
+    "max_energy_db": -18.812973022460938,
+    "noise_floor_db": -240.0,
+    "snr_db": 221.18702697753906,
+    "n_frames": 150
+   },
+   "rms_db": -29.627429962158203,
+   "max_abs": 0.21562469005584717
+  },
+  {
+   "name": "TESS_real_OAF_burn_angry.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Tess\\OAF_angry\\OAF_burn_angry.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.47333333333333333,
+    "max_energy_db": -18.393766403198242,
+    "noise_floor_db": -240.0,
+    "snr_db": 221.60623168945312,
+    "n_frames": 150
+   },
+   "rms_db": -29.62976837158203,
+   "max_abs": 0.2531578838825226
+  },
+  {
+   "name": "TESS_real_OAF_cab_angry.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Tess\\OAF_angry\\OAF_cab_angry.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.37333333333333335,
+    "max_energy_db": -23.420623779296875,
+    "noise_floor_db": -240.0,
+    "snr_db": 216.57937622070312,
+    "n_frames": 150
+   },
+   "rms_db": -34.45153045654297,
+   "max_abs": 0.1604079008102417
+  },
+  {
+   "name": "TESS_real_OAF_calm_angry.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Tess\\OAF_angry\\OAF_calm_angry.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.38,
+    "max_energy_db": -21.086454391479492,
+    "noise_floor_db": -240.0,
+    "snr_db": 218.91354370117188,
+    "n_frames": 150
+   },
+   "rms_db": -31.10953140258789,
+   "max_abs": 0.20529305934906006
+  },
+  {
+   "name": "TESS_real_OAF_came_angry.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Tess\\OAF_angry\\OAF_came_angry.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.43333333333333335,
+    "max_energy_db": -16.53812599182129,
+    "noise_floor_db": -240.0,
+    "snr_db": 223.4618682861328,
+    "n_frames": 150
+   },
+   "rms_db": -26.648792266845703,
+   "max_abs": 0.3004278838634491
+  },
+  {
+   "name": "TESS_real_OAF_cause_angry.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Tess\\OAF_angry\\OAF_cause_angry.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.4,
+    "max_energy_db": -20.361858367919922,
+    "noise_floor_db": -240.0,
+    "snr_db": 219.6381378173828,
+    "n_frames": 150
+   },
+   "rms_db": -31.673545837402344,
+   "max_abs": 0.21949081122875214
+  },
+  {
+   "name": "TESS_real_OAF_chain_angry.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Tess\\OAF_angry\\OAF_chain_angry.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.44,
+    "max_energy_db": -17.832794189453125,
+    "noise_floor_db": -240.0,
+    "snr_db": 222.16720581054688,
+    "n_frames": 150
+   },
+   "rms_db": -27.66351890563965,
+   "max_abs": 0.29565876722335815
+  },
+  {
+   "name": "TESS_real_OAF_chair_angry.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Tess\\OAF_angry\\OAF_chair_angry.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.43333333333333335,
+    "max_energy_db": -20.391632080078125,
+    "noise_floor_db": -240.0,
+    "snr_db": 219.60836791992188,
+    "n_frames": 150
+   },
+   "rms_db": -31.87063980102539,
+   "max_abs": 0.1765831857919693
+  },
+  {
+   "name": "TESS_real_OAF_chalk_angry.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Tess\\OAF_angry\\OAF_chalk_angry.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.37333333333333335,
+    "max_energy_db": -19.305980682373047,
+    "noise_floor_db": -240.0,
+    "snr_db": 220.6940155029297,
+    "n_frames": 150
+   },
+   "rms_db": -30.080284118652344,
+   "max_abs": 0.27622970938682556
+  },
+  {
+   "name": "TESS_real_OAF_chat_angry.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Tess\\OAF_angry\\OAF_chat_angry.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.4,
+    "max_energy_db": -22.299928665161133,
+    "noise_floor_db": -240.0,
+    "snr_db": 217.7000732421875,
+    "n_frames": 150
+   },
+   "rms_db": -33.425743103027344,
+   "max_abs": 0.18639475107192993
+  },
+  {
+   "name": "CREMA-D_real_1001_DFA_ANG_XX.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Crema\\1001_DFA_ANG_XX.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.44666666666666666,
+    "max_energy_db": -13.170341491699219,
+    "noise_floor_db": -240.0,
+    "snr_db": 226.82965087890625,
+    "n_frames": 150
+   },
+   "rms_db": -24.99686050415039,
+   "max_abs": 0.63104248046875
+  },
+  {
+   "name": "CREMA-D_real_1001_DFA_DIS_XX.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Crema\\1001_DFA_DIS_XX.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.43333333333333335,
+    "max_energy_db": -22.046546936035156,
+    "noise_floor_db": -240.0,
+    "snr_db": 217.95346069335938,
+    "n_frames": 150
+   },
+   "rms_db": -34.10749053955078,
+   "max_abs": 0.284088134765625
+  },
+  {
+   "name": "CREMA-D_real_1001_DFA_FEA_XX.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Crema\\1001_DFA_FEA_XX.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.3466666666666667,
+    "max_energy_db": -11.321557998657227,
+    "noise_floor_db": -240.0,
+    "snr_db": 228.67843627929688,
+    "n_frames": 150
+   },
+   "rms_db": -23.711647033691406,
+   "max_abs": 0.69317626953125
+  },
+  {
+   "name": "CREMA-D_real_1001_DFA_HAP_XX.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Crema\\1001_DFA_HAP_XX.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.37333333333333335,
+    "max_energy_db": -12.188011169433594,
+    "noise_floor_db": -240.0,
+    "snr_db": 227.81198120117188,
+    "n_frames": 150
+   },
+   "rms_db": -25.88142204284668,
+   "max_abs": 0.768768310546875
+  },
+  {
+   "name": "CREMA-D_real_1001_DFA_NEU_XX.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Crema\\1001_DFA_NEU_XX.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.42,
+    "max_energy_db": -16.729524612426758,
+    "noise_floor_db": -240.0,
+    "snr_db": 223.27047729492188,
+    "n_frames": 150
+   },
+   "rms_db": -31.9943790435791,
+   "max_abs": 0.31500244140625
+  },
+  {
+   "name": "CREMA-D_real_1001_DFA_SAD_XX.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Crema\\1001_DFA_SAD_XX.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.37333333333333335,
+    "max_energy_db": -24.505910873413086,
+    "noise_floor_db": -240.0,
+    "snr_db": 215.4940948486328,
+    "n_frames": 150
+   },
+   "rms_db": -37.32383346557617,
+   "max_abs": 0.221893310546875
+  },
+  {
+   "name": "CREMA-D_real_1001_IEO_ANG_HI.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Crema\\1001_IEO_ANG_HI.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.44,
+    "max_energy_db": -10.476486206054688,
+    "noise_floor_db": -240.0,
+    "snr_db": 229.5235137939453,
+    "n_frames": 150
+   },
+   "rms_db": -24.732074737548828,
+   "max_abs": 0.868896484375
+  },
+  {
+   "name": "CREMA-D_real_1001_IEO_ANG_LO.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Crema\\1001_IEO_ANG_LO.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.3466666666666667,
+    "max_energy_db": -20.91356658935547,
+    "noise_floor_db": -240.0,
+    "snr_db": 219.08642578125,
+    "n_frames": 150
+   },
+   "rms_db": -33.43220138549805,
+   "max_abs": 0.247772216796875
+  },
+  {
+   "name": "CREMA-D_real_1001_IEO_ANG_MD.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Crema\\1001_IEO_ANG_MD.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.5933333333333334,
+    "max_energy_db": -21.80173683166504,
+    "noise_floor_db": -240.0,
+    "snr_db": 218.19825744628906,
+    "n_frames": 150
+   },
+   "rms_db": -31.487302780151367,
+   "max_abs": 0.255950927734375
+  },
+  {
+   "name": "CREMA-D_real_1001_IEO_DIS_HI.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Crema\\1001_IEO_DIS_HI.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.38666666666666666,
+    "max_energy_db": -17.103357315063477,
+    "noise_floor_db": -240.0,
+    "snr_db": 222.89663696289062,
+    "n_frames": 150
+   },
+   "rms_db": -28.696399688720703,
+   "max_abs": 0.38739013671875
+  },
+  {
+   "name": "CREMA-D_real_1001_IEO_DIS_LO.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Crema\\1001_IEO_DIS_LO.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": false,
+    "speech_ratio": 0.29333333333333333,
+    "max_energy_db": -34.62997817993164,
+    "noise_floor_db": -240.0,
+    "snr_db": 205.37002563476562,
+    "n_frames": 150
+   },
+   "rms_db": -44.6201171875,
+   "max_abs": 0.0556640625
+  },
+  {
+   "name": "CREMA-D_real_1001_IEO_DIS_MD.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Crema\\1001_IEO_DIS_MD.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.31333333333333335,
+    "max_energy_db": -21.125411987304688,
+    "noise_floor_db": -240.0,
+    "snr_db": 218.8745880126953,
+    "n_frames": 150
+   },
+   "rms_db": -36.00355529785156,
+   "max_abs": 0.317474365234375
+  },
+  {
+   "name": "CREMA-D_real_1001_IEO_FEA_HI.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Crema\\1001_IEO_FEA_HI.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.32666666666666666,
+    "max_energy_db": -8.902836799621582,
+    "noise_floor_db": -240.0,
+    "snr_db": 231.09716796875,
+    "n_frames": 150
+   },
+   "rms_db": -23.558521270751953,
+   "max_abs": 0.87945556640625
+  },
+  {
+   "name": "CREMA-D_real_1001_IEO_FEA_LO.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Crema\\1001_IEO_FEA_LO.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.34,
+    "max_energy_db": -19.08577537536621,
+    "noise_floor_db": -240.0,
+    "snr_db": 220.9142303466797,
+    "n_frames": 150
+   },
+   "rms_db": -34.329917907714844,
+   "max_abs": 0.282684326171875
+  },
+  {
+   "name": "CREMA-D_real_1001_IEO_FEA_MD.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Crema\\1001_IEO_FEA_MD.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.31333333333333335,
+    "max_energy_db": -16.263431549072266,
+    "noise_floor_db": -240.0,
+    "snr_db": 223.736572265625,
+    "n_frames": 150
+   },
+   "rms_db": -29.58125114440918,
+   "max_abs": 0.397125244140625
+  },
+  {
+   "name": "CREMA-D_real_1001_IEO_HAP_HI.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Crema\\1001_IEO_HAP_HI.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.44666666666666666,
+    "max_energy_db": -10.28222942352295,
+    "noise_floor_db": -240.0,
+    "snr_db": 229.7177734375,
+    "n_frames": 150
+   },
+   "rms_db": -23.26068115234375,
+   "max_abs": 0.638427734375
+  },
+  {
+   "name": "CREMA-D_real_1001_IEO_HAP_LO.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Crema\\1001_IEO_HAP_LO.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.32,
+    "max_energy_db": -19.493793487548828,
+    "noise_floor_db": -240.0,
+    "snr_db": 220.50621032714844,
+    "n_frames": 150
+   },
+   "rms_db": -34.09552764892578,
+   "max_abs": 0.405853271484375
+  },
+  {
+   "name": "CREMA-D_real_1001_IEO_HAP_MD.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Crema\\1001_IEO_HAP_MD.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": false,
+    "speech_ratio": 0.2733333333333333,
+    "max_energy_db": -16.843753814697266,
+    "noise_floor_db": -240.0,
+    "snr_db": 223.15625,
+    "n_frames": 150
+   },
+   "rms_db": -30.338512420654297,
+   "max_abs": 0.447784423828125
+  },
+  {
+   "name": "CREMA-D_real_1001_IEO_NEU_XX.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Crema\\1001_IEO_NEU_XX.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.32,
+    "max_energy_db": -28.19717025756836,
+    "noise_floor_db": -240.0,
+    "snr_db": 211.80282592773438,
+    "n_frames": 150
+   },
+   "rms_db": -39.14157485961914,
+   "max_abs": 0.13079833984375
+  },
+  {
+   "name": "CREMA-D_real_1001_IEO_SAD_HI.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Crema\\1001_IEO_SAD_HI.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.38,
+    "max_energy_db": -24.736736297607422,
+    "noise_floor_db": -240.0,
+    "snr_db": 215.2632598876953,
+    "n_frames": 150
+   },
+   "rms_db": -37.26361846923828,
+   "max_abs": 0.1961669921875
+  },
+  {
+   "name": "RAVDESS_real_03-01-01-01-01-01-01.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Ravdess\\audio_speech_actors_01-24\\Actor_01\\03-01-01-01-01-01-01.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": false,
+    "speech_ratio": 0.18666666666666668,
+    "max_energy_db": -35.69215393066406,
+    "noise_floor_db": -115.36048889160156,
+    "snr_db": 79.6683349609375,
+    "n_frames": 150
+   },
+   "rms_db": -47.53749465942383,
+   "max_abs": 0.04058837890625
+  },
+  {
+   "name": "RAVDESS_real_03-01-01-01-01-02-01.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Ravdess\\audio_speech_actors_01-24\\Actor_01\\03-01-01-01-01-02-01.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": false,
+    "speech_ratio": 0.2,
+    "max_energy_db": -34.73576354980469,
+    "noise_floor_db": -109.46483612060547,
+    "snr_db": 74.72907257080078,
+    "n_frames": 150
+   },
+   "rms_db": -46.9022331237793,
+   "max_abs": 0.046905517578125
+  },
+  {
+   "name": "RAVDESS_real_03-01-01-01-02-01-01.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Ravdess\\audio_speech_actors_01-24\\Actor_01\\03-01-01-01-02-01-01.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": false,
+    "speech_ratio": 0.22,
+    "max_energy_db": -34.006378173828125,
+    "noise_floor_db": -108.46771240234375,
+    "snr_db": 74.46133422851562,
+    "n_frames": 150
+   },
+   "rms_db": -45.498863220214844,
+   "max_abs": 0.05828857421875
+  },
+  {
+   "name": "RAVDESS_real_03-01-01-01-02-02-01.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Ravdess\\audio_speech_actors_01-24\\Actor_01\\03-01-01-01-02-02-01.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": false,
+    "speech_ratio": 0.18666666666666668,
+    "max_energy_db": -34.516685485839844,
+    "noise_floor_db": -110.58928680419922,
+    "snr_db": 76.07260131835938,
+    "n_frames": 150
+   },
+   "rms_db": -45.981101989746094,
+   "max_abs": 0.06268310546875
+  },
+  {
+   "name": "RAVDESS_real_03-01-02-01-01-01-01.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Ravdess\\audio_speech_actors_01-24\\Actor_01\\03-01-02-01-01-01-01.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": false,
+    "speech_ratio": 0.09333333333333334,
+    "max_energy_db": -38.70611572265625,
+    "noise_floor_db": -112.65122985839844,
+    "snr_db": 73.94511413574219,
+    "n_frames": 150
+   },
+   "rms_db": -49.872798919677734,
+   "max_abs": 0.026214599609375
+  },
+  {
+   "name": "RAVDESS_real_03-01-02-01-01-02-01.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Ravdess\\audio_speech_actors_01-24\\Actor_01\\03-01-02-01-01-02-01.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": false,
+    "speech_ratio": 0.08,
+    "max_energy_db": -36.28352737426758,
+    "noise_floor_db": -115.36048889160156,
+    "snr_db": 79.07696533203125,
+    "n_frames": 150
+   },
+   "rms_db": -49.42145538330078,
+   "max_abs": 0.0323486328125
+  },
+  {
+   "name": "RAVDESS_real_03-01-02-01-02-01-01.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Ravdess\\audio_speech_actors_01-24\\Actor_01\\03-01-02-01-02-01-01.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": false,
+    "speech_ratio": 0.24666666666666667,
+    "max_energy_db": -37.985801696777344,
+    "noise_floor_db": -109.46483612060547,
+    "snr_db": 71.47903442382812,
+    "n_frames": 150
+   },
+   "rms_db": -46.68880081176758,
+   "max_abs": 0.037841796875
+  },
+  {
+   "name": "RAVDESS_real_03-01-02-01-02-02-01.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Ravdess\\audio_speech_actors_01-24\\Actor_01\\03-01-02-01-02-02-01.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": false,
+    "speech_ratio": 0.22666666666666666,
+    "max_energy_db": -36.380409240722656,
+    "noise_floor_db": -107.5789794921875,
+    "snr_db": 71.19857025146484,
+    "n_frames": 150
+   },
+   "rms_db": -46.275238037109375,
+   "max_abs": 0.0462646484375
+  },
+  {
+   "name": "RAVDESS_real_03-01-02-02-01-01-01.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Ravdess\\audio_speech_actors_01-24\\Actor_01\\03-01-02-02-01-01-01.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": false,
+    "speech_ratio": 0.05333333333333334,
+    "max_energy_db": -41.082462310791016,
+    "noise_floor_db": -115.36048889160156,
+    "snr_db": 74.27803039550781,
+    "n_frames": 150
+   },
+   "rms_db": -51.42931365966797,
+   "max_abs": 0.022735595703125
+  },
+  {
+   "name": "RAVDESS_real_03-01-02-02-01-02-01.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Ravdess\\audio_speech_actors_01-24\\Actor_01\\03-01-02-02-01-02-01.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": false,
+    "speech_ratio": 0.03333333333333333,
+    "max_energy_db": -38.44342803955078,
+    "noise_floor_db": -115.36048889160156,
+    "snr_db": 76.91706085205078,
+    "n_frames": 150
+   },
+   "rms_db": -50.3188362121582,
+   "max_abs": 0.027130126953125
+  },
+  {
+   "name": "RAVDESS_real_03-01-02-02-02-01-01.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Ravdess\\audio_speech_actors_01-24\\Actor_01\\03-01-02-02-02-01-01.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": false,
+    "speech_ratio": 0.16666666666666666,
+    "max_energy_db": -41.971439361572266,
+    "noise_floor_db": -112.3501968383789,
+    "snr_db": 70.37875366210938,
+    "n_frames": 150
+   },
+   "rms_db": -48.909095764160156,
+   "max_abs": 0.0220947265625
+  },
+  {
+   "name": "RAVDESS_real_03-01-02-02-02-02-01.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Ravdess\\audio_speech_actors_01-24\\Actor_01\\03-01-02-02-02-02-01.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": false,
+    "speech_ratio": 0.18666666666666668,
+    "max_energy_db": -39.571678161621094,
+    "noise_floor_db": -115.36048889160156,
+    "snr_db": 75.78881072998047,
+    "n_frames": 150
+   },
+   "rms_db": -48.09064483642578,
+   "max_abs": 0.0296630859375
+  },
+  {
+   "name": "RAVDESS_real_03-01-03-01-01-01-01.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Ravdess\\audio_speech_actors_01-24\\Actor_01\\03-01-03-01-01-01-01.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.30666666666666664,
+    "max_energy_db": -33.00837326049805,
+    "noise_floor_db": -103.14033508300781,
+    "snr_db": 70.1319580078125,
+    "n_frames": 150
+   },
+   "rms_db": -42.252925872802734,
+   "max_abs": 0.0577392578125
+  },
+  {
+   "name": "RAVDESS_real_03-01-03-01-01-02-01.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Ravdess\\audio_speech_actors_01-24\\Actor_01\\03-01-03-01-01-02-01.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.31333333333333335,
+    "max_energy_db": -30.75209617614746,
+    "noise_floor_db": -109.46483612060547,
+    "snr_db": 78.71273803710938,
+    "n_frames": 150
+   },
+   "rms_db": -40.963951110839844,
+   "max_abs": 0.074981689453125
+  },
+  {
+   "name": "RAVDESS_real_03-01-03-01-02-01-01.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Ravdess\\audio_speech_actors_01-24\\Actor_01\\03-01-03-01-02-01-01.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.31333333333333335,
+    "max_energy_db": -33.644805908203125,
+    "noise_floor_db": -112.3501968383789,
+    "snr_db": 78.70539093017578,
+    "n_frames": 150
+   },
+   "rms_db": -43.1497917175293,
+   "max_abs": 0.04949951171875
+  },
+  {
+   "name": "RAVDESS_real_03-01-03-01-02-02-01.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Ravdess\\audio_speech_actors_01-24\\Actor_01\\03-01-03-01-02-02-01.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.36666666666666664,
+    "max_energy_db": -35.00860595703125,
+    "noise_floor_db": -107.65816497802734,
+    "snr_db": 72.6495590209961,
+    "n_frames": 150
+   },
+   "rms_db": -43.541168212890625,
+   "max_abs": 0.042724609375
+  },
+  {
+   "name": "RAVDESS_real_03-01-03-02-01-01-01.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Ravdess\\audio_speech_actors_01-24\\Actor_01\\03-01-03-02-01-01-01.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.3933333333333333,
+    "max_energy_db": -26.57831573486328,
+    "noise_floor_db": -106.45452880859375,
+    "snr_db": 79.87621307373047,
+    "n_frames": 150
+   },
+   "rms_db": -38.272605895996094,
+   "max_abs": 0.126953125
+  },
+  {
+   "name": "RAVDESS_real_03-01-03-02-01-02-01.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Ravdess\\audio_speech_actors_01-24\\Actor_01\\03-01-03-02-01-02-01.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.4,
+    "max_energy_db": -23.679439544677734,
+    "noise_floor_db": -94.4238510131836,
+    "snr_db": 70.74441528320312,
+    "n_frames": 150
+   },
+   "rms_db": -35.95908737182617,
+   "max_abs": 0.16534423828125
+  },
+  {
+   "name": "RAVDESS_real_03-01-03-02-02-01-01.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Ravdess\\audio_speech_actors_01-24\\Actor_01\\03-01-03-02-02-01-01.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.6,
+    "max_energy_db": -23.908344268798828,
+    "noise_floor_db": -103.5995864868164,
+    "snr_db": 79.69123840332031,
+    "n_frames": 150
+   },
+   "rms_db": -33.9481315612793,
+   "max_abs": 0.127166748046875
+  },
+  {
+   "name": "RAVDESS_real_03-01-03-02-02-02-01.wav",
+   "category": "speech_real",
+   "source_file": "D:\\model ser\\Dataset\\Ravdess\\audio_speech_actors_01-24\\Actor_01\\03-01-03-02-02-02-01.wav",
+   "file_valid": true,
+   "vad": {
+    "is_speech": true,
+    "speech_ratio": 0.56,
+    "max_energy_db": -25.541976928710938,
+    "noise_floor_db": -109.33989715576172,
+    "snr_db": 83.79792022705078,
+    "n_frames": 150
+   },
+   "rms_db": -34.5587272644043,
+   "max_abs": 0.13653564453125
+  }
+ ],
+ "summary": {
+  "n_real_speech": 60,
+  "n_non_speech": 15,
+  "real_speech_detected_as_speech": 46,
+  "non_speech_detected_as_speech": 0,
+  "file_valid_all": true
+ }
+}

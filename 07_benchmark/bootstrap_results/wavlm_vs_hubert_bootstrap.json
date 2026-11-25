@@ -1,0 +1,10 @@
+{
+ "n_utterances": 2214,
+ "n_speakers": 9,
+ "mean_diff": -0.033,
+ "ci95": [
+  -0.0528,
+  -0.0131
+ ],
+ "ci_includes_zero": false
+}
