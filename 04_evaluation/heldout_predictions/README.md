@@ -32,3 +32,20 @@ The manuscript reports both TESS directions, 94.0% for TESS YAF held-out and
   figure, and its 2,231 rows match `splits/test.csv` row for row.
 
 Check the direction before comparing any reported accuracy with these files.
+
+## Relationship to `08_release/`
+
+The two files in this folder are the **fusion-ablation channel** predictions (audio, text and the
+fixed/learned fusion arms) for the two evaluated directions. They are *not* the predictions of the
+deployed pooled six-class ensemble:
+
+- the deployed pooled ensemble predictions (2,231 rows, overall accuracy 0.7517, per-class table and
+  confusion matrix recomputable from them) are shipped in
+  `08_release/deployed_pooled_ensemble_test_predictions.csv`;
+- the single-dataset E-SERAVD head predictions over seeds 7, 42 and 123 are shipped in
+  `08_release/single_head_E-SERAVD_heldout_predictions_seed*.csv`.
+
+Recomputing the `pred_audio-only` column of `per_sample_predictions_pooled.csv` gives 0.5719 overall
+(CREMA-D 0.5325, E-SERAVD 0.3923, RAVDESS 0.4659, TESS 0.6392, IndoWaveSentiment 0.1667), and the same
+column of `per_sample_predictions_TESS.csv` gives 0.6992 for the 1,200 YAF-held-out utterances. Those
+are the arms of the fusion study, not the deployed ensemble.

@@ -2,43 +2,43 @@
   "creators": [
     {
       "name": "Kurniadi, Dede",
-      "affiliation": "Faculty of Computer Science, Institut Teknologi Garut, West Java, Indonesia",
+      "affiliation": "Faculty of Computer Science, Garut Institute of Technology, West Java, Indonesia",
       "type": "ProjectLeader"
     },
     {
       "name": "Mulyani, Asri",
-      "affiliation": "Faculty of Computer Science, Institut Teknologi Garut, West Java, Indonesia",
+      "affiliation": "Faculty of Computer Science, Garut Institute of Technology, West Java, Indonesia",
       "type": "ProjectMember"
     },
     {
       "name": "Baswardono, Wiyoga",
-      "affiliation": "Faculty of Computer Science, Institut Teknologi Garut, West Java, Indonesia",
+      "affiliation": "Faculty of Computer Science, Garut Institute of Technology, West Java, Indonesia",
       "type": "ProjectMember"
     },
     {
       "name": "Al Zayyan, Syahrul",
-      "affiliation": "Faculty of Computer Science, Institut Teknologi Garut, West Java, Indonesia",
+      "affiliation": "Faculty of Computer Science, Garut Institute of Technology, West Java, Indonesia",
       "type": "ProjectMember"
     },
     {
       "name": "Sahid, Ahmad Nur",
-      "affiliation": "Faculty of Computer Science, Institut Teknologi Garut, West Java, Indonesia",
+      "affiliation": "Faculty of Computer Science, Garut Institute of Technology, West Java, Indonesia",
       "type": "ProjectMember"
     },
     {
       "name": "Agustiansyah, Yoga",
-      "affiliation": "Faculty of Computer Science, Institut Teknologi Garut, West Java, Indonesia",
+      "affiliation": "Faculty of Computer Science, Garut Institute of Technology, West Java, Indonesia",
       "type": "ProjectMember"
     },
     {
       "name": "Hafitri, Agisni Maulani",
-      "affiliation": "Faculty of Computer Science, Institut Teknologi Garut, West Java, Indonesia",
+      "affiliation": "Faculty of Computer Science, Garut Institute of Technology, West Java, Indonesia",
       "type": "ProjectMember"
     }
   ],
   "title": "Fem-PsychMonitor: speaker-disjoint frozen-SSL speech emotion recognition pipeline and evaluation artifacts",
-  "version": "1.0.0",
-  "description": "Research pipeline for the IJIES submission 'Fem-PsychMonitor: An Android mHealth System for Female Emotional Wellness Monitoring via Speaker-Disjoint Frozen SSL and Multimodal Fusion' (Paper ID 20267350). Organized as seven stages: 01_preprocessing (dataset filtering, seed-7 speaker- and film-disjoint split, split verification), 02_feature_extraction (MFCC-ZCR legacy features and WavLM/HuBERT embeddings), 03_training (legacy CNN-BiLSTM, frozen WavLM-base-plus and HuBERT encoders with the three-seed ensemble, gender ablation), 04_evaluation (per-dataset and pooled evaluation, bootstrap confidence intervals, cross-gender and text-channel evaluation), 05_fusion (audio-text fusion ablation, calibration, confident-switch rule), 06_cascade_gate (on-device to server cascade, margin routing versus random routing), 07_benchmark (component latency, WavLM load test, end-to-end timing). The release additionally ships the reproducibility artifacts referenced in the manuscript: the per-utterance train, validation and test split manifests with per-corpus speaker and film key assignments, together with the leakage audit report recording zero key overlap; affective lexicon v1 with term counts, provenance, selection rules and validation results; the fusion calibration and confident-switch threshold records; and the per-utterance held-out predictions with confidence scores for the pooled test set and for TESS. The shipped split manifests hold out TESS OAF, and the separate per-utterance TESS prediction file covers the reverse direction that holds out TESS YAF, so both reported TESS directions can be checked. No audio recordings are distributed; the only identifiers carried by the manifests are the public per-corpus speaker and film keys that the source corpora already publish.",
+  "version": "1.2.0",
+  "description": "Research pipeline and evaluation artifacts for the IJIES submission 'Fem-PsychMonitor: An Android mHealth System for Female Emotional Wellness Monitoring via Speaker-Disjoint Frozen SSL and Multimodal Fusion' (Paper ID 20267350). The release is organised as seven pipeline stages: 01_preprocessing (dataset filtering, seed-7 speaker- and film-disjoint split, split verification), 02_feature_extraction (MFCC-ZCR legacy features and WavLM/HuBERT embeddings), 03_training (legacy CNN-BiLSTM, frozen WavLM-base-plus and HuBERT encoders with the three-seed ensemble, gender ablation), 04_evaluation (per-dataset and pooled evaluation, bootstrap confidence intervals, cross-gender and text-channel evaluation), 05_fusion (audio-text fusion ablation, calibration, confident-switch rule), 06_cascade_gate (on-device to server cascade, margin routing versus random routing, voice-activity-gate non-speech test) and 07_benchmark (component latency, WavLM load test, end-to-end timing). The new 08_release folder collects the reproducibility artifacts referenced by the manuscript: the canonical split manifest (7,760 rows: 4,680 / 849 / 2,231) with a recomputed leakage audit that reports zero key overlap for all three partition pairs; the per-utterance predictions of the deployed pooled six-class ensemble (2,231 rows, overall accuracy 0.7517) with the per-class table and confusion matrix recomputable from them; the per-utterance predictions of the single-dataset E-SERAVD head over seeds 7, 42 and 123 (206 utterances each, 3-seed mean 0.5146); the threshold-selection record for the confident-switch rule and the text-channel temperatures; and the speaker-grouped bootstrap comparisons. Two E-SERAVD partitions are shipped and are explicitly distinguished by the film_key column: the canonical seed-7 partition, whose held-out film TAOL has 181 utterances and on which the deployed pooled ensemble scores 0.5912, and the earlier film partition, whose held-out film HA3 has 206 utterances and on which the single-dataset head scores 0.5146 as a 3-seed mean. The affective lexicon v1 with term counts, provenance and selection rules (1,907 English and 1,802 Indonesian terms) and the fusion calibration records remain in 05_fusion. This release does not include the Android application, the PHP/MySQL backend or the server inference code, which are not part of the research-code archive; it includes no audio recordings, no model weights and no participant-identifiable material, and the only identifiers carried by the manifests are the public per-corpus speaker and film keys that the source corpora already publish.",
   "access_right": "open",
   "license": "mit",
   "upload_type": "software",
@@ -51,5 +51,17 @@
     "HuBERT",
     "mHealth",
     "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/syahrul-kustiawan-alzayyan/Research_Pipeline_Fempsychmonitor/tree/v1.2.0",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.24537041",
+      "relation": "isNewVersionOf",
+      "resource_type": "software"
+    }
   ]
 }

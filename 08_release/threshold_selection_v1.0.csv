@@ -1,0 +1,11 @@
+parameter,value,selection_data,evidence,selected_before_final_testing
+confident_switch.text_top_threshold,0.8,acted corpora + 48 explicit English statements (development set),"acted TESS n=1200 fires=0; explicit EN n=48 fires=7, precision_fired=1.0",yes
+confident_switch.keyword_hits_threshold,2.0,acted corpora + 48 explicit English statements (development set),loose variant (hits>=1) fires 11 % on acted speech at 16.7 % precision and was rejected,yes
+keyword_channel_temperature.TESS,10.000000000000002,validation partition of the same corpus,"audio=0.94, fused=0.855, n=1200",yes
+keyword_channel_temperature.CREMA-D,10.000000000000002,validation partition of the same corpus,"audio=0.8171, fused=0.7656, n=738",yes
+keyword_channel_temperature.RAVDESS,0.2,validation partition of the same corpus,"audio=0.8523, fused=0.8523, n=88",yes
+keyword_channel_temperature.E-SERAVD,10.000000000000002,validation partition of the same corpus,"audio=0.5146, fused=0.5097, n=206",yes
+text_channel_temperature.TESS,5.000000000000002,validation partition of the same corpus,n=None,yes
+text_channel_temperature.CREMA-D,5.000000000000002,validation partition of the same corpus,n=None,yes
+text_channel_temperature.RAVDESS,5.000000000000002,validation partition of the same corpus,n=None,yes
+text_channel_temperature.E-SERAVD,4.400000000000001,validation partition of the same corpus,n=None,yes

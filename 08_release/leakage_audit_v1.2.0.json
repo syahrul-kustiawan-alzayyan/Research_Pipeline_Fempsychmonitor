@@ -1,0 +1,202 @@
+{
+  "release": "1.2.0",
+  "generated_by": "build_release_v120.py",
+  "protocol": {
+    "sampling_unit": "speaker key (film key for E-SERAVD)",
+    "seed": 7,
+    "split_fractions": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "rule": "keys sorted then shuffled with numpy RandomState(7); n_test = round(n_keys*0.20); n_val = round((n_keys-n_test)*0.18); remaining keys are training keys; TESS has two speakers so one speaker trains and the other is held out",
+    "augmentation_rule": "waveform variants inherit the key of their source recording"
+  },
+  "n_rows": {
+    "train": 4680,
+    "val": 849,
+    "test": 2231
+  },
+  "n_rows_total": 7760,
+  "key_overlap_all_pairs": {
+    "train_val": [],
+    "train_test": [],
+    "val_test": []
+  },
+  "all_pairs_zero_overlap": true,
+  "per_corpus": {
+    "CREMA-D": {
+      "key_type": "speaker",
+      "n_utterances": {
+        "train": 2288,
+        "val": 486,
+        "test": 738
+      },
+      "n_keys": {
+        "train": 28,
+        "val": 6,
+        "test": 9
+      },
+      "key_ids": {
+        "train": [
+          "CREMA_1002",
+          "CREMA_1003",
+          "CREMA_1007",
+          "CREMA_1009",
+          "CREMA_1010",
+          "CREMA_1013",
+          "CREMA_1020",
+          "CREMA_1021",
+          "CREMA_1029",
+          "CREMA_1037",
+          "CREMA_1047",
+          "CREMA_1049",
+          "CREMA_1052",
+          "CREMA_1053",
+          "CREMA_1054",
+          "CREMA_1055",
+          "CREMA_1056",
+          "CREMA_1060",
+          "CREMA_1061",
+          "CREMA_1063",
+          "CREMA_1074",
+          "CREMA_1075",
+          "CREMA_1076",
+          "CREMA_1078",
+          "CREMA_1079",
+          "CREMA_1082",
+          "CREMA_1084",
+          "CREMA_1089"
+        ],
+        "val": [
+          "CREMA_1004",
+          "CREMA_1006",
+          "CREMA_1008",
+          "CREMA_1018",
+          "CREMA_1025",
+          "CREMA_1046"
+        ],
+        "test": [
+          "CREMA_1012",
+          "CREMA_1024",
+          "CREMA_1028",
+          "CREMA_1030",
+          "CREMA_1043",
+          "CREMA_1058",
+          "CREMA_1072",
+          "CREMA_1073",
+          "CREMA_1091"
+        ]
+      }
+    },
+    "E-SERAVD": {
+      "key_type": "film",
+      "n_utterances": {
+        "train": 768,
+        "val": 251,
+        "test": 181
+      },
+      "n_keys": {
+        "train": 4,
+        "val": 1,
+        "test": 1
+      },
+      "key_ids": {
+        "train": [
+          "ESERAVD_02_AADC",
+          "ESERAVD_02_D1990",
+          "ESERAVD_02_HA3",
+          "ESERAVD_02_HSL"
+        ],
+        "val": [
+          "ESERAVD_02_DHB"
+        ],
+        "test": [
+          "ESERAVD_02_TAOL"
+        ]
+      }
+    },
+    "IndoWaveSentiment": {
+      "key_type": "actor",
+      "n_utterances": {
+        "train": 72,
+        "val": 24,
+        "test": 24
+      },
+      "n_keys": {
+        "train": 3,
+        "val": 1,
+        "test": 1
+      },
+      "key_ids": {
+        "train": [
+          "IndoWave_Actor_02",
+          "IndoWave_Actor_04",
+          "IndoWave_Actor_06"
+        ],
+        "val": [
+          "IndoWave_Actor_08"
+        ],
+        "test": [
+          "IndoWave_Actor_10"
+        ]
+      }
+    },
+    "RAVDESS": {
+      "key_type": "actor",
+      "n_utterances": {
+        "train": 352,
+        "val": 88,
+        "test": 88
+      },
+      "n_keys": {
+        "train": 8,
+        "val": 2,
+        "test": 2
+      },
+      "key_ids": {
+        "train": [
+          "RAVDESS_Actor_02",
+          "RAVDESS_Actor_04",
+          "RAVDESS_Actor_06",
+          "RAVDESS_Actor_08",
+          "RAVDESS_Actor_10",
+          "RAVDESS_Actor_12",
+          "RAVDESS_Actor_16",
+          "RAVDESS_Actor_24"
+        ],
+        "val": [
+          "RAVDESS_Actor_14",
+          "RAVDESS_Actor_20"
+        ],
+        "test": [
+          "RAVDESS_Actor_18",
+          "RAVDESS_Actor_22"
+        ]
+      }
+    },
+    "TESS": {
+      "key_type": "speaker",
+      "n_utterances": {
+        "train": 1200,
+        "val": 0,
+        "test": 1200
+      },
+      "n_keys": {
+        "train": 1,
+        "val": 0,
+        "test": 1
+      },
+      "key_ids": {
+        "train": [
+          "TESS_YAF"
+        ],
+        "val": [],
+        "test": [
+          "TESS_OAF"
+        ]
+      }
+    }
+  },
+  "note": "TESS contributes one speaker to train and one to test, so the validation partition holds no TESS utterance; speaker-level intervals on TESS are therefore not defined, which the manuscript records as a limitation."
+}

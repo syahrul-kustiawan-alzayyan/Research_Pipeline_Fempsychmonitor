@@ -1,0 +1,15 @@
+source,comparison,n_utterances,n_speakers,mean_diff,ci95_low,ci95_high,ci_includes_zero
+research_pipeline/04_evaluation/ssl_fusion_speaker_bootstrap.json,audio vs fuse70,2231,14,-0.0004,-0.0124,0.0152,True
+research_pipeline/04_evaluation/ssl_fusion_speaker_bootstrap.json,audio vs fuse60,2231,14,-0.0038,-0.02,0.0193,True
+research_pipeline/04_evaluation/ssl_fusion_speaker_bootstrap.json,audio vs fuse50,2231,14,-0.0154,-0.0301,0.0032,True
+research_pipeline/04_evaluation/ssl_fusion_speaker_bootstrap.json,audio vs text,2231,14,-0.3153,-0.3835,-0.2346,False
+research_pipeline/04_evaluation/ssl_fusion_speaker_bootstrap.json,audio vs switch,2231,14,-0.4945,-0.5554,-0.4244,False
+research_pipeline/04_evaluation/speaker_grouped_bootstrap.json,TESS,,,,,,True
+research_pipeline/04_evaluation/speaker_grouped_bootstrap.json,CREMA-D,,,,,,True
+research_pipeline/04_evaluation/speaker_grouped_bootstrap.json,RAVDESS,,,,,,True
+research_pipeline/04_evaluation/speaker_grouped_bootstrap.json,E-SERAVD,,,,,,True
+research_pipeline/04_evaluation/speaker_grouped_bootstrap.json,POOLED,,,,,,True
+outputs/stats/bootstrap_wavlm_vs_hubert_CREMA-D.json,bootstrap_wavlm_vs_hubert_CREMA-D,2214,9,-0.037,-0.0741,-0.0036,False
+outputs/stats/bootstrap_noattn_vs_attn_CREMA-D.json,bootstrap_noattn_vs_attn_CREMA-D,2214,9,0.0081,-0.0158,0.0321,True
+outputs/stats/bootstrap_logreg_vs_wavlm_CREMA-D.json,bootstrap_logreg_vs_wavlm_CREMA-D,738,9,0.0203,0.0,0.0407,True
+outputs/stats/bootstrap_rf_vs_wavlm_CREMA-D.json,bootstrap_rf_vs_wavlm_CREMA-D,738,9,0.1314,0.1003,0.1694,False
