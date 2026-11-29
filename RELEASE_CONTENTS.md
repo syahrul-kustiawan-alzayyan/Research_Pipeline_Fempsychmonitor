@@ -55,6 +55,7 @@ Generated 2026-11-29 from the working tree.
 
 | Path | Bytes |
 |---|---|
+| `.gitignore` | 331 |
 | `.zenodo.json` | 6,013 |
 | `01_preprocessing/README.md` | 1,303 |
 | `01_preprocessing/README_EN.md` | 1,318 |
@@ -190,16 +191,19 @@ Generated 2026-11-29 from the working tree.
 | `07_benchmark/ssl_training/wavlm_test_preds_seed42.csv` | 101,383 |
 | `07_benchmark/ssl_training/wavlm_test_preds_seed7.csv` | 101,066 |
 | `07_benchmark/vad_test/vad_results.json` | 34,914 |
-| `08_release/README.md` | 7,026 |
+| `08_release/README.md` | 7,436 |
 | `08_release/build_canonical_ensembles.py` | 5,639 |
 | `08_release/build_partition_contamination_demo.py` | 3,376 |
 | `08_release/build_release_v130.py` | 7,763 |
-| `08_release/build_run_to_artifact_map.py` | 7,121 |
+| `08_release/build_run_to_artifact_map.py` | 8,286 |
 | `08_release/build_single_head_predictions.py` | 4,603 |
+| `08_release/build_tess_flip_ensemble.py` | 3,381 |
 | `08_release/build_tess_flip_splits.py` | 1,049 |
+| `08_release/canonical_ensemble_summary_tess_flip_v1.3.0.json` | 606 |
 | `08_release/canonical_ensemble_summary_v1.3.0.json` | 3,279 |
 | `08_release/deployed_pooled_emo4_ensemble_test_predictions_v1.3.0.csv` | 183,093 |
 | `08_release/deployed_pooled_ensemble_test_predictions.csv` | 407,975 |
+| `08_release/deployed_pooled_ensemble_test_predictions_tess_flip_v1.3.0.csv` | 329,076 |
 | `08_release/deployed_pooled_ensemble_test_predictions_v1.3.0.csv` | 348,968 |
 | `08_release/leakage_audit_v1.2.0.json` | 4,710 |
 | `08_release/leakage_audit_v1.3.0.json` | 10,422 |
@@ -208,7 +212,7 @@ Generated 2026-11-29 from the working tree.
 | `08_release/model_weights_canonical_v1.3.0/best_seed7.pt` | 1,582,778 |
 | `08_release/model_weights_canonical_v1.3.0/scaler.npz` | 144,453 |
 | `08_release/partition_cross_contamination_demo_v1.3.0.json` | 2,671 |
-| `08_release/run_to_artifact_map_v1.3.0.csv` | 12,712 |
+| `08_release/run_to_artifact_map_v1.3.0.csv` | 13,637 |
 | `08_release/single_head_CREMA-D_heldout_predictions_seed123.csv` | 103,151 |
 | `08_release/single_head_CREMA-D_heldout_predictions_seed42.csv` | 103,229 |
 | `08_release/single_head_CREMA-D_heldout_predictions_seed7.csv` | 103,231 |

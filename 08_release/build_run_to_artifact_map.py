@@ -96,6 +96,22 @@ add("Bagian 3.6 / Fig. 3 (HTTP 422 di server)",
     "python 09_app_server/test_server_gate_http.py",
     "Kode galat machine-readable: no_speech_detected")
 
+# ---- arah TESS kedua ---------------------------------------------------
+flip_sum = REL / "canonical_ensemble_summary_tess_flip_v1.3.0.json"
+if flip_sum.exists():
+    fs = jload(flip_sum)
+    add("Tabel 5 (arah TESS kedua, resep pooled, OAF ditahan)",
+        f"{fs['accuracy']:.4f} (n={fs['n_test']}); TESS {fs['per_corpus']['TESS']['accuracy']:.4f}",
+        "08_release/" + fs['file'],
+        PY + "python -c \"import csv;r=list(csv.DictReader(open('08_release/" + fs['file'] + "')));print(sum(int(x['correct']) for x in r)/len(r))\"",
+        "Pooled 6-kelas yang dilatih pada partisi dengan arah TESS dibalik")
+    add("Tabel 5 (arah TESS, head dataset-tunggal)",
+        "0,9400 (YAF ditahan) vs 0,7642 (OAF ditahan); selisih arah 0,1758",
+        "08_release/single_head_TESS_heldout_YAF_predictions_seed*.csv dan "
+        "08_release/single_head_TESS_heldout_OAF_predictions_seed*.csv",
+        PY + "python -c \"import csv;r=list(csv.DictReader(open('08_release/single_head_TESS_heldout_OAF_predictions_seed7.csv')));print(sum(int(x['correct']) for x in r)/len(r))\"",
+        "Estimator sama untuk kedua arah: ensemble 3-seed head TESS, LOSO penuh")
+
 # ---- bobot model ----
 wdir = REL / "model_weights_canonical_v1.3.0"
 if wdir.exists():

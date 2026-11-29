@@ -30,9 +30,10 @@ is kept as a warning, **not** as a performance figure.
 | `leakage_audit_v1.3.0.json` | - | Recomputed key-overlap audit for **both** partitions, per-corpus key inventory, and the partition protocol. Zero test-key leakage in both. |
 | `deployed_pooled_ensemble_test_predictions_v1.3.0.csv` | 2,256 | The deployed pooled 6-class ensemble (seeds 7/42/123, softmax probability averaging) on the canonical partition. Overall accuracy **0.8471**. |
 | `deployed_pooled_emo4_ensemble_test_predictions_v1.3.0.csv` | 1,366 | The 4-emotion pooled ensemble (happy/sad/angry/neutral, E-SERAVD excluded) on the canonical partition. Overall accuracy **0.9488**. |
+| `deployed_pooled_ensemble_test_predictions_tess_flip_v1.3.0.csv` | 2,256 | The same pooled recipe trained with the **TESS direction reversed** (OAF speaker held out). Overall accuracy **0.7398**; TESS in that direction **0.7300**, against 0.9367 with YAF held out. |
 | `canonical_ensemble_summary_v1.3.0.json` | - | Per-seed accuracy, 3-seed mean and standard deviation, and per-corpus accuracy for both ensembles. |
 | `single_head_TESS_heldout_YAF_predictions_seed{7,42,123}.csv` | 1,200 | TESS cross-speaker, YAF speaker held out: 0.9275 / 0.9258 / 0.9408. |
-| `single_head_TESS_heldout_OAF_predictions_seed{7,42,123}.csv` | 1,200 | TESS cross-speaker, OAF speaker held out (reverse direction): 0.7633 / 0.7742 / 0.7533. |
+| `single_head_TESS_heldout_OAF_predictions_seed{7,42,123}.csv` | 1,200 | TESS cross-speaker, OAF speaker held out (reverse direction): 0.7633 / 0.7742 / 0.7533, 3-seed probability ensemble **0.7642** (macro-F1 0.7064). Same estimator as the YAF row, so the direction gap is 0.9400 − 0.7642 = 0.1758. |
 | `single_head_CREMA-D_heldout_predictions_seed{7,42,123}.csv` | 738 | CREMA-D speaker-disjoint holdout: 0.8076 / 0.8144 / 0.8198. |
 | `single_head_RAVDESS_heldout_predictions_seed{7,42,123}.csv` | 88 | RAVDESS speaker-disjoint holdout: 0.8523 / 0.8636 / 0.8295. |
 | `single_head_E-SERAVD_heldout_predictions_seed{7,42,123}.csv` | 206 | E-SERAVD cross-film holdout, film **HA3**: 0.5097 / 0.5049 / 0.5291 (3-seed mean 0.5146). |

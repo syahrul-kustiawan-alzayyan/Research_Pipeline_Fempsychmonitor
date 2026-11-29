@@ -1,0 +1,34 @@
+{
+ "partition": "canonical_v1.3.0_tess_flip (TESS OAF speaker held out)",
+ "seeds": [
+  7,
+  42,
+  123
+ ],
+ "n_test": 2256,
+ "accuracy": 0.7398,
+ "per_corpus": {
+  "CREMA-D": {
+   "n": 738,
+   "accuracy": 0.8089
+  },
+  "E-SERAVD": {
+   "n": 206,
+   "accuracy": 0.5194
+  },
+  "IndoWaveSentiment": {
+   "n": 24,
+   "accuracy": 0.7083
+  },
+  "RAVDESS": {
+   "n": 88,
+   "accuracy": 0.8182
+  },
+  "TESS": {
+   "n": 1200,
+   "accuracy": 0.73
+  }
+ },
+ "file": "deployed_pooled_ensemble_test_predictions_tess_flip_v1.3.0.csv",
+ "generated_at": "2026-11-29T14:58:36.746070+00:00"
+}
