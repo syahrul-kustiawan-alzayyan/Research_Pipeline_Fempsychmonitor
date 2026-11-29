@@ -1,0 +1,160 @@
+{
+ "partition": "canonical_v1.3.0 (release_v1.0 key assignment)",
+ "ensembles": {
+  "canonical_pooled_6class": {
+   "tag": "canonical_pooled",
+   "run_dir": "D:\\model ser\\outputs\\retrain_ssl\\canonical_pooled",
+   "classes": [
+    "happy",
+    "sad",
+    "angry",
+    "fearful",
+    "disgust",
+    "neutral"
+   ],
+   "seeds": [
+    7,
+    42,
+    123
+   ],
+   "n_test": 2256,
+   "accuracy": 0.8471,
+   "per_corpus": {
+    "CREMA-D": {
+     "n": 738,
+     "accuracy": 0.7995
+    },
+    "E-SERAVD": {
+     "n": 206,
+     "accuracy": 0.5291
+    },
+    "IndoWaveSentiment": {
+     "n": 24,
+     "accuracy": 0.625
+    },
+    "RAVDESS": {
+     "n": 88,
+     "accuracy": 0.8295
+    },
+    "TESS": {
+     "n": 1200,
+     "accuracy": 0.9367
+    }
+   },
+   "file": "deployed_pooled_ensemble_test_predictions_v1.3.0.csv",
+   "generated_at": "2026-11-29T14:33:16.791695+00:00"
+  },
+  "canonical_pooled_emo4_noE-SERAVD": {
+   "tag": "canonical_pooled_emo4_noE-SERAVD",
+   "run_dir": "D:\\model ser\\outputs\\retrain_ssl\\canonical_pooled_emo4_noE-SERAVD",
+   "classes": [
+    "happy",
+    "sad",
+    "angry",
+    "neutral"
+   ],
+   "seeds": [
+    7,
+    42,
+    123
+   ],
+   "n_test": 1366,
+   "accuracy": 0.9488,
+   "per_corpus": {
+    "CREMA-D": {
+     "n": 486,
+     "accuracy": 0.9239
+    },
+    "IndoWaveSentiment": {
+     "n": 24,
+     "accuracy": 0.75
+    },
+    "RAVDESS": {
+     "n": 56,
+     "accuracy": 0.8393
+    },
+    "TESS": {
+     "n": 800,
+     "accuracy": 0.9775
+    }
+   },
+   "file": "deployed_pooled_emo4_ensemble_test_predictions_v1.3.0.csv",
+   "generated_at": "2026-11-29T14:33:17.292876+00:00"
+  }
+ },
+ "per_seed": {
+  "canonical_pooled": {
+   "per_seed": [
+    {
+     "seed": 7,
+     "accuracy": 0.8311170212765957,
+     "macro_f1": 0.8340083631706937,
+     "acc_95ci": [
+      0.8156028368794326,
+      0.846199024822695
+     ],
+     "n_test": 2256
+    },
+    {
+     "seed": 42,
+     "accuracy": 0.8550531914893617,
+     "macro_f1": 0.8562896467602554,
+     "acc_95ci": [
+      0.8404255319148937,
+      0.8692375886524822
+     ],
+     "n_test": 2256
+    },
+    {
+     "seed": 123,
+     "accuracy": 0.839095744680851,
+     "macro_f1": 0.8392882919048065,
+     "acc_95ci": [
+      0.8235815602836879,
+      0.8541777482269504
+     ],
+     "n_test": 2256
+    }
+   ],
+   "mean_accuracy": 0.8418,
+   "sd_accuracy": 0.0122
+  },
+  "canonical_pooled_emo4_noE-SERAVD": {
+   "per_seed": [
+    {
+     "seed": 7,
+     "accuracy": 0.9238653001464129,
+     "macro_f1": 0.9241352787434686,
+     "acc_95ci": [
+      0.9099560761346999,
+      0.9377928257686676
+     ],
+     "n_test": 1366
+    },
+    {
+     "seed": 42,
+     "accuracy": 0.9414348462664714,
+     "macro_f1": 0.941467724137485,
+     "acc_95ci": [
+      0.9282393850658858,
+      0.9538799414348462
+     ],
+     "n_test": 1366
+    },
+    {
+     "seed": 123,
+     "accuracy": 0.9443631039531479,
+     "macro_f1": 0.9445213290359722,
+     "acc_95ci": [
+      0.931918008784773,
+      0.9553623718887262
+     ],
+     "n_test": 1366
+    }
+   ],
+   "mean_accuracy": 0.9366,
+   "sd_accuracy": 0.0111
+  }
+ },
+ "generated_at": "2026-11-29T14:33:17.358869+00:00"
+}

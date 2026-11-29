@@ -1,7 +1,9 @@
-# Release contents - v1.2.0
+# Release contents - v1.3.0
 
 This file lists exactly what is included in the versioned release, so a reviewer can locate
 each artifact referenced in the manuscript without guessing a path.
+
+Generated 2026-11-29 from the working tree.
 
 ## Pipeline stages
 
@@ -9,32 +11,51 @@ each artifact referenced in the manuscript without guessing a path.
 |---|---|
 | `01_preprocessing/` | dataset filtering, seed-7 speaker- and film-disjoint split, split verification |
 | `02_feature_extraction/` | MFCC-ZCR legacy features, WavLM / HuBERT embeddings |
-| `03_training/` | legacy CNN-BiLSTM, frozen WavLM-base-plus and HuBERT encoders, three-seed ensemble, gender ablation |
+| `03_training/` | legacy CNN-BiLSTM, frozen WavLM-base-plus and HuBERT encoders, three-seed ensemble, gender ablation, canonical-partition training script, checkpoint evaluation script |
 | `04_evaluation/` | per-dataset and pooled evaluation, bootstrap confidence intervals, cross-gender and text-channel evaluation |
 | `05_fusion/` | audio-text fusion ablation, calibration, confident-switch rule |
-| `06_cascade_gate/` | on-device to server cascade, margin routing versus random routing, voice-activity-gate non-speech test |
+| `06_cascade_gate/` | on-device to server cascade, margin routing versus random routing, voice-activity-gate non-speech test and its re-validation with the deployed gate module |
 | `07_benchmark/` | component latency, WavLM load test, end-to-end timing |
 | `08_release/` | reproducibility artifacts cited by the manuscript |
+| `09_app_server/` | deployed FastAPI inference server: voice-activity gate, HTTP 422 behaviour and its tests |
 
-## Reproducibility artifacts (`08_release/`)
+## Reproducibility artifacts
 
-| File | Bytes | Purpose |
-|---|---|---|
-| `08_release/README.md` | 4,010 | artifact guide, partition note and verification snippets |
-| `08_release/deployed_pooled_ensemble_test_predictions.csv` | 407,975 | deployed pooled 6-class ensemble predictions (2,231 rows, accuracy 0.7517) |
-| `08_release/leakage_audit_v1.2.0.json` | 4,710 | recomputed key-overlap audit and per-corpus key inventory |
-| `08_release/single_head_E-SERAVD_heldout_predictions_seed123.csv` | 28,038 | single-dataset E-SERAVD head, seed 123 (206 rows, 0.5291) |
-| `08_release/single_head_E-SERAVD_heldout_predictions_seed42.csv` | 28,034 | single-dataset E-SERAVD head, seed 42 (206 rows, 0.5049) |
-| `08_release/single_head_E-SERAVD_heldout_predictions_seed7.csv` | 28,026 | single-dataset E-SERAVD head, seed 7 (206 rows, 0.5097) |
-| `08_release/speaker_bootstrap_v1.0.csv` | 1,565 | speaker-grouped bootstrap comparisons with 95% intervals |
-| `08_release/split_manifest_v1.2.0.csv` | 696,824 | canonical seed-7 partition, one row per utterance (7,760 rows) |
-| `08_release/threshold_selection_v1.0.csv` | 1,392 | deployed thresholds with the data each was selected on |
+| File | Purpose |
+|---|---|
+| `08_release/README.md` | artifact guide, partition note and verification snippets |
+| `08_release/run_to_artifact_map_v1.3.0.csv` | every reported number mapped to its backing file and recompute command |
+| `08_release/split_manifest_v1.3.0.csv` | canonical partition, one row per utterance (7,760 rows) with partition_id and film_key |
+| `08_release/split_manifest_v1.3.0_tess_flip.csv` | second TESS direction: OAF speaker held out instead of YAF |
+| `08_release/leakage_audit_v1.3.0.json` | recomputed key-overlap audit for both partitions |
+| `08_release/deployed_pooled_ensemble_test_predictions_v1.3.0.csv` | deployed pooled 6-class ensemble on the canonical partition (2,256 rows, accuracy 0.8471) |
+| `08_release/deployed_pooled_emo4_ensemble_test_predictions_v1.3.0.csv` | deployed pooled 4-emotion ensemble (1,366 rows, accuracy 0.9488) |
+| `08_release/canonical_ensemble_summary_v1.3.0.json` | per-seed accuracy, 3-seed mean and standard deviation, per-corpus accuracy |
+| `08_release/single_head_TESS_heldout_YAF_predictions_seed{7,42,123}.csv` | TESS cross-speaker, YAF speaker held out (1,200 rows) |
+| `08_release/single_head_TESS_heldout_OAF_predictions_seed{7,42,123}.csv` | TESS cross-speaker, OAF speaker held out (1,200 rows) |
+| `08_release/single_head_CREMA-D_heldout_predictions_seed{7,42,123}.csv` | CREMA-D speaker-disjoint holdout (738 rows) |
+| `08_release/single_head_RAVDESS_heldout_predictions_seed{7,42,123}.csv` | RAVDESS speaker-disjoint holdout (88 rows) |
+| `08_release/single_head_E-SERAVD_heldout_predictions_seed{7,42,123}.csv` | E-SERAVD cross-film holdout, film HA3 (206 rows) |
+| `08_release/single_head_IndoWaveSentiment_heldout_predictions_seed{7,42,123}.csv` | IndoWaveSentiment actor-disjoint holdout (24 rows) |
+| `08_release/single_head_predictions_index_v1.3.0.json` | schema and per-run index of the shipped prediction files |
+| `08_release/model_weights_canonical_v1.3.0/` | deployed head weights: three checkpoints plus the feature scaler |
+| `08_release/partition_cross_contamination_demo_v1.3.0.json` | cross-partition contamination demonstration (warning, not a performance figure) |
+| `08_release/speaker_bootstrap_v1.0.csv` | speaker-grouped bootstrap comparisons with 95% intervals |
+| `08_release/threshold_selection_v1.0.csv` | deployed thresholds with the data each was selected on |
+| `08_release/split_manifest_v1.2.0.csv` | LEGACY archive partition (different keys), kept for audit only |
+| `08_release/leakage_audit_v1.2.0.json` | LEGACY archive partition audit, kept for audit only |
+| `08_release/deployed_pooled_ensemble_test_predictions.csv` | LEGACY archive partition ensemble (2,231 rows, 0.7517), kept for audit only |
+| `09_app_server/vad_gate.py` | the voice-activity gate rule and thresholds |
+| `09_app_server/server_ssl.py` | deployed inference server applying the gate before inference and transcription |
+| `09_app_server/test_server_gate_http.py` | HTTP-level test of the 422 rejection behaviour |
+| `09_app_server/server_gate_http_test.json` | result of that test (8 cases, 0 failures) |
+| `09_app_server/vad_gate_server_validation.json` | 75-signal battery re-run with the deployed gate module (0 decision differences) |
 
 ## Full file inventory
 
 | Path | Bytes |
 |---|---|
-| `.zenodo.json` | 4,796 |
+| `.zenodo.json` | 6,013 |
 | `01_preprocessing/README.md` | 1,303 |
 | `01_preprocessing/README_EN.md` | 1,318 |
 | `01_preprocessing/README_ID.md` | 1,303 |
@@ -66,6 +87,7 @@ each artifact referenced in the manuscript without guessing a path.
 | `03_training/README_ID.md` | 1,588 |
 | `03_training/cremad_warmstart_ft (2).json` | 3,475 |
 | `03_training/distill.py` | 7,537 |
+| `03_training/eval_checkpoints_on_split.py` | 4,068 |
 | `03_training/gendermix_train.py` | 1,592 |
 | `03_training/lr_baseline.py` | 1,612 |
 | `03_training/lr_func_eval.py` | 1,924 |
@@ -74,6 +96,7 @@ each artifact referenced in the manuscript without guessing a path.
 | `03_training/train_legacy_compare.py` | 10,518 |
 | `03_training/train_ssl.py` | 15,841 |
 | `03_training/train_ssl_aux_compare.py` | 10,051 |
+| `03_training/train_ssl_canonical.py` | 18,648 |
 | `03_training/train_ssl_compare.py` | 8,067 |
 | `04_evaluation/README.md` | 1,644 |
 | `04_evaluation/README_EN.md` | 1,657 |
@@ -127,6 +150,9 @@ each artifact referenced in the manuscript without guessing a path.
 | `06_cascade_gate/cascade_vs_random.py` | 1,893 |
 | `06_cascade_gate/gate_cov.py` | 1,604 |
 | `06_cascade_gate/gated_eval.py` | 2,408 |
+| `06_cascade_gate/test_vad_gate_server.py` | 6,224 |
+| `06_cascade_gate/vad_gate.py` | 3,509 |
+| `06_cascade_gate/vad_gate_server_validation.json` | 40,350 |
 | `06_cascade_gate/vad_nonspeech_test.py` | 6,838 |
 | `06_cascade_gate/vad_results.json` | 34,914 |
 | `07_benchmark/README.md` | 1,094 |
@@ -164,47 +190,61 @@ each artifact referenced in the manuscript without guessing a path.
 | `07_benchmark/ssl_training/wavlm_test_preds_seed42.csv` | 101,383 |
 | `07_benchmark/ssl_training/wavlm_test_preds_seed7.csv` | 101,066 |
 | `07_benchmark/vad_test/vad_results.json` | 34,914 |
-| `08_release/README.md` | 4,010 |
+| `08_release/README.md` | 7,026 |
+| `08_release/build_canonical_ensembles.py` | 5,639 |
+| `08_release/build_partition_contamination_demo.py` | 3,376 |
+| `08_release/build_release_v130.py` | 7,763 |
+| `08_release/build_run_to_artifact_map.py` | 7,121 |
+| `08_release/build_single_head_predictions.py` | 4,603 |
+| `08_release/build_tess_flip_splits.py` | 1,049 |
+| `08_release/canonical_ensemble_summary_v1.3.0.json` | 3,279 |
+| `08_release/deployed_pooled_emo4_ensemble_test_predictions_v1.3.0.csv` | 183,093 |
 | `08_release/deployed_pooled_ensemble_test_predictions.csv` | 407,975 |
+| `08_release/deployed_pooled_ensemble_test_predictions_v1.3.0.csv` | 348,968 |
 | `08_release/leakage_audit_v1.2.0.json` | 4,710 |
-| `08_release/single_head_E-SERAVD_heldout_predictions_seed123.csv` | 28,038 |
-| `08_release/single_head_E-SERAVD_heldout_predictions_seed42.csv` | 28,034 |
-| `08_release/single_head_E-SERAVD_heldout_predictions_seed7.csv` | 28,026 |
+| `08_release/leakage_audit_v1.3.0.json` | 10,422 |
+| `08_release/model_weights_canonical_v1.3.0/best_seed123.pt` | 1,582,800 |
+| `08_release/model_weights_canonical_v1.3.0/best_seed42.pt` | 1,582,789 |
+| `08_release/model_weights_canonical_v1.3.0/best_seed7.pt` | 1,582,778 |
+| `08_release/model_weights_canonical_v1.3.0/scaler.npz` | 144,453 |
+| `08_release/partition_cross_contamination_demo_v1.3.0.json` | 2,671 |
+| `08_release/run_to_artifact_map_v1.3.0.csv` | 12,712 |
+| `08_release/single_head_CREMA-D_heldout_predictions_seed123.csv` | 103,151 |
+| `08_release/single_head_CREMA-D_heldout_predictions_seed42.csv` | 103,229 |
+| `08_release/single_head_CREMA-D_heldout_predictions_seed7.csv` | 103,231 |
+| `08_release/single_head_E-SERAVD_heldout_predictions_seed123.csv` | 33,361 |
+| `08_release/single_head_E-SERAVD_heldout_predictions_seed42.csv` | 33,372 |
+| `08_release/single_head_E-SERAVD_heldout_predictions_seed7.csv` | 33,375 |
+| `08_release/single_head_IndoWaveSentiment_heldout_predictions_seed123.csv` | 4,140 |
+| `08_release/single_head_IndoWaveSentiment_heldout_predictions_seed42.csv` | 4,140 |
+| `08_release/single_head_IndoWaveSentiment_heldout_predictions_seed7.csv` | 4,149 |
+| `08_release/single_head_RAVDESS_heldout_predictions_seed123.csv` | 16,614 |
+| `08_release/single_head_RAVDESS_heldout_predictions_seed42.csv` | 16,630 |
+| `08_release/single_head_RAVDESS_heldout_predictions_seed7.csv` | 16,624 |
+| `08_release/single_head_TESS_heldout_OAF_predictions_seed123.csv` | 172,524 |
+| `08_release/single_head_TESS_heldout_OAF_predictions_seed42.csv` | 172,442 |
+| `08_release/single_head_TESS_heldout_OAF_predictions_seed7.csv` | 172,583 |
+| `08_release/single_head_TESS_heldout_YAF_predictions_seed123.csv` | 172,047 |
+| `08_release/single_head_TESS_heldout_YAF_predictions_seed42.csv` | 171,944 |
+| `08_release/single_head_TESS_heldout_YAF_predictions_seed7.csv` | 171,990 |
+| `08_release/single_head_predictions_index_v1.3.0.json` | 3,618 |
 | `08_release/speaker_bootstrap_v1.0.csv` | 1,565 |
 | `08_release/split_manifest_v1.2.0.csv` | 696,824 |
+| `08_release/split_manifest_v1.3.0.csv` | 836,242 |
+| `08_release/split_manifest_v1.3.0_tess_flip.csv` | 913,842 |
 | `08_release/threshold_selection_v1.0.csv` | 1,392 |
+| `09_app_server/README.md` | 2,661 |
+| `09_app_server/server_gate_http_test.json` | 5,512 |
+| `09_app_server/server_ssl.py` | 7,524 |
+| `09_app_server/test_server_gate_http.py` | 6,667 |
+| `09_app_server/vad_gate.py` | 3,509 |
+| `09_app_server/vad_gate_server_validation.json` | 40,350 |
 | `CITATION.cff` | 1,697 |
+| `Jurnal_FemPsychMonitor_EN_15_clean_rev19.docx` | 1,048,850 |
 | `LICENSE` | 1,939 |
-| `README.md` | 5,428 |
-| `README_EN.md` | 5,428 |
-| `README_ID.md` | 5,325 |
-| `RELEASE_CONTENTS.md` | 4,202 |
-
-## Not included
-
-- No audio recordings from any corpus.
-- No participant-identifiable material. The field study artifacts stay under access control.
-- No model weights and no extracted feature archives.
-- **No application source.** The Android client, the PHP/MySQL backend and the server
-  inference code are not part of this research-code release.
-
-## Verification
-
-`08_release/leakage_audit_v1.2.0.json` records zero key overlap for the train-validation,
-train-test and validation-test pairs, and the key-level partition is:
-
-| Corpus | train | val | test |
-|---|---|---|---|
-| CREMA-D | 28 speakers | 6 | 9 |
-| RAVDESS | 8 actors | 2 | 2 |
-| E-SERAVD | 4 films | 1 | 1 |
-| IndoWaveSentiment | 3 actors | 1 | 1 |
-| TESS | 1 speaker | 0 | 1 |
-
-TESS contributes only two speakers, so one speaker can be held out and the
-held-out set is a single speaker. Speaker-level confidence intervals on TESS
-are therefore not significant; the manuscript records this as a limitation.
-
-`01_preprocessing/splits/README.md` states which direction produced a given
-TESS number, and `08_release/README.md` states which partition produced each
-E-SERAVD cross-film number.
+| `README.md` | 6,534 |
+| `README_EN.md` | 6,534 |
+| `README_ID.md` | 6,361 |
+| `TESTING_SUMMARY.md` | 4,977 |
+| `build_release_contents.py` | 6,383 |
+| `response_letter.md` | 22,273 |

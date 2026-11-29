@@ -1,0 +1,481 @@
+{
+ "release": "v1.3.0",
+ "canonical_partition": {
+  "partition_id": "canonical_v1.3.0",
+  "generated_at": "2026-11-29T14:22:57.728353+00:00",
+  "protocol": {
+   "sampling_unit": "speaker key (film key for E-SERAVD)",
+   "seed": 7,
+   "algorithm": "keys sorted, then shuffled with numpy RandomState(7); n_test = round(n_keys*0.20); n_val = round((n_keys-n_test)*0.18); remaining keys are training keys; TESS (2 speakers) trains on one speaker and tests on the other, with 15 % of the training utterances held out for validation",
+   "source": "outputs/splits_canonical/canonical_manifest_labeled.csv",
+   "equivalent_release": "release_v1.0/split_manifest_v1.0.csv (identical key assignment)"
+  },
+  "per_corpus": {
+   "CREMA-D": {
+    "n_utterances_total": 3512,
+    "split_counts": {
+     "train": 2283,
+     "val": 491,
+     "test": 738
+    },
+    "key_counts": {
+     "train": 28,
+     "val": 6,
+     "test": 9
+    },
+    "keys": {
+     "train": [
+      "CREMA_1002",
+      "CREMA_1004",
+      "CREMA_1006",
+      "CREMA_1007",
+      "CREMA_1008",
+      "CREMA_1009",
+      "CREMA_1010",
+      "CREMA_1012",
+      "CREMA_1020",
+      "CREMA_1021",
+      "CREMA_1025",
+      "CREMA_1029",
+      "CREMA_1043",
+      "CREMA_1052",
+      "CREMA_1053",
+      "CREMA_1054",
+      "CREMA_1055",
+      "CREMA_1056",
+      "CREMA_1058",
+      "CREMA_1060",
+      "CREMA_1061",
+      "CREMA_1063",
+      "CREMA_1073",
+      "CREMA_1074",
+      "CREMA_1079",
+      "CREMA_1082",
+      "CREMA_1089",
+      "CREMA_1091"
+     ],
+     "val": [
+      "CREMA_1013",
+      "CREMA_1049",
+      "CREMA_1072",
+      "CREMA_1076",
+      "CREMA_1078",
+      "CREMA_1084"
+     ],
+     "test": [
+      "CREMA_1003",
+      "CREMA_1018",
+      "CREMA_1024",
+      "CREMA_1028",
+      "CREMA_1030",
+      "CREMA_1037",
+      "CREMA_1046",
+      "CREMA_1047",
+      "CREMA_1075"
+     ]
+    }
+   },
+   "E-SERAVD": {
+    "n_utterances_total": 1200,
+    "split_counts": {
+     "train": 813,
+     "val": 181,
+     "test": 206
+    },
+    "key_counts": {
+     "train": 4,
+     "val": 1,
+     "test": 1
+    },
+    "keys": {
+     "train": [
+      "ESERAVD_AADC",
+      "ESERAVD_D1990",
+      "ESERAVD_DHB",
+      "ESERAVD_HSL"
+     ],
+     "val": [
+      "ESERAVD_TAOL"
+     ],
+     "test": [
+      "ESERAVD_HA3"
+     ]
+    }
+   },
+   "IndoWaveSentiment": {
+    "n_utterances_total": 120,
+    "split_counts": {
+     "train": 72,
+     "val": 24,
+     "test": 24
+    },
+    "key_counts": {
+     "train": 3,
+     "val": 1,
+     "test": 1
+    },
+    "keys": {
+     "train": [
+      "IW_Actor_04",
+      "IW_Actor_06",
+      "IW_Actor_10"
+     ],
+     "val": [
+      "IW_Actor_08"
+     ],
+     "test": [
+      "IW_Actor_02"
+     ]
+    }
+   },
+   "RAVDESS": {
+    "n_utterances_total": 528,
+    "split_counts": {
+     "train": 352,
+     "val": 88,
+     "test": 88
+    },
+    "key_counts": {
+     "train": 8,
+     "val": 2,
+     "test": 2
+    },
+    "keys": {
+     "train": [
+      "RAVDESS_Actor_02",
+      "RAVDESS_Actor_04",
+      "RAVDESS_Actor_08",
+      "RAVDESS_Actor_10",
+      "RAVDESS_Actor_14",
+      "RAVDESS_Actor_18",
+      "RAVDESS_Actor_20",
+      "RAVDESS_Actor_24"
+     ],
+     "val": [
+      "RAVDESS_Actor_06",
+      "RAVDESS_Actor_12"
+     ],
+     "test": [
+      "RAVDESS_Actor_16",
+      "RAVDESS_Actor_22"
+     ]
+    }
+   },
+   "TESS": {
+    "n_utterances_total": 2400,
+    "split_counts": {
+     "train": 1020,
+     "val": 180,
+     "test": 1200
+    },
+    "key_counts": {
+     "train": 1,
+     "val": 1,
+     "test": 1
+    },
+    "keys": {
+     "train": [
+      "TESS_OAF"
+     ],
+     "val": [
+      "TESS_OAF"
+     ],
+     "test": [
+      "TESS_YAF"
+     ]
+    }
+   }
+  },
+  "key_overlap": {
+   "CREMA-D": {
+    "train_val": [],
+    "train_test": [],
+    "val_test": [],
+    "n_overlap_total": 0,
+    "note": "no key appears in more than one partition"
+   },
+   "E-SERAVD": {
+    "train_val": [],
+    "train_test": [],
+    "val_test": [],
+    "n_overlap_total": 0,
+    "note": "no key appears in more than one partition"
+   },
+   "IndoWaveSentiment": {
+    "train_val": [],
+    "train_test": [],
+    "val_test": [],
+    "n_overlap_total": 0,
+    "note": "no key appears in more than one partition"
+   },
+   "RAVDESS": {
+    "train_val": [],
+    "train_test": [],
+    "val_test": [],
+    "n_overlap_total": 0,
+    "note": "no key appears in more than one partition"
+   },
+   "TESS": {
+    "train_val": [
+     "TESS_OAF"
+    ],
+    "train_test": [],
+    "val_test": [],
+    "n_overlap_total": 1,
+    "note": "shared key between train and validation only; the test key appears in neither"
+   }
+  },
+  "duplicate_utterance_rows": 0,
+  "test_key_leakage": {
+   "CREMA-D": 0,
+   "E-SERAVD": 0,
+   "IndoWaveSentiment": 0,
+   "RAVDESS": 0,
+   "TESS": 0
+  },
+  "no_test_key_in_train_or_val": true,
+  "all_pairs_zero_overlap_except_tess_train_val": true,
+  "utterance_rows": 7760
+ },
+ "canonical_partition_tess_flip": {
+  "partition_id": "canonical_v1.3.0_tess_flip",
+  "generated_at": "2026-11-29T14:22:57.783099+00:00",
+  "protocol": {
+   "sampling_unit": "speaker key (film key for E-SERAVD)",
+   "seed": 7,
+   "algorithm": "keys sorted, then shuffled with numpy RandomState(7); n_test = round(n_keys*0.20); n_val = round((n_keys-n_test)*0.18); remaining keys are training keys; TESS (2 speakers) trains on one speaker and tests on the other, with 15 % of the training utterances held out for validation",
+   "source": "outputs/splits_canonical/canonical_manifest_labeled.csv",
+   "equivalent_release": "release_v1.0/split_manifest_v1.0.csv (identical key assignment)"
+  },
+  "per_corpus": {
+   "CREMA-D": {
+    "n_utterances_total": 3512,
+    "split_counts": {
+     "train": 2283,
+     "val": 491,
+     "test": 738
+    },
+    "key_counts": {
+     "train": 28,
+     "val": 6,
+     "test": 9
+    },
+    "keys": {
+     "train": [
+      "CREMA_1002",
+      "CREMA_1004",
+      "CREMA_1006",
+      "CREMA_1007",
+      "CREMA_1008",
+      "CREMA_1009",
+      "CREMA_1010",
+      "CREMA_1012",
+      "CREMA_1020",
+      "CREMA_1021",
+      "CREMA_1025",
+      "CREMA_1029",
+      "CREMA_1043",
+      "CREMA_1052",
+      "CREMA_1053",
+      "CREMA_1054",
+      "CREMA_1055",
+      "CREMA_1056",
+      "CREMA_1058",
+      "CREMA_1060",
+      "CREMA_1061",
+      "CREMA_1063",
+      "CREMA_1073",
+      "CREMA_1074",
+      "CREMA_1079",
+      "CREMA_1082",
+      "CREMA_1089",
+      "CREMA_1091"
+     ],
+     "val": [
+      "CREMA_1013",
+      "CREMA_1049",
+      "CREMA_1072",
+      "CREMA_1076",
+      "CREMA_1078",
+      "CREMA_1084"
+     ],
+     "test": [
+      "CREMA_1003",
+      "CREMA_1018",
+      "CREMA_1024",
+      "CREMA_1028",
+      "CREMA_1030",
+      "CREMA_1037",
+      "CREMA_1046",
+      "CREMA_1047",
+      "CREMA_1075"
+     ]
+    }
+   },
+   "E-SERAVD": {
+    "n_utterances_total": 1200,
+    "split_counts": {
+     "train": 813,
+     "val": 181,
+     "test": 206
+    },
+    "key_counts": {
+     "train": 4,
+     "val": 1,
+     "test": 1
+    },
+    "keys": {
+     "train": [
+      "ESERAVD_AADC",
+      "ESERAVD_D1990",
+      "ESERAVD_DHB",
+      "ESERAVD_HSL"
+     ],
+     "val": [
+      "ESERAVD_TAOL"
+     ],
+     "test": [
+      "ESERAVD_HA3"
+     ]
+    }
+   },
+   "IndoWaveSentiment": {
+    "n_utterances_total": 120,
+    "split_counts": {
+     "train": 72,
+     "val": 24,
+     "test": 24
+    },
+    "key_counts": {
+     "train": 3,
+     "val": 1,
+     "test": 1
+    },
+    "keys": {
+     "train": [
+      "IW_Actor_04",
+      "IW_Actor_06",
+      "IW_Actor_10"
+     ],
+     "val": [
+      "IW_Actor_08"
+     ],
+     "test": [
+      "IW_Actor_02"
+     ]
+    }
+   },
+   "RAVDESS": {
+    "n_utterances_total": 528,
+    "split_counts": {
+     "train": 352,
+     "val": 88,
+     "test": 88
+    },
+    "key_counts": {
+     "train": 8,
+     "val": 2,
+     "test": 2
+    },
+    "keys": {
+     "train": [
+      "RAVDESS_Actor_02",
+      "RAVDESS_Actor_04",
+      "RAVDESS_Actor_08",
+      "RAVDESS_Actor_10",
+      "RAVDESS_Actor_14",
+      "RAVDESS_Actor_18",
+      "RAVDESS_Actor_20",
+      "RAVDESS_Actor_24"
+     ],
+     "val": [
+      "RAVDESS_Actor_06",
+      "RAVDESS_Actor_12"
+     ],
+     "test": [
+      "RAVDESS_Actor_16",
+      "RAVDESS_Actor_22"
+     ]
+    }
+   },
+   "TESS": {
+    "n_utterances_total": 2400,
+    "split_counts": {
+     "train": 1020,
+     "val": 180,
+     "test": 1200
+    },
+    "key_counts": {
+     "train": 1,
+     "val": 1,
+     "test": 1
+    },
+    "keys": {
+     "train": [
+      "TESS_YAF"
+     ],
+     "val": [
+      "TESS_YAF"
+     ],
+     "test": [
+      "TESS_OAF"
+     ]
+    }
+   }
+  },
+  "key_overlap": {
+   "CREMA-D": {
+    "train_val": [],
+    "train_test": [],
+    "val_test": [],
+    "n_overlap_total": 0,
+    "note": "no key appears in more than one partition"
+   },
+   "E-SERAVD": {
+    "train_val": [],
+    "train_test": [],
+    "val_test": [],
+    "n_overlap_total": 0,
+    "note": "no key appears in more than one partition"
+   },
+   "IndoWaveSentiment": {
+    "train_val": [],
+    "train_test": [],
+    "val_test": [],
+    "n_overlap_total": 0,
+    "note": "no key appears in more than one partition"
+   },
+   "RAVDESS": {
+    "train_val": [],
+    "train_test": [],
+    "val_test": [],
+    "n_overlap_total": 0,
+    "note": "no key appears in more than one partition"
+   },
+   "TESS": {
+    "train_val": [
+     "TESS_YAF"
+    ],
+    "train_test": [],
+    "val_test": [],
+    "n_overlap_total": 1,
+    "note": "shared key between train and validation only; the test key appears in neither"
+   }
+  },
+  "duplicate_utterance_rows": 0,
+  "test_key_leakage": {
+   "CREMA-D": 0,
+   "E-SERAVD": 0,
+   "IndoWaveSentiment": 0,
+   "RAVDESS": 0,
+   "TESS": 0
+  },
+  "no_test_key_in_train_or_val": true,
+  "all_pairs_zero_overlap_except_tess_train_val": true,
+  "utterance_rows": 7760
+ },
+ "sha256": {
+  "split_manifest_v1.3.0.csv": "aa1320d71e79e2ed1918eb43cd5eab045e4642e775c645d0e20d33ddd7c9dcf1",
+  "split_manifest_v1.3.0_tess_flip.csv": "3b21a39226ea059f0c7d8e1974c305bd752e900aae00c5b26a5f9673f2cf9b79"
+ }
+}

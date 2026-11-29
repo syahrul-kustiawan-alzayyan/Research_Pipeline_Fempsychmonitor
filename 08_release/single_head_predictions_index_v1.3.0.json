@@ -1,0 +1,137 @@
+{
+ "schema": [
+  "filepath",
+  "dataset",
+  "key_id",
+  "film_key",
+  "emotion",
+  "pred",
+  "correct",
+  "prob_happy",
+  "prob_sad",
+  "prob_angry",
+  "prob_fearful",
+  "prob_disgust",
+  "prob_neutral"
+ ],
+ "classes": [
+  "happy",
+  "sad",
+  "angry",
+  "fearful",
+  "disgust",
+  "neutral"
+ ],
+ "ground_truth": "outputs/splits_canonical/canonical_manifest_labeled.csv (partition canonical v1.0)",
+ "runs": {
+  "single_TESS_mid_h256_fx1_auxCREMA-D+RAVDESS": {
+   "description": "TESS cross-speaker, YAF speaker held out (canonical v1.0 partition)",
+   "n_test": 1200,
+   "seeds": {
+    "7": {
+     "file": "single_head_TESS_heldout_YAF_predictions_seed7.csv",
+     "accuracy": 0.9275
+    },
+    "42": {
+     "file": "single_head_TESS_heldout_YAF_predictions_seed42.csv",
+     "accuracy": 0.9258
+    },
+    "123": {
+     "file": "single_head_TESS_heldout_YAF_predictions_seed123.csv",
+     "accuracy": 0.9408
+    }
+   }
+  },
+  "single_TESS_rev_mid_h256_fx1_auxCREMA-D+RAVDESS": {
+   "description": "TESS cross-speaker, OAF speaker held out (reverse direction)",
+   "n_test": 1200,
+   "seeds": {
+    "7": {
+     "file": "single_head_TESS_heldout_OAF_predictions_seed7.csv",
+     "accuracy": 0.7633
+    },
+    "42": {
+     "file": "single_head_TESS_heldout_OAF_predictions_seed42.csv",
+     "accuracy": 0.7742
+    },
+    "123": {
+     "file": "single_head_TESS_heldout_OAF_predictions_seed123.csv",
+     "accuracy": 0.7533
+    }
+   }
+  },
+  "single_CREMA-D_mid_h256_fx1_auxTESS+RAVDESS": {
+   "description": "CREMA-D speaker-disjoint holdout",
+   "n_test": 738,
+   "seeds": {
+    "7": {
+     "file": "single_head_CREMA-D_heldout_predictions_seed7.csv",
+     "accuracy": 0.8076
+    },
+    "42": {
+     "file": "single_head_CREMA-D_heldout_predictions_seed42.csv",
+     "accuracy": 0.8144
+    },
+    "123": {
+     "file": "single_head_CREMA-D_heldout_predictions_seed123.csv",
+     "accuracy": 0.8198
+    }
+   }
+  },
+  "single_RAVDESS_mid_h256_fx1_auxTESS+CREMA-D": {
+   "description": "RAVDESS speaker-disjoint holdout",
+   "n_test": 88,
+   "seeds": {
+    "7": {
+     "file": "single_head_RAVDESS_heldout_predictions_seed7.csv",
+     "accuracy": 0.8523
+    },
+    "42": {
+     "file": "single_head_RAVDESS_heldout_predictions_seed42.csv",
+     "accuracy": 0.8636
+    },
+    "123": {
+     "file": "single_head_RAVDESS_heldout_predictions_seed123.csv",
+     "accuracy": 0.8295
+    }
+   }
+  },
+  "single_E-SERAVD_mid_h256_fx1_auxTESS+CREMA-D+RAVDESS": {
+   "description": "E-SERAVD cross-film holdout, film HA3 (canonical v1.0 partition)",
+   "n_test": 206,
+   "seeds": {
+    "7": {
+     "file": "single_head_E-SERAVD_heldout_predictions_seed7.csv",
+     "accuracy": 0.5097
+    },
+    "42": {
+     "file": "single_head_E-SERAVD_heldout_predictions_seed42.csv",
+     "accuracy": 0.5049
+    },
+    "123": {
+     "file": "single_head_E-SERAVD_heldout_predictions_seed123.csv",
+     "accuracy": 0.5291
+    }
+   }
+  },
+  "single_IndoWaveSentiment_mid_h256_fx1_auxE-SERAVD": {
+   "description": "IndoWaveSentiment actor-disjoint holdout (n=24)",
+   "n_test": 24,
+   "seeds": {
+    "7": {
+     "file": "single_head_IndoWaveSentiment_heldout_predictions_seed7.csv",
+     "accuracy": 0.75
+    },
+    "42": {
+     "file": "single_head_IndoWaveSentiment_heldout_predictions_seed42.csv",
+     "accuracy": 0.75
+    },
+    "123": {
+     "file": "single_head_IndoWaveSentiment_heldout_predictions_seed123.csv",
+     "accuracy": 0.75
+    }
+   }
+  }
+ },
+ "generated_at": "2026-11-29T14:35:27.823073+00:00"
+}

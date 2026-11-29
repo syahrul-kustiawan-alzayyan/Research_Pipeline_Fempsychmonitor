@@ -1,0 +1,25 @@
+filepath,dataset,key_id,film_key,emotion,pred,correct,prob_happy,prob_sad,prob_angry,prob_fearful,prob_disgust,prob_neutral
+D:\model ser\Dataset\IndoWaveSentiment\Actor_02\02-01-01-01.wav,IndoWaveSentiment,IW_Actor_02,,neutral,neutral,True,0.008031,0.002052,0.005926,0.003197,0.003548,0.977245
+D:\model ser\Dataset\IndoWaveSentiment\Actor_02\02-01-01-02.wav,IndoWaveSentiment,IW_Actor_02,,neutral,neutral,True,0.023564,0.007513,0.017091,0.008353,0.009305,0.934174
+D:\model ser\Dataset\IndoWaveSentiment\Actor_02\02-01-01-03.wav,IndoWaveSentiment,IW_Actor_02,,neutral,neutral,True,0.007817,0.002504,0.016302,0.004692,0.005382,0.963303
+D:\model ser\Dataset\IndoWaveSentiment\Actor_02\02-01-02-01.wav,IndoWaveSentiment,IW_Actor_02,,neutral,neutral,True,0.302455,0.005445,0.148648,0.024329,0.025768,0.493354
+D:\model ser\Dataset\IndoWaveSentiment\Actor_02\02-01-02-02.wav,IndoWaveSentiment,IW_Actor_02,,neutral,neutral,True,0.220355,0.01996,0.068235,0.026019,0.027441,0.63799
+D:\model ser\Dataset\IndoWaveSentiment\Actor_02\02-01-02-03.wav,IndoWaveSentiment,IW_Actor_02,,neutral,neutral,True,0.049618,0.003141,0.068159,0.01228,0.01652,0.850282
+D:\model ser\Dataset\IndoWaveSentiment\Actor_02\02-03-01-01.wav,IndoWaveSentiment,IW_Actor_02,,happy,happy,True,0.955993,0.034884,0.003356,0.002965,0.002635,0.000167
+D:\model ser\Dataset\IndoWaveSentiment\Actor_02\02-03-01-02.wav,IndoWaveSentiment,IW_Actor_02,,happy,happy,True,0.942789,0.038847,0.008776,0.004706,0.004441,0.00044
+D:\model ser\Dataset\IndoWaveSentiment\Actor_02\02-03-01-03.wav,IndoWaveSentiment,IW_Actor_02,,happy,happy,True,0.94202,0.046671,0.003376,0.003888,0.003518,0.000527
+D:\model ser\Dataset\IndoWaveSentiment\Actor_02\02-03-02-01.wav,IndoWaveSentiment,IW_Actor_02,,happy,happy,True,0.945503,0.009271,0.034261,0.004896,0.005472,0.000596
+D:\model ser\Dataset\IndoWaveSentiment\Actor_02\02-03-02-02.wav,IndoWaveSentiment,IW_Actor_02,,happy,happy,True,0.995307,0.001637,0.001119,0.000916,0.000902,0.000118
+D:\model ser\Dataset\IndoWaveSentiment\Actor_02\02-03-02-03.wav,IndoWaveSentiment,IW_Actor_02,,happy,happy,True,0.989865,0.004425,0.002419,0.001455,0.00157,0.000266
+D:\model ser\Dataset\IndoWaveSentiment\Actor_02\02-04-01-01.wav,IndoWaveSentiment,IW_Actor_02,,sad,sad,True,0.121013,0.584251,0.26725,0.015092,0.011739,0.000655
+D:\model ser\Dataset\IndoWaveSentiment\Actor_02\02-04-01-02.wav,IndoWaveSentiment,IW_Actor_02,,sad,sad,True,0.073898,0.621229,0.281573,0.012488,0.010384,0.000428
+D:\model ser\Dataset\IndoWaveSentiment\Actor_02\02-04-01-03.wav,IndoWaveSentiment,IW_Actor_02,,sad,sad,True,0.023957,0.874814,0.087996,0.006634,0.006094,0.000505
+D:\model ser\Dataset\IndoWaveSentiment\Actor_02\02-04-02-01.wav,IndoWaveSentiment,IW_Actor_02,,sad,neutral,False,0.018488,0.030928,0.125773,0.016078,0.017551,0.791181
+D:\model ser\Dataset\IndoWaveSentiment\Actor_02\02-04-02-02.wav,IndoWaveSentiment,IW_Actor_02,,sad,neutral,False,0.035583,0.010879,0.048197,0.013361,0.013642,0.878337
+D:\model ser\Dataset\IndoWaveSentiment\Actor_02\02-04-02-03.wav,IndoWaveSentiment,IW_Actor_02,,sad,neutral,False,0.020343,0.006835,0.029916,0.009236,0.009802,0.923867
+D:\model ser\Dataset\IndoWaveSentiment\Actor_02\02-05-01-01.wav,IndoWaveSentiment,IW_Actor_02,,angry,angry,True,0.006686,0.005823,0.961625,0.006619,0.005662,0.013586
+D:\model ser\Dataset\IndoWaveSentiment\Actor_02\02-05-01-02.wav,IndoWaveSentiment,IW_Actor_02,,angry,angry,True,0.010123,0.006232,0.958727,0.006352,0.006408,0.012157
+D:\model ser\Dataset\IndoWaveSentiment\Actor_02\02-05-01-03.wav,IndoWaveSentiment,IW_Actor_02,,angry,angry,True,0.015712,0.028999,0.865809,0.014438,0.014416,0.060626
+D:\model ser\Dataset\IndoWaveSentiment\Actor_02\02-05-02-01.wav,IndoWaveSentiment,IW_Actor_02,,angry,neutral,False,0.015016,0.024453,0.130874,0.016047,0.017517,0.796093
+D:\model ser\Dataset\IndoWaveSentiment\Actor_02\02-05-02-02.wav,IndoWaveSentiment,IW_Actor_02,,angry,neutral,False,0.018249,0.003968,0.044487,0.009505,0.009878,0.913913
+D:\model ser\Dataset\IndoWaveSentiment\Actor_02\02-05-02-03.wav,IndoWaveSentiment,IW_Actor_02,,angry,neutral,False,0.004528,0.004722,0.008639,0.004872,0.005809,0.971429

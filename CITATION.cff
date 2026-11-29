@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software, please cite the associated article."
 title: "Fem-PsychMonitor: speaker-disjoint frozen-SSL speech emotion recognition pipeline and evaluation artifacts"
 type: software
-version: 1.0.0
-date-released: "2026-11-18"
+version: 1.3.0
+date-released: "2026-11-29"
 license: MIT
 repository-code: "https://github.com/syahrul-kustiawan-alzayyan/Research_Pipeline_Fempsychmonitor"
 url: "https://github.com/syahrul-kustiawan-alzayyan/Research_Pipeline_Fempsychmonitor"

@@ -1,0 +1,16 @@
+# Manuscript and response letter are deliberately not part of the research-code release
+# (see commit "Remove manuscript and response letter from repo").
+Jurnal_FemPsychMonitor*.docx
+response_letter.md
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Editor / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

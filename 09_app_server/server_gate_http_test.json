@@ -1,0 +1,219 @@
+{
+ "server": "ser_server/server_ssl.py",
+ "vad_module": "ser_server/vad_gate.py",
+ "summary": {
+  "n_cases": 8,
+  "n_failed": 0,
+  "status": "OK"
+ },
+ "cases": [
+  {
+   "case": "hening 0 dBFS",
+   "endpoint": "/predict-ssl",
+   "expected_status": 422,
+   "status": 422,
+   "error_code": "no_speech_detected",
+   "ok": true,
+   "body": {
+    "error": "no_speech_detected",
+    "detail": "clip rejected by voice-activity gate: no speech detected",
+    "vad": {
+     "speech_ratio": 0.0,
+     "max_energy_db": -240.0,
+     "noise_floor_db": -240.0,
+     "snr_db": 0.0,
+     "n_frames": 150
+    },
+    "params": {
+     "rule": "frame_energy_snr",
+     "sample_rate": 16000,
+     "frame_ms": 20,
+     "window_s": 3.0,
+     "energy_threshold_dbfs": -45.0,
+     "snr_threshold_db": 10.0,
+     "speech_ratio_min": 0.3,
+     "noise_floor_percentile": 10,
+     "error_code": "no_speech_detected"
+    }
+   }
+  },
+  {
+   "case": "hening -40 dBFS",
+   "endpoint": "/predict-ssl",
+   "expected_status": 422,
+   "status": 422,
+   "error_code": "no_speech_detected",
+   "ok": true,
+   "body": {
+    "error": "no_speech_detected",
+    "detail": "clip rejected by voice-activity gate: no speech detected",
+    "vad": {
+     "speech_ratio": 0.0,
+     "max_energy_db": -240.0,
+     "noise_floor_db": -240.0,
+     "snr_db": 0.0,
+     "n_frames": 150
+    },
+    "params": {
+     "rule": "frame_energy_snr",
+     "sample_rate": 16000,
+     "frame_ms": 20,
+     "window_s": 3.0,
+     "energy_threshold_dbfs": -45.0,
+     "snr_threshold_db": 10.0,
+     "speech_ratio_min": 0.3,
+     "noise_floor_percentile": 10,
+     "error_code": "no_speech_detected"
+    }
+   }
+  },
+  {
+   "case": "nada 440 Hz -20 dBFS",
+   "endpoint": "/predict-ssl",
+   "expected_status": 422,
+   "status": 422,
+   "error_code": "no_speech_detected",
+   "ok": true,
+   "body": {
+    "error": "no_speech_detected",
+    "detail": "clip rejected by voice-activity gate: no speech detected",
+    "vad": {
+     "speech_ratio": 1.0,
+     "max_energy_db": -19.93,
+     "noise_floor_db": -20.07,
+     "snr_db": 0.14,
+     "n_frames": 150
+    },
+    "params": {
+     "rule": "frame_energy_snr",
+     "sample_rate": 16000,
+     "frame_ms": 20,
+     "window_s": 3.0,
+     "energy_threshold_dbfs": -45.0,
+     "snr_threshold_db": 10.0,
+     "speech_ratio_min": 0.3,
+     "noise_floor_percentile": 10,
+     "error_code": "no_speech_detected"
+    }
+   }
+  },
+  {
+   "case": "hening 0 dBFS",
+   "endpoint": "/transcribe",
+   "expected_status": 422,
+   "status": 422,
+   "error_code": "no_speech_detected",
+   "ok": true,
+   "body": {
+    "error": "no_speech_detected",
+    "detail": "clip rejected by voice-activity gate: no speech detected",
+    "vad": {
+     "speech_ratio": 0.0,
+     "max_energy_db": -240.0,
+     "noise_floor_db": -240.0,
+     "snr_db": 0.0,
+     "n_frames": 150
+    },
+    "params": {
+     "rule": "frame_energy_snr",
+     "sample_rate": 16000,
+     "frame_ms": 20,
+     "window_s": 3.0,
+     "energy_threshold_dbfs": -45.0,
+     "snr_threshold_db": 10.0,
+     "speech_ratio_min": 0.3,
+     "noise_floor_percentile": 10,
+     "error_code": "no_speech_detected"
+    }
+   }
+  },
+  {
+   "case": "hening -40 dBFS",
+   "endpoint": "/transcribe",
+   "expected_status": 422,
+   "status": 422,
+   "error_code": "no_speech_detected",
+   "ok": true,
+   "body": {
+    "error": "no_speech_detected",
+    "detail": "clip rejected by voice-activity gate: no speech detected",
+    "vad": {
+     "speech_ratio": 0.0,
+     "max_energy_db": -240.0,
+     "noise_floor_db": -240.0,
+     "snr_db": 0.0,
+     "n_frames": 150
+    },
+    "params": {
+     "rule": "frame_energy_snr",
+     "sample_rate": 16000,
+     "frame_ms": 20,
+     "window_s": 3.0,
+     "energy_threshold_dbfs": -45.0,
+     "snr_threshold_db": 10.0,
+     "speech_ratio_min": 0.3,
+     "noise_floor_percentile": 10,
+     "error_code": "no_speech_detected"
+    }
+   }
+  },
+  {
+   "case": "nada 440 Hz -20 dBFS",
+   "endpoint": "/transcribe",
+   "expected_status": 422,
+   "status": 422,
+   "error_code": "no_speech_detected",
+   "ok": true,
+   "body": {
+    "error": "no_speech_detected",
+    "detail": "clip rejected by voice-activity gate: no speech detected",
+    "vad": {
+     "speech_ratio": 1.0,
+     "max_energy_db": -19.93,
+     "noise_floor_db": -20.07,
+     "snr_db": 0.14,
+     "n_frames": 150
+    },
+    "params": {
+     "rule": "frame_energy_snr",
+     "sample_rate": 16000,
+     "frame_ms": 20,
+     "window_s": 3.0,
+     "energy_threshold_dbfs": -45.0,
+     "snr_threshold_db": 10.0,
+     "speech_ratio_min": 0.3,
+     "noise_floor_percentile": 10,
+     "error_code": "no_speech_detected"
+    }
+   }
+  },
+  {
+   "case": "bicara nyata (OAF_angry)",
+   "endpoint": "/predict-ssl",
+   "expected_status": "bukan 422",
+   "status": 500,
+   "error_code": null,
+   "ok": true,
+   "body": "gate meloloskan (encoder di-stub)"
+  },
+  {
+   "case": "/health memublikasikan parameter gate",
+   "endpoint": "/health",
+   "expected_status": 200,
+   "status": 200,
+   "error_code": null,
+   "ok": true,
+   "body": {
+    "rule": "frame_energy_snr",
+    "sample_rate": 16000,
+    "frame_ms": 20,
+    "window_s": 3.0,
+    "energy_threshold_dbfs": -45.0,
+    "snr_threshold_db": 10.0,
+    "speech_ratio_min": 0.3,
+    "noise_floor_percentile": 10,
+    "error_code": "no_speech_detected"
+   }
+  }
+ ]
+}
