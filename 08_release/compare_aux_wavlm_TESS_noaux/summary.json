@@ -1,0 +1,29 @@
+[
+ {
+  "seed": 7,
+  "n_test": 1200,
+  "acc_noaux": 1.0,
+  "acc_aux": 1.0,
+  "delta": 0.0,
+  "correct_noaux": 1200,
+  "correct_aux": 1200
+ },
+ {
+  "seed": 42,
+  "n_test": 1200,
+  "acc_noaux": 1.0,
+  "acc_aux": 1.0,
+  "delta": 0.0,
+  "correct_noaux": 1200,
+  "correct_aux": 1200
+ },
+ {
+  "seed": 123,
+  "n_test": 1200,
+  "acc_noaux": 1.0,
+  "acc_aux": 1.0,
+  "delta": 0.0,
+  "correct_noaux": 1200,
+  "correct_aux": 1200
+ }
+]

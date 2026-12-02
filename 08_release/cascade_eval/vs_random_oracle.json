@@ -1,0 +1,16 @@
+{
+ "0.2": {
+  "margin": 0.765,
+  "random": 0.7453,
+  "gain_over_random": 0.0197
+ },
+ "0.5": {
+  "margin": 0.83,
+  "random": 0.8183,
+  "gain_over_random": 0.0117
+ },
+ "acc_mfcc": 0.6967,
+ "acc_ssl": 0.94,
+ "oracle": 0.9867,
+ "n": 1200
+}
