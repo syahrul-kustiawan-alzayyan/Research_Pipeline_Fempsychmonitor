@@ -1,0 +1,40 @@
+{
+ "config": "fill_pool4_canon",
+ "arch": "full",
+ "seeds": [
+  7,
+  42,
+  123
+ ],
+ "n_test": 1366,
+ "n_train": 14880,
+ "n_val": 522,
+ "per_seed": [
+  {
+   "seed": 7,
+   "accuracy": 0.7057,
+   "macro_f1": 0.6848
+  },
+  {
+   "seed": 42,
+   "accuracy": 0.6984,
+   "macro_f1": 0.6846
+  },
+  {
+   "seed": 123,
+   "accuracy": 0.6332,
+   "macro_f1": 0.6045
+  }
+ ],
+ "mean_accuracy": 0.6791,
+ "range_accuracy": [
+  0.6332,
+  0.7057
+ ],
+ "mean_macro_f1": 0.658,
+ "range_macro_f1": [
+  0.6045,
+  0.6848
+ ],
+ "device": "cuda"
+}

@@ -1,0 +1,40 @@
+{
+ "config": "fill_pool4_legacy",
+ "arch": "full",
+ "seeds": [
+  7,
+  42,
+  123
+ ],
+ "n_test": 1366,
+ "n_train": 15612,
+ "n_val": 400,
+ "per_seed": [
+  {
+   "seed": 7,
+   "accuracy": 0.6296,
+   "macro_f1": 0.6292
+  },
+  {
+   "seed": 42,
+   "accuracy": 0.6772,
+   "macro_f1": 0.6608
+  },
+  {
+   "seed": 123,
+   "accuracy": 0.6135,
+   "macro_f1": 0.602
+  }
+ ],
+ "mean_accuracy": 0.6401,
+ "range_accuracy": [
+  0.6135,
+  0.6772
+ ],
+ "mean_macro_f1": 0.6307,
+ "range_macro_f1": [
+  0.602,
+  0.6608
+ ],
+ "device": "cuda"
+}

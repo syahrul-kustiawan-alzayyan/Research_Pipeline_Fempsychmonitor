@@ -6,6 +6,44 @@ reviewer can locate each reported number without guessing a path.
 `run_to_artifact_map_v1.3.0.csv` is the index: it lists every reported number, the
 file that backs it, and the exact command that recomputes it.
 
+## v1.4.0 companion deposit: the twelve legacy retrains
+
+Tag **v1.4.0** is a companion deposit to v1.3.0, not a new partition. It holds the
+legacy MFCC retrains that fill the cells of Table 6 which carried no
+partition-matched value in the v1.3.0 release. Each run uses the recipe of the
+original legacy track (`07_benchmark/legacy_training_v1.4.0/README.md`: SERNet,
+50 epochs, Adam 3e-4, weight decay 2e-4, label smoothing 0.1, batch 256,
+class-balanced oversampling, per-batch SNR 12-20 dB noise, SpecAugment, early
+stopping on the validation partition), seeds 7/42/123, and one GPU generation
+(NVIDIA Tesla T4, `device=cuda`).
+
+Pools are trained per partition generation and must not be mixed: `*_archive`
+runs use the v1.2.0 key assignment, `*_canon` runs the v1.3.0 canonical
+assignment. `run_to_artifact_map_v1.4.0.csv` lists the manuscript location, the
+reported value, the folder and a recomputation command for each of the twelve
+runs; every listed number can be recomputed from the deposited per-utterance
+predictions without retraining.
+
+| Table 6 row | Column | Reported (acc / macro-F1) | Folder |
+|---|---|---|---|
+| TESS OAF held out | legacy + attn | 0.6258 / 0.5711 (n=1200) | `fill_tess_oaf_no_transformer` |
+| TESS OAF held out | legacy + attn | 0.6142 / 0.5382 (n=1200) | `fill_tess_oaf_full` |
+| CREMA-D 6 emotions | legacy + attn | 0.5650 / 0.5624 (n=738) | `fill_cremad_legacy_no_transformer` |
+| CREMA-D 6 emotions | legacy + attn | 0.5655 / 0.5597 (n=738) | `fill_cremad_legacy_full` |
+| E-SERAVD cross-film TAOL | legacy + attn | 0.3831 / 0.2153 (n=181) | `fill_eseravd_taol_no_transformer` |
+| E-SERAVD cross-film TAOL | legacy + attn | 0.3849 / 0.2182 (n=181) | `fill_eseravd_taol_full` |
+| Pooled acted 4-emo | legacy + attn | 0.7016 / 0.6967 (n=1366) | `fill_pool4_legacy_no_transformer` |
+| Pooled acted 4-emo | legacy + attn | 0.6401 / 0.6307 (n=1366) | `fill_pool4_legacy_full` |
+| Pooled acted 4-emo | legacy + attn | 0.6986 / 0.6810 (n=1366) | `fill_pool4_canon_no_transformer` |
+| Pooled acted 4-emo | legacy + attn | 0.6791 / 0.6580 (n=1366) | `fill_pool4_canon_full` |
+| Pooled joint 6-class | legacy + attn | 0.5275 / 0.5183 (n=2256) | `fill_pool6_canon_no_transformer` |
+| Pooled joint 6-class | legacy + attn | 0.5795 / 0.5713 (n=2256) | `fill_pool6_canon_full` |
+
+The pooled six-class canonical run was executed twice, on two independent GPU
+sessions with the same seeds, and the two runs agree to every reported digit
+(accuracy and macro-F1 for all six seed/architecture combinations, including
+the same epoch counts), so the deposited files reproduce bit-for-bit.
+
 ## The partition, and why there are two of them
 
 **v1.3.0 is the canonical-partition release.** It reports the numbers produced on

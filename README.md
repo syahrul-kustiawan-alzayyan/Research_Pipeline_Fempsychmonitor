@@ -9,7 +9,7 @@ Scripts for building or revising the journal document are **not** included here.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24332470.svg)](https://doi.org/10.5281/zenodo.24332470)
 
-Released as version **v1.3.0** - concept DOI [10.5281/zenodo.24332470](https://doi.org/10.5281/zenodo.24332470).
+Released as version **v1.3.0** - concept DOI [10.5281/zenodo.24332470](https://doi.org/10.5281/zenodo.24332470). Tag **v1.4.0** is a companion deposit that adds the twelve legacy MFCC retrains behind the previously empty cells of Table 6 (`07_benchmark/legacy_training_v1.4.0/`, indexed by `08_release/run_to_artifact_map_v1.4.0.csv`); no v1.3.0 number changes.
 
 ---
 

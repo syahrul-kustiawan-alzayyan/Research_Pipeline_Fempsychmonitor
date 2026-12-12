@@ -1,0 +1,40 @@
+{
+ "config": "fill_eseravd_taol",
+ "arch": "full",
+ "seeds": [
+  7,
+  42,
+  123
+ ],
+ "n_test": 181,
+ "n_train": 4608,
+ "n_val": 251,
+ "per_seed": [
+  {
+   "seed": 7,
+   "accuracy": 0.4365,
+   "macro_f1": 0.2505
+  },
+  {
+   "seed": 42,
+   "accuracy": 0.3978,
+   "macro_f1": 0.2452
+  },
+  {
+   "seed": 123,
+   "accuracy": 0.3204,
+   "macro_f1": 0.159
+  }
+ ],
+ "mean_accuracy": 0.3849,
+ "range_accuracy": [
+  0.3204,
+  0.4365
+ ],
+ "mean_macro_f1": 0.2182,
+ "range_macro_f1": [
+  0.159,
+  0.2505
+ ],
+ "device": "cuda"
+}

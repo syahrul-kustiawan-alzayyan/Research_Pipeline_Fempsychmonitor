@@ -1,0 +1,40 @@
+{
+ "config": "fill_tess_oaf",
+ "arch": "no_transformer",
+ "seeds": [
+  7,
+  42,
+  123
+ ],
+ "n_test": 1200,
+ "n_train": 6120,
+ "n_val": 180,
+ "per_seed": [
+  {
+   "seed": 7,
+   "accuracy": 0.6275,
+   "macro_f1": 0.5874
+  },
+  {
+   "seed": 42,
+   "accuracy": 0.5892,
+   "macro_f1": 0.5383
+  },
+  {
+   "seed": 123,
+   "accuracy": 0.6608,
+   "macro_f1": 0.5876
+  }
+ ],
+ "mean_accuracy": 0.6258,
+ "range_accuracy": [
+  0.5892,
+  0.6608
+ ],
+ "mean_macro_f1": 0.5711,
+ "range_macro_f1": [
+  0.5383,
+  0.5876
+ ],
+ "device": "cuda"
+}
